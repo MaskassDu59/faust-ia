@@ -8,6 +8,7 @@ model.py — Architecture du mini-GPT (codée à la main en PyTorch).
 Étape 3 : + une tête de self-attention : chaque position peut enfin "regarder"
           les caractères qui la précèdent.
 Étape 4 : multi-head attention : plusieurs têtes plus petites en parallèle.
+Étape 5 : + feed-forward : après avoir communiqué, chaque position "réfléchit" seule.
 
 Notations des dimensions :
   B = batch_size  (nombre de séquences traitées en parallèle)
@@ -111,6 +112,33 @@ class MultiHeadAttention(nn.Module):
         return torch.cat([h(x) for h in self.heads], dim=-1)   # (B, T, n_embd)
 
 
+class FeedForward(nn.Module):
+    """
+    Petit réseau appliqué à CHAQUE position séparément (aucune communication ici).
+
+    L'attention = les positions échangent de l'information entre elles.
+    Le feed-forward = chaque position traite seule l'information qu'elle a reçue.
+
+    Linear : combinaison des n_embd valeurs de la position
+    ReLU   : non-linéarité, max(0, x). Sans elle, empiler des Linear revient à
+             une seule grosse Linear : le modèle ne pourrait apprendre que des
+             relations "en ligne droite".
+    """
+
+    def __init__(self, n_embd):
+        super().__init__()
+        # nn.Sequential : enchaîne les couches dans l'ordre donné
+        self.net = nn.Sequential(
+            nn.Linear(n_embd, n_embd),
+            nn.ReLU(),
+        )
+
+    def forward(self, x):
+        # nn.Linear agit sur la DERNIÈRE dimension : les B*T positions sont
+        # traitées indépendamment, avec les mêmes poids.
+        return self.net(x)          # (B, T, n_embd) -> (B, T, n_embd)
+
+
 class BigramLanguageModel(nn.Module):
 
     def __init__(self, vocab_size, n_embd, block_size, n_head):
@@ -132,6 +160,9 @@ class BigramLanguageModel(nn.Module):
         # Multi-head attention : n_head têtes de taille n_embd // n_head.
         # La sortie concaténée a la taille n_embd, comme l'entrée de lm_head.
         self.sa_heads = MultiHeadAttention(n_embd, n_head, block_size)
+
+        # Feed-forward appliqué à chaque position après l'attention
+        self.ffwd = FeedForward(n_embd)
 
         # Couche linéaire finale ("tête du modèle de langage") :
         # transforme le vecteur de taille n_embd en un score par caractère du vocabulaire.
@@ -160,6 +191,9 @@ class BigramLanguageModel(nn.Module):
         # Self-attention : chaque position récupère de l'information
         # des positions précédentes (communication entre caractères)
         x = self.sa_heads(x)                                       # (B, T, n_embd)
+
+        # Feed-forward : chaque position traite seule ce qu'elle a récupéré
+        x = self.ffwd(x)                                           # (B, T, n_embd)
 
         # Scores pour le caractère suivant
         logits = self.lm_head(x)                                   # (B, T, vocab_size)
