@@ -10,6 +10,7 @@ model.py — Architecture du mini-GPT (codée à la main en PyTorch).
 Étape 4 : multi-head attention : plusieurs têtes plus petites en parallèle.
 Étape 5 : + feed-forward : après avoir communiqué, chaque position "réfléchit" seule.
 Étape 6 : + connexions résiduelles et LayerNorm, regroupées dans un Block.
+Étape 7 : n_layer blocs empilés les uns sur les autres.
 
 Notations des dimensions :
   B = batch_size  (nombre de séquences traitées en parallèle)
@@ -190,7 +191,7 @@ class Block(nn.Module):
 
 class BigramLanguageModel(nn.Module):
 
-    def __init__(self, vocab_size, n_embd, block_size, n_head):
+    def __init__(self, vocab_size, n_embd, block_size, n_head, n_layer):
         super().__init__()
         self.block_size = block_size
 
@@ -206,9 +207,14 @@ class BigramLanguageModel(nn.Module):
         # dans quel ordre sont les caractères.
         self.position_embedding_table = nn.Embedding(block_size, n_embd)
 
-        # Un bloc Transformer : attention + feed-forward,
-        # avec LayerNorm et connexions résiduelles
-        self.block = Block(n_embd, n_head, block_size)
+        # n_layer blocs Transformer empilés (attention + feed-forward,
+        # avec LayerNorm et connexions résiduelles).
+        # nn.Sequential les enchaîne : la sortie du bloc 1 entre dans le bloc 2, etc.
+        # Possible car chaque bloc garde la forme (B, T, n_embd).
+        # Chaque bloc a ses PROPRES poids (ce n'est pas le même bloc répété).
+        self.blocks = nn.Sequential(
+            *[Block(n_embd, n_head, block_size) for _ in range(n_layer)]
+        )
 
         # LayerNorm finale, avant lm_head (comme GPT-2 / nanoGPT) :
         # avec les connexions résiduelles, x n'est jamais normalisé directement,
@@ -239,8 +245,9 @@ class BigramLanguageModel(nn.Module):
         # sur les B séquences du lot : chaque séquence reçoit les mêmes positions.
         x = tok_emb + pos_emb                                      # (B, T, n_embd)
 
-        # Bloc Transformer : attention puis feed-forward (avec résiduel + LayerNorm)
-        x = self.block(x)                                          # (B, T, n_embd)
+        # n_layer blocs Transformer à la suite : à chaque bloc, les positions
+        # communiquent (attention) puis calculent (feed-forward)
+        x = self.blocks(x)                                         # (B, T, n_embd)
 
         # Normalisation finale
         x = self.ln_f(x)                                           # (B, T, n_embd)
