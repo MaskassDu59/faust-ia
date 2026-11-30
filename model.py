@@ -5,6 +5,8 @@ model.py — Architecture du mini-GPT (codée à la main en PyTorch).
 Étape 2 : + embedding de position (préparation du Transformer).
           Sans attention, le modèle reste un bigramme : chaque position ne voit
           toujours que son propre caractère, mais sait maintenant OÙ il se trouve.
+Étape 3 : + une tête de self-attention : chaque position peut enfin "regarder"
+          les caractères qui la précèdent.
 
 Notations des dimensions :
   B = batch_size  (nombre de séquences traitées en parallèle)
@@ -15,6 +17,65 @@ Notations des dimensions :
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
+
+
+class Head(nn.Module):
+    """
+    Une tête de self-attention "causale" (masquée).
+
+    Idée : chaque position t fabrique trois vecteurs à partir de son x :
+      - query (q) : "ce que je cherche"
+      - key   (k) : "ce que je contiens"
+      - value (v) : "ce que je transmets si on me choisit"
+    Le score entre t et une position précédente s vaut q_t · k_s (produit scalaire) :
+    grand si ce que t cherche ressemble à ce que s contient.
+    La sortie de t est la moyenne des v_s pondérée par ces scores (après softmax),
+    en ne regardant QUE les positions s <= t (jamais le futur).
+    """
+
+    def __init__(self, n_embd, head_size, block_size):
+        super().__init__()
+        self.head_size = head_size
+        # Trois projections linéaires n_embd -> head_size (sans biais, comme nanoGPT)
+        self.key = nn.Linear(n_embd, head_size, bias=False)
+        self.query = nn.Linear(n_embd, head_size, bias=False)
+        self.value = nn.Linear(n_embd, head_size, bias=False)
+
+        # Masque triangulaire inférieur (block_size, block_size) :
+        #   1 0 0 0
+        #   1 1 0 0      ligne t = position qui regarde
+        #   1 1 1 0      colonne s = position regardée
+        #   1 1 1 1      1 = autorisé (s <= t), 0 = interdit (le futur)
+        # register_buffer : ce n'est pas un paramètre appris, mais il suit le modèle
+        # sur le bon device (.to(device)) et est sauvegardé avec lui.
+        self.register_buffer("tril", torch.tril(torch.ones(block_size, block_size)))
+
+    def forward(self, x):
+        B, T, C = x.shape                       # x : (B, T, n_embd)
+        k = self.key(x)                         # (B, T, hs)   hs = head_size
+        q = self.query(x)                       # (B, T, hs)
+
+        # Scores d'affinité entre chaque paire de positions :
+        # (B, T, hs) @ (B, hs, T) -> (B, T, T)
+        # wei[b, t, s] = q_t · k_s
+        # On divise par sqrt(head_size) : sinon les scores deviennent très grands, le
+        # softmax devient presque "tout ou rien" (one-hot) et le modèle apprend mal.
+        wei = q @ k.transpose(-2, -1) * self.head_size ** -0.5   # (B, T, T)
+
+        # On interdit de regarder le futur : les cases au-dessus de la diagonale
+        # passent à -inf, qui donnera une probabilité de 0 après le softmax.
+        # [:T, :T] car la séquence peut être plus courte que block_size (génération).
+        wei = wei.masked_fill(self.tril[:T, :T] == 0, float("-inf"))  # (B, T, T)
+
+        # Softmax sur la dernière dimension : chaque ligne devient des poids
+        # positifs dont la somme vaut 1 ("à quel point je regarde chaque position").
+        wei = F.softmax(wei, dim=-1)            # (B, T, T)
+
+        # Moyenne pondérée des values :
+        # (B, T, T) @ (B, T, hs) -> (B, T, hs)
+        v = self.value(x)                       # (B, T, hs)
+        out = wei @ v                           # (B, T, hs)
+        return out
 
 
 class BigramLanguageModel(nn.Module):
@@ -34,6 +95,10 @@ class BigramLanguageModel(nn.Module):
         # ("où je suis"). Indispensable plus tard : l'attention, à elle seule, ne sait pas
         # dans quel ordre sont les caractères.
         self.position_embedding_table = nn.Embedding(block_size, n_embd)
+
+        # Une tête de self-attention. Pour l'instant head_size = n_embd,
+        # pour que la sortie ait la même taille que l'entrée de lm_head.
+        self.sa_head = Head(n_embd, head_size=n_embd, block_size=block_size)
 
         # Couche linéaire finale ("tête du modèle de langage") :
         # transforme le vecteur de taille n_embd en un score par caractère du vocabulaire.
@@ -58,6 +123,10 @@ class BigramLanguageModel(nn.Module):
         # On ADDITIONNE les deux. pos_emb (T, n_embd) est "diffusé" (broadcasting)
         # sur les B séquences du lot : chaque séquence reçoit les mêmes positions.
         x = tok_emb + pos_emb                                      # (B, T, n_embd)
+
+        # Self-attention : chaque position récupère de l'information
+        # des positions précédentes (communication entre caractères)
+        x = self.sa_head(x)                                        # (B, T, n_embd)
 
         # Scores pour le caractère suivant
         logits = self.lm_head(x)                                   # (B, T, vocab_size)
