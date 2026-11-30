@@ -1,6 +1,19 @@
+# Environnement virtuel Python
 .venv/
+venv/
+
+# Cache Python
 __pycache__/
 *.pyc
-checkpoints/
+
+# Checkpoints du modèle (lourds, régénérables) — on garde juste le dossier
+checkpoints/*
+!checkpoints/.gitkeep
 *.pt
+
+# Données encodées (régénérées par prepare.py)
+*.bin
+*.pkl
+
+# Jupyter
 .ipynb_checkpoints/

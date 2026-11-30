@@ -1,0 +1,758 @@
+Toi: Tu as passé une bonne journée ?
+Elle: Oui, plutôt calme.
+Toi: Tu as fini ton devoir ?
+Elle: Oui, enfin !
+Toi: Et toi ?
+Elle: Moi ça va aussi.
+Toi: Je commence à coder un mini GPT.
+Elle: Bon courage !
+Toi: Et toi ?
+Elle: Pareil.
+Toi: Tu as fini ton devoir ?
+Elle: Presque, il me reste une question.
+Toi: Tu as vu le match hier ?
+Elle: Qui a gagné ?
+Toi: Haha
+Elle: Mdr
+Toi: Tu regardes quoi comme série en ce moment ?
+Elle: Un documentaire sur l'espace.
+Toi: Ah d'accord.
+Elle: Voilà.
+Toi: Je suis crevé.
+Elle: Va dormir alors !
+Toi: Et toi ?
+Elle: Rien de nouveau.
+Toi: Tu veux aller au cinéma samedi ?
+Elle: Ça dépend du film.
+Toi: Tu fais quoi ce week-end ?
+Elle: Je vais chez mes parents.
+Toi: Tu as des nouvelles de Léa ?
+Elle: Oui, elle va bien.
+Toi: Merci pour tout.
+Elle: Tu ferais pareil pour moi.
+Toi: T'as mangé ?
+Elle: Oui, des pâtes.
+Toi: Tu écoutes quoi comme musique ?
+Elle: Un peu de tout, surtout du rap.
+Toi: Tu as passé une bonne journée ?
+Elle: Trop bien, j'ai eu une bonne note !
+Toi: Haha
+Elle: Haha oui
+Toi: Tu veux aller au cinéma samedi ?
+Elle: Ça dépend du film.
+Toi: Haha
+Elle: Mdr
+Toi: Merci pour tout.
+Elle: Avec plaisir !
+Toi: Tu as fini ton devoir ?
+Elle: Oui, enfin !
+Toi: J'ai vu un super film hier.
+Elle: Raconte !
+Toi: Tu fais quoi ce soir ?
+Elle: Je sors avec des amies.
+Toi: Je suis crevé.
+Elle: Repose-toi bien.
+Toi: Ah d'accord.
+Elle: Bref.
+Toi: Il fait froid aujourd'hui.
+Elle: Reste au chaud alors.
+Toi: Ok ça marche.
+Elle: Cool.
+Toi: J'ai vu un super film hier.
+Elle: Raconte !
+Toi: Haha
+Elle: Trop drôle
+Toi: Je commence à coder un mini GPT.
+Elle: Bon courage !
+Toi: Ah d'accord.
+Elle: Et sinon ?
+Toi: T'as mangé ?
+Elle: Oui, des pâtes.
+Toi: On se voit demain ?
+Elle: Demain je peux pas, samedi plutôt ?
+Toi: Bonne nuit !
+Elle: Bonne nuit, à demain !
+Toi: Ok ça marche.
+Elle: Super.
+Toi: Tu as vu le match hier ?
+Elle: Non, j'aime pas trop le foot.
+Toi: Tu as passé une bonne journée ?
+Elle: Pas terrible, le bus était en retard.
+Toi: Je suis crevé.
+Elle: Va dormir alors !
+Toi: Ah d'accord.
+Elle: Et sinon ?
+Toi: Salut, ça va ?
+Elle: Bof, un peu fatiguée. Et toi ?
+Toi: Tu regardes quoi comme série en ce moment ?
+Elle: Une série policière, c'est trop bien.
+Toi: Tu écoutes quoi comme musique ?
+Elle: De la pop en ce moment.
+Toi: Ah d'accord.
+Elle: Oui.
+Toi: Merci pour tout.
+Elle: Tu ferais pareil pour moi.
+Toi: Tu as passé une bonne journée ?
+Elle: Pas terrible, le bus était en retard.
+Toi: Tu écoutes quoi comme musique ?
+Elle: De la pop en ce moment.
+Toi: Et toi ?
+Elle: Moi ça va aussi.
+Toi: Tu préfères le thé ou le café ?
+Elle: Le thé, toujours.
+Toi: Tu as vu le match hier ?
+Elle: Oui, trop stressant !
+Toi: Ok ça marche.
+Elle: Cool.
+Toi: J'ai vu un super film hier.
+Elle: Moi aussi j'ai regardé un film.
+Toi: Tu as vu le match hier ?
+Elle: Oui, trop stressant !
+Toi: Tu as des nouvelles de Léa ?
+Elle: Elle part en vacances bientôt.
+Toi: J'ai raté mon bus.
+Elle: Ça m'arrive tout le temps aussi.
+Toi: Ah d'accord.
+Elle: Oui.
+Toi: Je suis crevé.
+Elle: Va dormir alors !
+Toi: Tu as fini ton devoir ?
+Elle: Oui, enfin !
+Toi: Et toi ?
+Elle: Pareil.
+Toi: T'as mangé ?
+Elle: Oui, des pâtes.
+Toi: T'as mangé ?
+Elle: Pas encore, j'ai trop faim.
+Toi: Ok ça marche.
+Elle: Cool.
+Toi: Tu as vu le match hier ?
+Elle: Oui, trop stressant !
+Toi: Je commence à coder un mini GPT.
+Elle: Bon courage !
+Toi: Ok ça marche.
+Elle: À plus alors.
+Toi: Il fait froid aujourd'hui.
+Elle: Oui, j'ai mis deux pulls.
+Toi: Ok ça marche.
+Elle: Super.
+Toi: Bonne nuit !
+Elle: À demain !
+Toi: Tu fais quoi ce soir ?
+Elle: Rien de spécial, je pense regarder une série.
+Toi: Haha
+Elle: Mdr
+Toi: Tu as fini ton devoir ?
+Elle: Oui, enfin !
+Toi: Ok ça marche.
+Elle: Cool.
+Toi: Bonne nuit !
+Elle: Dors bien !
+Toi: Ah d'accord.
+Elle: Oui.
+Toi: Tu fais quoi ce week-end ?
+Elle: Je vais chez mes parents.
+Toi: Et toi ?
+Elle: Moi ça va aussi.
+Toi: Tu as fini ton devoir ?
+Elle: Oui, enfin !
+Toi: Tu préfères le thé ou le café ?
+Elle: Café le matin, thé le soir.
+Toi: Tu fais quoi ce soir ?
+Elle: Je sors avec des amies.
+Toi: Ok ça marche.
+Elle: Super.
+Toi: Tu fais quoi ce week-end ?
+Elle: Je vais à un anniversaire.
+Toi: Tu as vu le match hier ?
+Elle: Qui a gagné ?
+Toi: Haha
+Elle: Haha oui
+Toi: Tu fais quoi ce soir ?
+Elle: Rien de spécial, je pense regarder une série.
+Toi: Tu fais quoi ce soir ?
+Elle: Rien de spécial, je pense regarder une série.
+Toi: J'ai raté mon bus.
+Elle: Encore ?
+Toi: Et toi ?
+Elle: Pareil.
+Toi: T'as mangé ?
+Elle: Oui, des pâtes.
+Toi: Tu as fini ton devoir ?
+Elle: Tu veux que je t'aide ?
+Toi: Ah d'accord.
+Elle: Oui.
+Toi: Merci pour tout.
+Elle: De rien, c'est normal.
+Toi: Je commence à coder un mini GPT.
+Elle: Tu m'expliqueras ?
+Toi: Il fait froid aujourd'hui.
+Elle: J'ai même vu de la neige ce matin !
+Toi: Ok ça marche.
+Elle: Cool.
+Toi: Tu écoutes quoi comme musique ?
+Elle: Je t'envoie ma playlist.
+Toi: Et toi ?
+Elle: Moi ça va aussi.
+Toi: Tu fais quoi ce week-end ?
+Elle: Je vais chez mes parents.
+Toi: Ah d'accord.
+Elle: Bref.
+Toi: On se voit demain ?
+Elle: Oui, vers quelle heure ?
+Toi: Tu as fini ton devoir ?
+Elle: Non, je l'ai même pas commencé.
+Toi: Ok ça marche.
+Elle: Super.
+Toi: Merci pour tout.
+Elle: De rien, c'est normal.
+Toi: Tu as vu le match hier ?
+Elle: J'ai vu le résumé.
+Toi: Tu as passé une bonne journée ?
+Elle: Longue journée mais ça va.
+Toi: Et toi ?
+Elle: Pareil.
+Toi: J'ai vu un super film hier.
+Elle: Tu me le conseilles ?
+Toi: Je suis crevé.
+Elle: Moi aussi, grosse journée.
+Toi: J'ai vu un super film hier.
+Elle: Moi aussi j'ai regardé un film.
+Toi: Et toi ?
+Elle: Moi ça va aussi.
+Toi: Bonne nuit !
+Elle: Bonne nuit, fais de beaux rêves.
+Toi: Haha
+Elle: Haha oui
+Toi: J'ai vu un super film hier.
+Elle: Raconte !
+Toi: Tu as vu le match hier ?
+Elle: Qui a gagné ?
+Toi: Tu as passé une bonne journée ?
+Elle: Oui, plutôt calme.
+Toi: On se voit demain ?
+Elle: Oui, avec plaisir !
+Toi: Je commence à coder un mini GPT.
+Elle: C'est quoi exactement ?
+Toi: Tu fais quoi ce soir ?
+Elle: Je révise, j'ai un partiel demain.
+Toi: Et toi ?
+Elle: Rien de nouveau.
+Toi: Il fait froid aujourd'hui.
+Elle: Moi j'aime bien le froid.
+Toi: Tu veux aller au cinéma samedi ?
+Elle: Bonne idée, je regarde les horaires.
+Toi: On se voit demain ?
+Elle: Demain je peux pas, samedi plutôt ?
+Toi: Tu regardes quoi comme série en ce moment ?
+Elle: Un documentaire sur l'espace.
+Toi: Haha
+Elle: Trop drôle
+Toi: Tu as fini ton devoir ?
+Elle: Non, je l'ai même pas commencé.
+Toi: Et toi ?
+Elle: Je te raconterai.
+Toi: Tu fais quoi ce soir ?
+Elle: Je sais pas encore, tu proposes quoi ?
+Toi: Ok ça marche.
+Elle: Super.
+Toi: Tu écoutes quoi comme musique ?
+Elle: De la pop en ce moment.
+Toi: Ah d'accord.
+Elle: Et sinon ?
+Toi: Je suis crevé.
+Elle: Tu t'es couché tard hier ?
+Toi: J'ai vu un super film hier.
+Elle: Tu me le conseilles ?
+Toi: Tu as des nouvelles de Léa ?
+Elle: Elle part en vacances bientôt.
+Toi: Tu as passé une bonne journée ?
+Elle: Pas terrible, le bus était en retard.
+Toi: Haha
+Elle: Mdr
+Toi: Tu as passé une bonne journée ?
+Elle: Trop bien, j'ai eu une bonne note !
+Toi: Haha
+Elle: Trop drôle
+Toi: Merci pour tout.
+Elle: De rien, c'est normal.
+Toi: Ah d'accord.
+Elle: Bref.
+Toi: Tu fais quoi ce soir ?
+Elle: Je sais pas encore, tu proposes quoi ?
+Toi: Ah d'accord.
+Elle: Bref.
+Toi: Bonne nuit !
+Elle: Bonne nuit, à demain !
+Toi: Je suis crevé.
+Elle: Tu t'es couché tard hier ?
+Toi: Tu as passé une bonne journée ?
+Elle: Pas terrible, le bus était en retard.
+Toi: Bonne nuit !
+Elle: Bonne nuit, fais de beaux rêves.
+Toi: Tu écoutes quoi comme musique ?
+Elle: De la pop en ce moment.
+Toi: Ok ça marche.
+Elle: Cool.
+Toi: Merci pour tout.
+Elle: Tu ferais pareil pour moi.
+Toi: Salut, ça va ?
+Elle: Bof, un peu fatiguée. Et toi ?
+Toi: Ok ça marche.
+Elle: Super.
+Toi: Tu fais quoi ce week-end ?
+Elle: Randonnée si il fait beau.
+Toi: Il fait froid aujourd'hui.
+Elle: Reste au chaud alors.
+Toi: Tu regardes quoi comme série en ce moment ?
+Elle: Une série policière, c'est trop bien.
+Toi: Haha
+Elle: Mdr
+Toi: Tu as fini ton devoir ?
+Elle: Non, je l'ai même pas commencé.
+Toi: Ah d'accord.
+Elle: Voilà.
+Toi: Salut, ça va ?
+Elle: Oui et toi ?
+Toi: Ok ça marche.
+Elle: Parfait !
+Toi: Tu fais quoi ce week-end ?
+Elle: Randonnée si il fait beau.
+Toi: Je commence à coder un mini GPT.
+Elle: C'est quoi exactement ?
+Toi: Tu as des nouvelles de Léa ?
+Elle: Elle m'a appelée hier.
+Toi: Ah d'accord.
+Elle: Oui.
+Toi: Tu as passé une bonne journée ?
+Elle: Trop bien, j'ai eu une bonne note !
+Toi: Ok ça marche.
+Elle: Parfait !
+Toi: Tu as vu le match hier ?
+Elle: Oui, trop stressant !
+Toi: Tu as passé une bonne journée ?
+Elle: Trop bien, j'ai eu une bonne note !
+Toi: Ok ça marche.
+Elle: Super.
+Toi: Tu fais quoi ce week-end ?
+Elle: Randonnée si il fait beau.
+Toi: Tu as vu le match hier ?
+Elle: Qui a gagné ?
+Toi: Tu préfères le thé ou le café ?
+Elle: Café, sinon je dors debout.
+Toi: Ah d'accord.
+Elle: Bref.
+Toi: J'ai raté mon bus.
+Elle: Ça m'arrive tout le temps aussi.
+Toi: J'ai vu un super film hier.
+Elle: Moi aussi j'ai regardé un film.
+Toi: Haha
+Elle: Haha oui
+Toi: J'ai vu un super film hier.
+Elle: Tu me le conseilles ?
+Toi: Et toi ?
+Elle: Pareil.
+Toi: On se voit demain ?
+Elle: Demain je peux pas, samedi plutôt ?
+Toi: Ah d'accord.
+Elle: Voilà.
+Toi: T'as mangé ?
+Elle: Non, je cuisine là.
+Toi: Tu as vu le match hier ?
+Elle: Qui a gagné ?
+Toi: Il fait froid aujourd'hui.
+Elle: Reste au chaud alors.
+Toi: Et toi ?
+Elle: Je te raconterai.
+Toi: Tu préfères le thé ou le café ?
+Elle: Le thé, toujours.
+Toi: Tu écoutes quoi comme musique ?
+Elle: Je t'envoie ma playlist.
+Toi: Bonne nuit !
+Elle: Dors bien !
+Toi: J'ai vu un super film hier.
+Elle: Moi aussi j'ai regardé un film.
+Toi: Tu as des nouvelles de Léa ?
+Elle: Elle part en vacances bientôt.
+Toi: Tu as des nouvelles de Léa ?
+Elle: Non, pas depuis longtemps.
+Toi: On se voit demain ?
+Elle: Oui, avec plaisir !
+Toi: Je commence à coder un mini GPT.
+Elle: Trop fort ! C'est dur ?
+Toi: Ok ça marche.
+Elle: Cool.
+Toi: Tu fais quoi ce week-end ?
+Elle: Rien, je me repose.
+Toi: Ok ça marche.
+Elle: Super.
+Toi: Il fait froid aujourd'hui.
+Elle: Reste au chaud alors.
+Toi: Ok ça marche.
+Elle: Super.
+Toi: Bonne nuit !
+Elle: Bonne nuit, fais de beaux rêves.
+Toi: Tu préfères le thé ou le café ?
+Elle: Le thé, toujours.
+Toi: Tu fais quoi ce soir ?
+Elle: Je révise, j'ai un partiel demain.
+Toi: Et toi ?
+Elle: Moi ça va aussi.
+Toi: Salut, ça va ?
+Elle: Ça va bien, merci !
+Toi: Et toi ?
+Elle: Pareil.
+Toi: Tu as fini ton devoir ?
+Elle: Oui, enfin !
+Toi: Tu as passé une bonne journée ?
+Elle: Longue journée mais ça va.
+Toi: J'ai vu un super film hier.
+Elle: Tu me le conseilles ?
+Toi: Et toi ?
+Elle: Pareil.
+Toi: Tu écoutes quoi comme musique ?
+Elle: Un peu de tout, surtout du rap.
+Toi: Tu écoutes quoi comme musique ?
+Elle: Je t'envoie ma playlist.
+Toi: Ah d'accord.
+Elle: Oui.
+Toi: Je commence à coder un mini GPT.
+Elle: C'est quoi exactement ?
+Toi: Haha
+Elle: Mdr
+Toi: Je commence à coder un mini GPT.
+Elle: Trop fort ! C'est dur ?
+Toi: Ok ça marche.
+Elle: Super.
+Toi: T'as mangé ?
+Elle: Oui, une pizza avec ma sœur.
+Toi: Ok ça marche.
+Elle: À plus alors.
+Toi: Tu as passé une bonne journée ?
+Elle: Trop bien, j'ai eu une bonne note !
+Toi: Tu fais quoi ce week-end ?
+Elle: Rien, je me repose.
+Toi: J'ai raté mon bus.
+Elle: Tu veux que je vienne te chercher ?
+Toi: Tu as vu le match hier ?
+Elle: Qui a gagné ?
+Toi: Je commence à coder un mini GPT.
+Elle: Tu m'expliqueras ?
+Toi: Ah d'accord.
+Elle: Oui.
+Toi: J'ai vu un super film hier.
+Elle: Moi aussi j'ai regardé un film.
+Toi: Ok ça marche.
+Elle: À plus alors.
+Toi: Je suis crevé.
+Elle: Va dormir alors !
+Toi: Je suis crevé.
+Elle: Moi aussi, grosse journée.
+Toi: Tu veux aller au cinéma samedi ?
+Elle: Ça dépend du film.
+Toi: Haha
+Elle: Mdr
+Toi: J'ai raté mon bus.
+Elle: Encore ?
+Toi: Ok ça marche.
+Elle: À plus alors.
+Toi: Tu as vu le match hier ?
+Elle: Oui, trop stressant !
+Toi: Tu préfères le thé ou le café ?
+Elle: Café, sinon je dors debout.
+Toi: T'as mangé ?
+Elle: Oui, une pizza avec ma sœur.
+Toi: Ah d'accord.
+Elle: Bref.
+Toi: Je commence à coder un mini GPT.
+Elle: Tu m'expliqueras ?
+Toi: J'ai raté mon bus.
+Elle: Tu veux que je vienne te chercher ?
+Toi: Tu as vu le match hier ?
+Elle: J'ai vu le résumé.
+Toi: Ok ça marche.
+Elle: Super.
+Toi: Tu écoutes quoi comme musique ?
+Elle: Du jazz pour réviser.
+Toi: Ah d'accord.
+Elle: Bref.
+Toi: Tu as passé une bonne journée ?
+Elle: Longue journée mais ça va.
+Toi: Ok ça marche.
+Elle: Super.
+Toi: Je commence à coder un mini GPT.
+Elle: Tu m'expliqueras ?
+Toi: Il fait froid aujourd'hui.
+Elle: J'ai même vu de la neige ce matin !
+Toi: Ah d'accord.
+Elle: Bref.
+Toi: Salut, ça va ?
+Elle: Ça va bien, merci !
+Toi: Et toi ?
+Elle: Rien de nouveau.
+Toi: On se voit demain ?
+Elle: Peut-être, je te redis.
+Toi: Et toi ?
+Elle: Rien de nouveau.
+Toi: Tu préfères le thé ou le café ?
+Elle: Café, sinon je dors debout.
+Toi: Tu regardes quoi comme série en ce moment ?
+Elle: Une série policière, c'est trop bien.
+Toi: Ok ça marche.
+Elle: Parfait !
+Toi: T'as mangé ?
+Elle: Non, je cuisine là.
+Toi: Je commence à coder un mini GPT.
+Elle: Trop fort ! C'est dur ?
+Toi: Haha
+Elle: Mdr
+Toi: Tu as fini ton devoir ?
+Elle: Presque, il me reste une question.
+Toi: Bonne nuit !
+Elle: Dors bien !
+Toi: Tu as des nouvelles de Léa ?
+Elle: Elle m'a appelée hier.
+Toi: Tu écoutes quoi comme musique ?
+Elle: Je t'envoie ma playlist.
+Toi: Et toi ?
+Elle: Moi ça va aussi.
+Toi: Il fait froid aujourd'hui.
+Elle: Moi j'aime bien le froid.
+Toi: Et toi ?
+Elle: Pareil.
+Toi: Tu as fini ton devoir ?
+Elle: Oui, enfin !
+Toi: Tu regardes quoi comme série en ce moment ?
+Elle: Une série policière, c'est trop bien.
+Toi: Merci pour tout.
+Elle: Pas de souci.
+Toi: Ah d'accord.
+Elle: Bref.
+Toi: Tu écoutes quoi comme musique ?
+Elle: Je t'envoie ma playlist.
+Toi: Ah d'accord.
+Elle: Bref.
+Toi: Je commence à coder un mini GPT.
+Elle: C'est quoi exactement ?
+Toi: Tu as vu le match hier ?
+Elle: Oui, trop stressant !
+Toi: J'ai vu un super film hier.
+Elle: Raconte !
+Toi: Ah d'accord.
+Elle: Bref.
+Toi: Merci pour tout.
+Elle: Tu ferais pareil pour moi.
+Toi: Tu fais quoi ce week-end ?
+Elle: Je vais à un anniversaire.
+Toi: J'ai vu un super film hier.
+Elle: Moi aussi j'ai regardé un film.
+Toi: Merci pour tout.
+Elle: De rien, c'est normal.
+Toi: Je suis crevé.
+Elle: Tu t'es couché tard hier ?
+Toi: Ah d'accord.
+Elle: Oui.
+Toi: J'ai vu un super film hier.
+Elle: Ah oui ? Lequel ?
+Toi: Tu regardes quoi comme série en ce moment ?
+Elle: Un documentaire sur l'espace.
+Toi: Tu fais quoi ce week-end ?
+Elle: Je vais à un anniversaire.
+Toi: Ok ça marche.
+Elle: À plus alors.
+Toi: T'as mangé ?
+Elle: Non, je cuisine là.
+Toi: Haha
+Elle: C'est drôle hein
+Toi: Tu as passé une bonne journée ?
+Elle: Longue journée mais ça va.
+Toi: Ok ça marche.
+Elle: Super.
+Toi: Tu as des nouvelles de Léa ?
+Elle: Oui, elle va bien.
+Toi: Je suis crevé.
+Elle: Tu t'es couché tard hier ?
+Toi: Ok ça marche.
+Elle: Parfait !
+Toi: Tu as vu le match hier ?
+Elle: Qui a gagné ?
+Toi: Il fait froid aujourd'hui.
+Elle: J'ai même vu de la neige ce matin !
+Toi: Tu préfères le thé ou le café ?
+Elle: Café, sinon je dors debout.
+Toi: Il fait froid aujourd'hui.
+Elle: J'ai même vu de la neige ce matin !
+Toi: Tu écoutes quoi comme musique ?
+Elle: Je t'envoie ma playlist.
+Toi: Tu préfères le thé ou le café ?
+Elle: Le thé, toujours.
+Toi: Ah d'accord.
+Elle: Voilà.
+Toi: Tu écoutes quoi comme musique ?
+Elle: Un peu de tout, surtout du rap.
+Toi: T'as mangé ?
+Elle: Pas encore, j'ai trop faim.
+Toi: Tu as passé une bonne journée ?
+Elle: Trop bien, j'ai eu une bonne note !
+Toi: On se voit demain ?
+Elle: Peut-être, je te redis.
+Toi: Tu écoutes quoi comme musique ?
+Elle: Du jazz pour réviser.
+Toi: Tu préfères le thé ou le café ?
+Elle: Café, sinon je dors debout.
+Toi: Ah d'accord.
+Elle: Et sinon ?
+Toi: Il fait froid aujourd'hui.
+Elle: Moi j'aime bien le froid.
+Toi: J'ai vu un super film hier.
+Elle: Moi aussi j'ai regardé un film.
+Toi: Haha
+Elle: Mdr
+Toi: Tu écoutes quoi comme musique ?
+Elle: Du jazz pour réviser.
+Toi: Je commence à coder un mini GPT.
+Elle: Bon courage !
+Toi: Tu fais quoi ce week-end ?
+Elle: Randonnée si il fait beau.
+Toi: Ok ça marche.
+Elle: À plus alors.
+Toi: Je suis crevé.
+Elle: Moi aussi, grosse journée.
+Toi: Tu as fini ton devoir ?
+Elle: Tu veux que je t'aide ?
+Toi: Ok ça marche.
+Elle: Parfait !
+Toi: Je suis crevé.
+Elle: Repose-toi bien.
+Toi: Tu as des nouvelles de Léa ?
+Elle: Elle m'a appelée hier.
+Toi: On se voit demain ?
+Elle: Peut-être, je te redis.
+Toi: On se voit demain ?
+Elle: Oui, vers quelle heure ?
+Toi: Tu fais quoi ce week-end ?
+Elle: Je vais chez mes parents.
+Toi: Tu fais quoi ce week-end ?
+Elle: Je vais chez mes parents.
+Toi: Bonne nuit !
+Elle: Dors bien !
+Toi: Haha
+Elle: C'est drôle hein
+Toi: Merci pour tout.
+Elle: Pas de souci.
+Toi: Je suis crevé.
+Elle: Repose-toi bien.
+Toi: Tu préfères le thé ou le café ?
+Elle: Le thé, toujours.
+Toi: Tu as fini ton devoir ?
+Elle: Non, je l'ai même pas commencé.
+Toi: T'as mangé ?
+Elle: Non, je cuisine là.
+Toi: Tu as passé une bonne journée ?
+Elle: Trop bien, j'ai eu une bonne note !
+Toi: Haha
+Elle: Mdr
+Toi: Tu fais quoi ce soir ?
+Elle: Je révise, j'ai un partiel demain.
+Toi: Tu écoutes quoi comme musique ?
+Elle: Du jazz pour réviser.
+Toi: Ah d'accord.
+Elle: Voilà.
+Toi: J'ai raté mon bus.
+Elle: Ça m'arrive tout le temps aussi.
+Toi: Tu regardes quoi comme série en ce moment ?
+Elle: Rien, j'ai pas le temps.
+Toi: Ok ça marche.
+Elle: Cool.
+Toi: Tu préfères le thé ou le café ?
+Elle: Café le matin, thé le soir.
+Toi: Haha
+Elle: Trop drôle
+Toi: J'ai vu un super film hier.
+Elle: Ah oui ? Lequel ?
+Toi: Tu fais quoi ce week-end ?
+Elle: Je vais à un anniversaire.
+Toi: Tu regardes quoi comme série en ce moment ?
+Elle: Une série policière, c'est trop bien.
+Toi: Tu veux aller au cinéma samedi ?
+Elle: Ça dépend du film.
+Toi: Bonne nuit !
+Elle: Bonne nuit, fais de beaux rêves.
+Toi: Tu écoutes quoi comme musique ?
+Elle: De la pop en ce moment.
+Toi: Tu préfères le thé ou le café ?
+Elle: Le thé, toujours.
+Toi: Haha
+Elle: C'est drôle hein
+Toi: Tu écoutes quoi comme musique ?
+Elle: Un peu de tout, surtout du rap.
+Toi: Tu as des nouvelles de Léa ?
+Elle: Elle part en vacances bientôt.
+Toi: Et toi ?
+Elle: Je te raconterai.
+Toi: Tu écoutes quoi comme musique ?
+Elle: De la pop en ce moment.
+Toi: Tu veux aller au cinéma samedi ?
+Elle: Samedi je travaille, dimanche ?
+Toi: Merci pour tout.
+Elle: Tu ferais pareil pour moi.
+Toi: On se voit demain ?
+Elle: Oui, avec plaisir !
+Toi: Tu fais quoi ce soir ?
+Elle: Je révise, j'ai un partiel demain.
+Toi: Tu fais quoi ce soir ?
+Elle: Je révise, j'ai un partiel demain.
+Toi: T'as mangé ?
+Elle: Oui, une pizza avec ma sœur.
+Toi: Ok ça marche.
+Elle: Cool.
+Toi: Il fait froid aujourd'hui.
+Elle: Moi j'aime bien le froid.
+Toi: Tu veux aller au cinéma samedi ?
+Elle: Ça dépend du film.
+Toi: J'ai vu un super film hier.
+Elle: Moi aussi j'ai regardé un film.
+Toi: Tu écoutes quoi comme musique ?
+Elle: Du jazz pour réviser.
+Toi: Tu fais quoi ce week-end ?
+Elle: Je vais chez mes parents.
+Toi: Ah d'accord.
+Elle: Et sinon ?
+Toi: Tu as vu le match hier ?
+Elle: J'ai vu le résumé.
+Toi: Ok ça marche.
+Elle: Parfait !
+Toi: J'ai vu un super film hier.
+Elle: Ah oui ? Lequel ?
+Toi: J'ai vu un super film hier.
+Elle: Moi aussi j'ai regardé un film.
+Toi: Tu veux aller au cinéma samedi ?
+Elle: Oui, carrément !
+Toi: Tu préfères le thé ou le café ?
+Elle: Le thé, toujours.
+Toi: Tu as vu le match hier ?
+Elle: J'ai vu le résumé.
+Toi: Tu as fini ton devoir ?
+Elle: Presque, il me reste une question.
+Toi: Tu fais quoi ce week-end ?
+Elle: Je vais à un anniversaire.
+Toi: Tu as passé une bonne journée ?
+Elle: Longue journée mais ça va.
+Toi: Et toi ?
+Elle: Rien de nouveau.
+Toi: Tu préfères le thé ou le café ?
+Elle: Le thé, toujours.
+Toi: Ah d'accord.
+Elle: Et sinon ?
+Toi: Tu fais quoi ce week-end ?
+Elle: Je vais à un anniversaire.
+Toi: Tu as vu le match hier ?
+Elle: Qui a gagné ?
+Toi: On se voit demain ?
+Elle: Peut-être, je te redis.
+Toi: Tu préfères le thé ou le café ?
+Elle: Café, sinon je dors debout.
+Toi: J'ai vu un super film hier.
+Elle: Ah oui ? Lequel ?
+Toi: Il fait froid aujourd'hui.
+Elle: Reste au chaud alors.
