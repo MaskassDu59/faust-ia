@@ -11,6 +11,7 @@ model.py — Architecture du mini-GPT (codée à la main en PyTorch).
 Étape 5 : + feed-forward : après avoir communiqué, chaque position "réfléchit" seule.
 Étape 6 : + connexions résiduelles et LayerNorm, regroupées dans un Block.
 Étape 7 : n_layer blocs empilés les uns sur les autres.
+Étape 8 : + dropout (régularisation contre le sur-apprentissage).
 
 Notations des dimensions :
   B = batch_size  (nombre de séquences traitées en parallèle)
@@ -37,7 +38,7 @@ class Head(nn.Module):
     en ne regardant QUE les positions s <= t (jamais le futur).
     """
 
-    def __init__(self, n_embd, head_size, block_size):
+    def __init__(self, n_embd, head_size, block_size, dropout):
         super().__init__()
         self.head_size = head_size
         # Trois projections linéaires n_embd -> head_size (sans biais, comme nanoGPT)
@@ -53,6 +54,9 @@ class Head(nn.Module):
         # register_buffer : ce n'est pas un paramètre appris, mais il suit le modèle
         # sur le bon device (.to(device)) et est sauvegardé avec lui.
         self.register_buffer("tril", torch.tril(torch.ones(block_size, block_size)))
+
+        # Dropout sur les poids d'attention (voir explication dans Block)
+        self.dropout = nn.Dropout(dropout)
 
     def forward(self, x):
         B, T, C = x.shape                       # x : (B, T, n_embd)
@@ -74,6 +78,9 @@ class Head(nn.Module):
         # Softmax sur la dernière dimension : chaque ligne devient des poids
         # positifs dont la somme vaut 1 ("à quel point je regarde chaque position").
         wei = F.softmax(wei, dim=-1)            # (B, T, T)
+        # Dropout : à l'entraînement, certains liens "t regarde s" sont coupés au
+        # hasard -> le modèle ne peut pas compter sur une seule position précise.
+        wei = self.dropout(wei)                 # (B, T, T)
 
         # Moyenne pondérée des values :
         # (B, T, T) @ (B, T, hs) -> (B, T, hs)
@@ -94,7 +101,7 @@ class MultiHeadAttention(nn.Module):
     n_head têtes de taille head_size -> sortie de taille n_head * head_size (= n_embd).
     """
 
-    def __init__(self, n_embd, n_head, block_size):
+    def __init__(self, n_embd, n_head, block_size, dropout):
         super().__init__()
         # On découpe n_embd entre les têtes : ex. 32 = 4 têtes x 8.
         # Le coût total reste le même qu'une seule grosse tête de 32.
@@ -104,19 +111,21 @@ class MultiHeadAttention(nn.Module):
         # (leurs paramètres sont entraînés et déplacés sur le device).
         # Une liste Python normale [] ne marcherait pas !
         self.heads = nn.ModuleList(
-            [Head(n_embd, head_size, block_size) for _ in range(n_head)]
+            [Head(n_embd, head_size, block_size, dropout) for _ in range(n_head)]
         )
         # Projection finale : mélange les sorties des têtes avant de les ajouter
         # au flux résiduel (voir Block). Sans elle, chaque tête écrirait toujours
         # dans "ses" 8 cases du vecteur.
         self.proj = nn.Linear(n_embd, n_embd)
+        # Dropout sur ce que l'attention ajoute au flux résiduel
+        self.dropout = nn.Dropout(dropout)
 
     def forward(self, x):
         # x : (B, T, n_embd)
         # Chaque tête renvoie (B, T, head_size) ; on les colle sur la dernière
         # dimension (dim=-1) : n_head x (B, T, head_size) -> (B, T, n_head * head_size)
         out = torch.cat([h(x) for h in self.heads], dim=-1)    # (B, T, n_embd)
-        return self.proj(out)                                  # (B, T, n_embd)
+        return self.dropout(self.proj(out))                    # (B, T, n_embd)
 
 
 class FeedForward(nn.Module):
@@ -135,13 +144,14 @@ class FeedForward(nn.Module):
              au flux résiduel (voir Block).
     """
 
-    def __init__(self, n_embd):
+    def __init__(self, n_embd, dropout):
         super().__init__()
         # nn.Sequential : enchaîne les couches dans l'ordre donné
         self.net = nn.Sequential(
             nn.Linear(n_embd, 4 * n_embd),   # (B, T, n_embd)   -> (B, T, 4*n_embd)
             nn.ReLU(),
             nn.Linear(4 * n_embd, n_embd),   # (B, T, 4*n_embd) -> (B, T, n_embd)
+            nn.Dropout(dropout),             # sur ce que le feed-forward ajoute au flux résiduel
         )
 
     def forward(self, x):
@@ -172,14 +182,21 @@ class Block(nn.Module):
         -> entraînement plus stable.
       - Placée AVANT chaque sous-couche ("pre-norm"), comme dans GPT-2 / nanoGPT
         (le papier original la mettait après).
+
+    Dropout (dans l'attention et le feed-forward) : à l'ENTRAÎNEMENT, met à zéro
+    une fraction `dropout` des valeurs au hasard (et multiplie les autres par
+    1 / (1 - dropout) pour garder la même moyenne).
+      - Le modèle ne peut pas compter sur un neurone précis : il doit apprendre
+        des règles robustes au lieu de "réciter" les données par coeur.
+      - En ÉVALUATION / génération (model.eval()), le dropout est désactivé.
     """
 
-    def __init__(self, n_embd, n_head, block_size):
+    def __init__(self, n_embd, n_head, block_size, dropout):
         super().__init__()
         self.ln1 = nn.LayerNorm(n_embd)
-        self.sa = MultiHeadAttention(n_embd, n_head, block_size)
+        self.sa = MultiHeadAttention(n_embd, n_head, block_size, dropout)
         self.ln2 = nn.LayerNorm(n_embd)
-        self.ffwd = FeedForward(n_embd)
+        self.ffwd = FeedForward(n_embd, dropout)
 
     def forward(self, x):
         # x : (B, T, n_embd) — toutes les étapes gardent cette forme,
@@ -191,7 +208,7 @@ class Block(nn.Module):
 
 class BigramLanguageModel(nn.Module):
 
-    def __init__(self, vocab_size, n_embd, block_size, n_head, n_layer):
+    def __init__(self, vocab_size, n_embd, block_size, n_head, n_layer, dropout):
         super().__init__()
         self.block_size = block_size
 
@@ -213,7 +230,7 @@ class BigramLanguageModel(nn.Module):
         # Possible car chaque bloc garde la forme (B, T, n_embd).
         # Chaque bloc a ses PROPRES poids (ce n'est pas le même bloc répété).
         self.blocks = nn.Sequential(
-            *[Block(n_embd, n_head, block_size) for _ in range(n_layer)]
+            *[Block(n_embd, n_head, block_size, dropout) for _ in range(n_layer)]
         )
 
         # LayerNorm finale, avant lm_head (comme GPT-2 / nanoGPT) :

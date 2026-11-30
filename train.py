@@ -22,6 +22,7 @@ block_size = 8         # T : longueur max d'une séquence (contexte)
 n_embd = 32            # C : taille des vecteurs d'embedding
 n_head = 4             # nombre de têtes d'attention (n_embd doit être divisible par n_head)
 n_layer = 4            # nombre de blocs Transformer empilés
+dropout = 0.1          # proportion de valeurs mises à zéro à l'entraînement (0 = désactivé)
 max_iters = 500        # nombre d'étapes d'entraînement
 eval_interval = 100    # tous les combien d'étapes on mesure la loss train/val
 eval_iters = 50        # nombre de lots moyennés pour estimer la loss
@@ -84,7 +85,7 @@ def get_batch(split):
 def estimate_loss():
     """Loss moyenne sur eval_iters lots, pour train et val (moins bruitée qu'un seul lot)."""
     out = {}
-    model.eval()   # mode évaluation (sans effet ici, utile plus tard avec le dropout)
+    model.eval()   # mode évaluation : désactive le dropout pour mesurer la vraie loss
     for split in ("train", "val"):
         losses = torch.zeros(eval_iters)
         for k in range(eval_iters):
@@ -99,7 +100,7 @@ def estimate_loss():
 # ---------------------------------------------------------------------------
 # Modèle et optimiseur
 # ---------------------------------------------------------------------------
-model = BigramLanguageModel(vocab_size, n_embd, block_size, n_head, n_layer).to(device)
+model = BigramLanguageModel(vocab_size, n_embd, block_size, n_head, n_layer, dropout).to(device)
 n_params = sum(p.numel() for p in model.parameters())
 print(f"Paramètres : {n_params:,}")
 print(f"Loss attendue au départ ≈ ln({vocab_size}) = {math.log(vocab_size):.4f}")
@@ -133,6 +134,7 @@ for step in range(max_iters + 1):
 # ---------------------------------------------------------------------------
 # Génération d'un exemple
 # ---------------------------------------------------------------------------
+model.eval()   # IMPORTANT : désactive le dropout pour générer
 contexte = torch.tensor([encode("Toi:")], dtype=torch.long, device=device)  # (1, 4)
 sortie = model.generate(contexte, max_new_tokens=300)                       # (1, 304)
 print("\n--- Exemple de génération ---")
