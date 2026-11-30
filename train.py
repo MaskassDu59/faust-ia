@@ -27,10 +27,10 @@ from model import BigramLanguageModel
 # ---------------------------------------------------------------------------
 # --- modèle
 batch_size = 32        # B : nombre de séquences par lot
-block_size = 8         # T : longueur max d'une séquence (contexte)
-n_embd = 32            # C : taille des vecteurs d'embedding
-n_head = 4             # nombre de têtes d'attention (n_embd doit être divisible par n_head)
-n_layer = 4            # nombre de blocs Transformer empilés
+block_size = 64        # T : longueur max d'une séquence (contexte)
+n_embd = 64            # C : taille des vecteurs d'embedding
+n_head = 2             # nombre de têtes d'attention (n_embd doit être divisible par n_head)
+n_layer = 2            # nombre de blocs Transformer empilés
 dropout = 0.1          # proportion de valeurs mises à zéro à l'entraînement (0 = désactivé)
 # --- entraînement
 max_iters = 500        # nombre d'étapes d'entraînement
