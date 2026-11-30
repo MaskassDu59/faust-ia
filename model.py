@@ -9,6 +9,7 @@ model.py — Architecture du mini-GPT (codée à la main en PyTorch).
           les caractères qui la précèdent.
 Étape 4 : multi-head attention : plusieurs têtes plus petites en parallèle.
 Étape 5 : + feed-forward : après avoir communiqué, chaque position "réfléchit" seule.
+Étape 6 : + connexions résiduelles et LayerNorm, regroupées dans un Block.
 
 Notations des dimensions :
   B = batch_size  (nombre de séquences traitées en parallèle)
@@ -104,12 +105,17 @@ class MultiHeadAttention(nn.Module):
         self.heads = nn.ModuleList(
             [Head(n_embd, head_size, block_size) for _ in range(n_head)]
         )
+        # Projection finale : mélange les sorties des têtes avant de les ajouter
+        # au flux résiduel (voir Block). Sans elle, chaque tête écrirait toujours
+        # dans "ses" 8 cases du vecteur.
+        self.proj = nn.Linear(n_embd, n_embd)
 
     def forward(self, x):
         # x : (B, T, n_embd)
         # Chaque tête renvoie (B, T, head_size) ; on les colle sur la dernière
         # dimension (dim=-1) : n_head x (B, T, head_size) -> (B, T, n_head * head_size)
-        return torch.cat([h(x) for h in self.heads], dim=-1)   # (B, T, n_embd)
+        out = torch.cat([h(x) for h in self.heads], dim=-1)    # (B, T, n_embd)
+        return self.proj(out)                                  # (B, T, n_embd)
 
 
 class FeedForward(nn.Module):
@@ -119,24 +125,67 @@ class FeedForward(nn.Module):
     L'attention = les positions échangent de l'information entre elles.
     Le feed-forward = chaque position traite seule l'information qu'elle a reçue.
 
-    Linear : combinaison des n_embd valeurs de la position
+    Linear : on ÉLARGIT à 4 * n_embd (comme dans le papier "Attention is all you need"
+             et nanoGPT) : plus de place pour calculer
     ReLU   : non-linéarité, max(0, x). Sans elle, empiler des Linear revient à
              une seule grosse Linear : le modèle ne pourrait apprendre que des
              relations "en ligne droite".
+    Linear : on revient à n_embd (projection) pour pouvoir ajouter le résultat
+             au flux résiduel (voir Block).
     """
 
     def __init__(self, n_embd):
         super().__init__()
         # nn.Sequential : enchaîne les couches dans l'ordre donné
         self.net = nn.Sequential(
-            nn.Linear(n_embd, n_embd),
+            nn.Linear(n_embd, 4 * n_embd),   # (B, T, n_embd)   -> (B, T, 4*n_embd)
             nn.ReLU(),
+            nn.Linear(4 * n_embd, n_embd),   # (B, T, 4*n_embd) -> (B, T, n_embd)
         )
 
     def forward(self, x):
         # nn.Linear agit sur la DERNIÈRE dimension : les B*T positions sont
         # traitées indépendamment, avec les mêmes poids.
         return self.net(x)          # (B, T, n_embd) -> (B, T, n_embd)
+
+
+class Block(nn.Module):
+    """
+    Un bloc Transformer : communication (attention) puis calcul (feed-forward),
+    chacun avec une LayerNorm AVANT et une connexion résiduelle AUTOUR.
+
+        x ──┬──► LayerNorm ──► Attention ──►(+)──┬──► LayerNorm ──► FeedForward ──►(+)──►
+            └────────────────────────────────┘   └───────────────────────────────────┘
+                  connexion résiduelle                   connexion résiduelle
+
+    Connexion résiduelle : x = x + f(x) au lieu de x = f(x).
+      - x est une "autoroute" (le flux résiduel) qui traverse tout le réseau ;
+        chaque sous-couche ne fait qu'y AJOUTER une correction.
+      - Pendant la rétropropagation, une addition laisse passer le gradient tel quel :
+        il arrive intact jusqu'aux premières couches, même dans un réseau profond.
+        Sans ça, il se perd (devient minuscule) en traversant couche après couche.
+
+    LayerNorm : pour chaque position, normalise ses n_embd valeurs
+    (moyenne 0, écart-type 1), puis applique une échelle et un décalage appris.
+      - Garde les valeurs dans une plage raisonnable, quelle que soit la profondeur
+        -> entraînement plus stable.
+      - Placée AVANT chaque sous-couche ("pre-norm"), comme dans GPT-2 / nanoGPT
+        (le papier original la mettait après).
+    """
+
+    def __init__(self, n_embd, n_head, block_size):
+        super().__init__()
+        self.ln1 = nn.LayerNorm(n_embd)
+        self.sa = MultiHeadAttention(n_embd, n_head, block_size)
+        self.ln2 = nn.LayerNorm(n_embd)
+        self.ffwd = FeedForward(n_embd)
+
+    def forward(self, x):
+        # x : (B, T, n_embd) — toutes les étapes gardent cette forme,
+        # c'est ce qui permet d'additionner (x + ...).
+        x = x + self.sa(self.ln1(x))       # communication   (B, T, n_embd)
+        x = x + self.ffwd(self.ln2(x))     # calcul          (B, T, n_embd)
+        return x
 
 
 class BigramLanguageModel(nn.Module):
@@ -157,12 +206,14 @@ class BigramLanguageModel(nn.Module):
         # dans quel ordre sont les caractères.
         self.position_embedding_table = nn.Embedding(block_size, n_embd)
 
-        # Multi-head attention : n_head têtes de taille n_embd // n_head.
-        # La sortie concaténée a la taille n_embd, comme l'entrée de lm_head.
-        self.sa_heads = MultiHeadAttention(n_embd, n_head, block_size)
+        # Un bloc Transformer : attention + feed-forward,
+        # avec LayerNorm et connexions résiduelles
+        self.block = Block(n_embd, n_head, block_size)
 
-        # Feed-forward appliqué à chaque position après l'attention
-        self.ffwd = FeedForward(n_embd)
+        # LayerNorm finale, avant lm_head (comme GPT-2 / nanoGPT) :
+        # avec les connexions résiduelles, x n'est jamais normalisé directement,
+        # on le remet donc à l'échelle une dernière fois.
+        self.ln_f = nn.LayerNorm(n_embd)
 
         # Couche linéaire finale ("tête du modèle de langage") :
         # transforme le vecteur de taille n_embd en un score par caractère du vocabulaire.
@@ -188,12 +239,11 @@ class BigramLanguageModel(nn.Module):
         # sur les B séquences du lot : chaque séquence reçoit les mêmes positions.
         x = tok_emb + pos_emb                                      # (B, T, n_embd)
 
-        # Self-attention : chaque position récupère de l'information
-        # des positions précédentes (communication entre caractères)
-        x = self.sa_heads(x)                                       # (B, T, n_embd)
+        # Bloc Transformer : attention puis feed-forward (avec résiduel + LayerNorm)
+        x = self.block(x)                                          # (B, T, n_embd)
 
-        # Feed-forward : chaque position traite seule ce qu'elle a récupéré
-        x = self.ffwd(x)                                           # (B, T, n_embd)
+        # Normalisation finale
+        x = self.ln_f(x)                                           # (B, T, n_embd)
 
         # Scores pour le caractère suivant
         logits = self.lm_head(x)                                   # (B, T, vocab_size)
