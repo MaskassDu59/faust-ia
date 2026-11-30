@@ -7,6 +7,7 @@ model.py — Architecture du mini-GPT (codée à la main en PyTorch).
           toujours que son propre caractère, mais sait maintenant OÙ il se trouve.
 Étape 3 : + une tête de self-attention : chaque position peut enfin "regarder"
           les caractères qui la précèdent.
+Étape 4 : multi-head attention : plusieurs têtes plus petites en parallèle.
 
 Notations des dimensions :
   B = batch_size  (nombre de séquences traitées en parallèle)
@@ -78,9 +79,41 @@ class Head(nn.Module):
         return out
 
 
+class MultiHeadAttention(nn.Module):
+    """
+    Plusieurs têtes d'attention en parallèle, dont on colle (concatène) les sorties.
+
+    Chaque tête a ses propres key/query/value : elle peut donc apprendre à chercher
+    autre chose (ex. une tête suit "qui parle", une autre "la lettre d'avant",
+    une autre la ponctuation...). Avec une seule tête, une position ne pouvait
+    poser qu'UNE question à la fois.
+
+    n_head têtes de taille head_size -> sortie de taille n_head * head_size (= n_embd).
+    """
+
+    def __init__(self, n_embd, n_head, block_size):
+        super().__init__()
+        # On découpe n_embd entre les têtes : ex. 32 = 4 têtes x 8.
+        # Le coût total reste le même qu'une seule grosse tête de 32.
+        assert n_embd % n_head == 0, "n_embd doit être divisible par n_head"
+        head_size = n_embd // n_head
+        # nn.ModuleList : une liste de modules que PyTorch "voit"
+        # (leurs paramètres sont entraînés et déplacés sur le device).
+        # Une liste Python normale [] ne marcherait pas !
+        self.heads = nn.ModuleList(
+            [Head(n_embd, head_size, block_size) for _ in range(n_head)]
+        )
+
+    def forward(self, x):
+        # x : (B, T, n_embd)
+        # Chaque tête renvoie (B, T, head_size) ; on les colle sur la dernière
+        # dimension (dim=-1) : n_head x (B, T, head_size) -> (B, T, n_head * head_size)
+        return torch.cat([h(x) for h in self.heads], dim=-1)   # (B, T, n_embd)
+
+
 class BigramLanguageModel(nn.Module):
 
-    def __init__(self, vocab_size, n_embd, block_size):
+    def __init__(self, vocab_size, n_embd, block_size, n_head):
         super().__init__()
         self.block_size = block_size
 
@@ -96,9 +129,9 @@ class BigramLanguageModel(nn.Module):
         # dans quel ordre sont les caractères.
         self.position_embedding_table = nn.Embedding(block_size, n_embd)
 
-        # Une tête de self-attention. Pour l'instant head_size = n_embd,
-        # pour que la sortie ait la même taille que l'entrée de lm_head.
-        self.sa_head = Head(n_embd, head_size=n_embd, block_size=block_size)
+        # Multi-head attention : n_head têtes de taille n_embd // n_head.
+        # La sortie concaténée a la taille n_embd, comme l'entrée de lm_head.
+        self.sa_heads = MultiHeadAttention(n_embd, n_head, block_size)
 
         # Couche linéaire finale ("tête du modèle de langage") :
         # transforme le vecteur de taille n_embd en un score par caractère du vocabulaire.
@@ -126,7 +159,7 @@ class BigramLanguageModel(nn.Module):
 
         # Self-attention : chaque position récupère de l'information
         # des positions précédentes (communication entre caractères)
-        x = self.sa_head(x)                                        # (B, T, n_embd)
+        x = self.sa_heads(x)                                       # (B, T, n_embd)
 
         # Scores pour le caractère suivant
         logits = self.lm_head(x)                                   # (B, T, vocab_size)
