@@ -19,6 +19,7 @@ from model import BigramLanguageModel
 # ---------------------------------------------------------------------------
 batch_size = 32        # B : nombre de séquences par lot
 block_size = 8         # T : longueur max d'une séquence (contexte)
+n_embd = 32            # C : taille des vecteurs d'embedding
 max_iters = 500        # nombre d'étapes d'entraînement
 eval_interval = 100    # tous les combien d'étapes on mesure la loss train/val
 eval_iters = 50        # nombre de lots moyennés pour estimer la loss
@@ -96,7 +97,7 @@ def estimate_loss():
 # ---------------------------------------------------------------------------
 # Modèle et optimiseur
 # ---------------------------------------------------------------------------
-model = BigramLanguageModel(vocab_size).to(device)
+model = BigramLanguageModel(vocab_size, n_embd, block_size).to(device)
 n_params = sum(p.numel() for p in model.parameters())
 print(f"Paramètres : {n_params:,}")
 print(f"Loss attendue au départ ≈ ln({vocab_size}) = {math.log(vocab_size):.4f}")
