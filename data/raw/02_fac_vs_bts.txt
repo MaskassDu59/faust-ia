@@ -1,0 +1,310 @@
+Elle: Alors le BTS ça dit quoi aujourd'hui
+Toi: On a fait du php toute la journée
+Elle: Ah vous faites encore du php vous
+Toi: Ça fait tourner la moitié du web
+Elle: Oui la moitié qui date de 2005
+Toi: Et vous vous faites quoi à la fac
+Elle: Des maths
+Elle: Encore des maths
+Elle: Et un peu de code pour se détendre
+Toi: Donc je code plus que toi
+Elle: Je réfléchis plus que toi nuance
+
+Toi: Aujourd'hui on a eu un intervenant d'une entreprise
+Elle: Et alors
+Toi: Il nous a montré leur vrai projet, avec le vrai code
+Elle: Ok ça c'est bien
+Elle: Nous on a jamais vu de vrai code
+Elle: Que des exercices sur des listes chaînées
+Toi: C'est pour ça que le BTS c'est concret
+Elle: Mais nous on comprend comment ça marche en dessous
+Toi: Tu sais faire une liste chaînée mais pas un site
+Elle: Je sais faire un site
+Elle: À moitié
+Elle: Le menu marche pas mais c'est un détail
+
+Elle: Tu savais qu'on a 400 personnes en amphi
+Toi: Sérieux?
+Toi: On est 25 dans ma classe
+Elle: 25??
+Elle: Vous êtes au collège en fait
+Toi: Au moins le prof connaît mon prénom
+Elle: Moi le prof il connaît même pas le numéro de la salle
+Elle: Il s'est trompé d'amphi la semaine dernière 🥀
+
+Toi: Tu fais quoi l'année prochaine?
+Elle: L2 normalement
+Elle: Et toi?
+Toi: Deuxième année de BTS et après peut-être une licence pro
+Elle: Donc tu vas finir à la fac
+Elle: Tu vas revenir vers la lumière
+Toi: Je vais revenir avec de l'expérience
+Elle: On t'accueillera avec un amphi de 400 personnes
+Toi: Génial
+
+Elle: J'ai une question sérieuse
+Toi: Vas-y
+Elle: Vous avez des stages en BTS?
+Toi: Ouais deux
+Elle: Ok là je suis jalouse
+Elle: Nous on en a pas avant la L3
+Toi: Je te raconterai
+Elle: Tu me prends dans ton stage en stagiaire de stagiaire
+Toi: Tu feras les cafés
+Elle: Je ferai les cafés ET je corrigerai ton css
+
+Toi: Ton partiel de maths ça s'est passé comment
+Elle: Ne me parle pas de ça
+Toi: À ce point?
+Elle: Il y avait une démonstration par récurrence
+Elle: J'ai écrit "par récurrence c'est évident"
+Toi: Et c'est passé?
+Elle: On verra
+Elle: J'ai confiance en la fatigue du correcteur
+Toi: Nous on a pas de récurrence
+Elle: Vous avez des QCM avec des dessins
+Toi: N'importe quoi
+Elle: Je plaisante
+Elle: Un peu
+
+Elle: Sarah m'a demandé c'est quoi la différence entre la fac et le BTS
+Toi: Et t'as dit quoi
+Elle: Que le BTS c'est la fac mais avec des horaires de lycée
+Toi: C'est pas faux
+Toi: Et la fac c'est le BTS mais où personne vérifie si t'es là
+Elle: C'est pas faux non plus
+Elle: Bon on est d'accord pour une fois
+
+Toi: On a fait du SQL aujourd'hui
+Elle: Nous aussi
+Toi: Ah bon?
+Elle: Enfin on a fait de l'algèbre relationnelle
+Toi: C'est quoi ça
+Elle: C'est du SQL mais avec des lettres grecques
+Toi: Pourquoi
+Elle: Jsp franchement
+Elle: Pour souffrir je pense
+Toi: Le BTS gagne encore
+Elle: Tu marques pas de points tant que j'ai pas dit que t'avais gagné
+
+Elle: Tu sais que vous avez fait de l'anglais aujourd'hui et pas nous
+Toi: Comment tu sais ça
+Elle: T'as mis une story de ton cours
+Toi: Ah oui
+Elle: Vous avez encore des cours d'anglais
+Elle: C'est mignon
+Toi: Ça sert dans le dev l'anglais
+Elle: Je lis la doc en anglais tous les jours moi
+Toi: Avec un traducteur
+Elle: Avec un traducteur oui mais je la lis
+
+Toi: Mon prof de dev il nous fait faire un vrai site pour une asso
+Elle: Nan mais attends
+Elle: Un vrai site pour des vraies gens?
+Toi: Ouais pour un club de sport
+Elle: Trop bieeen
+Elle: Ok là le BTS a un point
+Elle: Un seul
+Toi: Je le note
+Elle: Nous notre projet c'est un jeu du pendu en terminal
+Toi: C'est bien aussi
+Elle: Me prends pas en pitié 💔
+
+Elle: Les gens de ma promo pensent que le BTS c'est facile
+Toi: Et toi tu penses quoi
+Elle: Je pense qu'ils ont jamais fait de php
+Toi: Merci
+Elle: Et que vous avez beaucoup de devoirs
+Elle: Toi t'as toujours un truc à rendre
+Toi: Ouais c'est un peu le principe
+Elle: Bon je te défends quand même
+Elle: Mais je te le dirai jamais en face
+Toi: Tu viens de me l'écrire
+Elle: Écrire c'est pas en face
+
+Toi: Pourquoi t'as choisi la fac au fait
+Elle: Honnêtement?
+Toi: Ouais
+Elle: Je savais pas trop ce que je voulais faire
+Elle: La licence ça me laissait le temps de choisir
+Elle: Et j'aimais bien l'idée de comprendre comment marche un ordi en vrai, pas juste l'utiliser
+Elle: Et toi le BTS?
+Toi: Je voulais coder vite et avoir des stages
+Elle: C'est logique
+Elle: Bon on a fait les bons choix tous les deux
+Toi: On dirait
+Elle: Mais la fac un peu plus
+
+Elle: Votre prof il vous appelle par votre prénom?
+Toi: Oui
+Elle: Le nôtre il nous appelle "mesdames messieurs"
+Elle: Comme si on était 400 notaires
+Toi: Ptdr
+Elle: Jsuis morte la première fois
+Elle: J'ai regardé derrière moi pour voir à qui il parlait
+
+Toi: On a un contrôle sur les réseaux demain
+Elle: Les réseaux comme dans les adresses ip?
+Toi: Ouais les masques de sous-réseau tout ça
+Elle: Ah ça on l'a pas encore fait
+Elle: Tu m'expliqueras
+Toi: Si j'ai compris moi-même
+Elle: Tkt tu vas gérer
+Elle: Et si tu rates je dirai que c'est la faute du BTS
+Toi: Merci pour le soutien
+Elle: Toujours là
+
+Elle: Bon j'ai réfléchi
+Elle: Le BTS c'est pas mal en fait
+Toi: Qu'est-ce qui t'arrive
+Elle: Rien
+Elle: J'ai juste eu 4h de maths aujourd'hui
+Toi: Ah voilà
+Elle: Demain je reprendrai mes moqueries normalement
+Toi: Je m'en doutais
+
+Toi: T'as cours à quelle heure demain
+Elle: 8h
+Elle: Et je finis à 18h30
+Toi: Nous on finit à 17h
+Elle: Vous êtes en vacances en fait
+Toi: On commence à 8h aussi
+Elle: Oui mais vous avez une sonnerie
+Elle: Moi personne me dit quand c'est fini, le prof continue jusqu'à ce que quelqu'un parte
+Toi: Ptdr
+Elle: C'est la loi de la jungle
+
+Elle: Le resto U aujourd'hui c'était un crime
+Toi: C'était quoi
+Elle: Des pâtes
+Elle: Sans sauce
+Elle: Avec un yaourt
+Toi: Nous la cantine c'est pas mieux
+Elle: Vous avez une cantine?
+Elle: Avec des plateaux et des petites assiettes?
+Toi: Oui
+Elle: Je vous envie un peu
+Elle: Les pâtes sans sauce m'ont brisée 🥀
+
+Toi: On a eu nos notes du semestre
+Elle: Alors?
+Toi: 14 de moyenne
+Elle: Ok bien joué
+Elle: Nous on a pas encore les nôtres
+Elle: À la fac les notes elles arrivent quand le prof se souvient qu'on existe
+Toi: Genre quand?
+Elle: Genre en février
+Elle: Pour un partiel de décembre
+Toi: Le suspense
+
+Elle: Tu bosses à la bibliothèque toi?
+Toi: Le cdi du lycée parfois
+Elle: Le cdi
+Elle: C'est trop mignon
+Toi: Arrête
+Elle: Moi je vais à la bu
+Elle: Il y a 3 étages et des gens qui révisent depuis 7h du matin
+Elle: C'est un peu effrayant
+Toi: Et toi tu révises?
+Elle: Moi je vais à la bu pour avoir l'air de réviser
+Elle: C'est différent
+
+Toi: Mon prof dit qu'avec un BTS on trouve du travail direct
+Elle: Le mien dit qu'avec une licence on peut faire un master
+Toi: Donc encore des études
+Elle: Oui mais après on gagne plus
+Toi: Après 5 ans
+Elle: C'est un investissement
+Toi: Moi en 5 ans j'aurai déjà de l'expérience
+Elle: Bon ok tu marques un point
+Elle: Ne t'habitue pas
+
+Elle: Il y a un mec de ma promo qui vient en cours en pyjama
+Toi: Sérieux?
+Elle: Un vrai pyjama avec des nuages
+Toi: Ça passerait pas chez nous
+Elle: À la fac tout passe
+Elle: Personne te connaît, personne te juge
+Elle: Je réfléchis à le faire aussi
+
+Toi: Vous avez des devoirs maison à la fac?
+Elle: Des projets oui
+Elle: Mais personne vérifie si on bosse entre deux
+Toi: Nous on a des trucs à rendre chaque semaine
+Elle: Vous êtes surveillés comme des petits enfants
+Toi: Et vous vous rendez tout la veille
+Elle: ...
+Elle: Pas faux
+
+Elle: Sarah veut se réorienter en BTS
+Toi: Ah ouais?
+Elle: Elle trouve qu'il y a trop de théorie
+Toi: Elle a raison
+Elle: Ne commence pas
+Toi: Je dis juste qu'elle a raison
+Elle: Je te présente Sarah demain, vous allez bien vous entendre, vous êtes tous les deux des traîtres 💔
+
+Toi: C'est quoi un TD à la fac exactement
+Elle: C'est comme un cours mais en petit groupe
+Elle: Genre 30 personnes
+Toi: 30 c'est petit pour toi
+Elle: Après l'amphi de 400 oui 30 c'est intime
+Toi: Et vous faites quoi en TD
+Elle: Des exercices
+Elle: Et on attend que quelqu'un d'autre réponde au tableau
+
+Elle: L'alternance ça existe en BTS?
+Toi: Oui certains le font
+Elle: Donc ils sont payés pour aller en cours
+Toi: Payés pour travailler en entreprise et aller en cours
+Elle: Je suis en train de remettre en question tous mes choix
+Toi: Tu peux faire une licence pro en alternance après
+Elle: Ne me tente pas
+
+Toi: J'ai vu ton planning, t'as un trou de 4h le mardi
+Elle: Oui
+Elle: Le trou de la mort
+Toi: Tu fais quoi pendant 4h
+Elle: Je mange, je dors à la bu, je regarde un épisode
+Elle: Et je regrette de pas être rentrée chez moi
+Toi: Nous on a pas de trous
+Elle: Vous avez pas de liberté non plus
+
+Elle: Tu vas te moquer
+Toi: Probablement
+Elle: Je me suis trompée de bâtiment ce matin
+Elle: J'ai assisté à 10 minutes d'un cours de droit
+Toi: Ptdr
+Toi: T'as rien remarqué?
+Elle: Si quand le prof a parlé du code civil
+Elle: J'ai cru que c'était un langage
+Toi: Ça n'arriverait pas au BTS
+Elle: Parce que vous avez qu'un bâtiment
+
+Toi: Tu trouves pas qu'on se ressemble un peu nos études
+Elle: Si un peu
+Elle: On fait du code, on galère sur les mêmes bugs
+Elle: La différence c'est que toi tu fais des sites pour des vraies gens et moi je prouve des théorèmes que personne m'a demandés
+Toi: Dit comme ça
+Elle: Mais au moins on peut s'aider
+Elle: Ça c'est cool
+Toi: Ouais
+
+Elle: Le BTS ça a des vacances différentes de la fac?
+Toi: Je crois qu'on a les vacances scolaires
+Elle: Nous on a une semaine à la Toussaint et c'est tout jusqu'à Noël
+Toi: Nous on a eu deux semaines
+Elle: DEUX
+Elle: Ok le BTS c'est vraiment le lycée
+Toi: Le lycée avec des vacances, oui
+Elle: Je suis jalouse et je l'assume
+
+Toi: Je pense que le meilleur c'est de faire les deux
+Elle: Comment ça
+Toi: BTS puis licence pro, comme ça t'as la pratique et la théorie
+Elle: Mmh
+Elle: C'est un peu malin
+Elle: Je déteste quand t'as raison
+Toi: Ça arrive souvent alors
+Elle: Non ça arrive une fois par mois
+Elle: Et t'as utilisé celle de décembre

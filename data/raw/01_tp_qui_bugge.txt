@@ -1,0 +1,366 @@
+Toi: T'as réussi le tp de js?
+Elle: Lequel
+Elle: Ah celui avec le fetch
+Elle: Nan mais attends j'ai passé 2h dessus
+Elle: Ma page affichait rien du tout
+Toi: Et c'était quoi?
+Elle: J'avais oublié le await
+Elle: Un mot. UN mot 🥀
+Toi: Classique
+Elle: Le pire c'est que la console me disait rien
+Elle: Elle me mettait juste [object Promise] comme si c'était normal
+Toi: Bah techniquement c'était normal
+Elle: Toi tu te tais
+
+Elle: Faustine tu peux m'aider
+Elle: Attends c'est moi Faustine
+Elle: Je voulais dire est-ce que TU peux m'aider
+Toi: Mdr vas-y
+Elle: J'ai un div qui veut pas se centrer
+Toi: T'as mis display flex sur le parent?
+Elle: Oui
+Toi: Et justify-content center?
+Elle: Oui
+Toi: Et align-items center?
+Elle: ...
+Elle: Je reviens
+Toi: Ptdr
+Elle: Ça marche
+Elle: Je préfère pas en parler
+
+Toi: J'ai un bug de fou sur mon projet php
+Elle: Raconte
+Toi: Mon formulaire envoie rien, le $_POST est vide
+Elle: T'as mis method="post" sur le form?
+Toi: Oui
+Elle: Et les input ils ont un name?
+Toi: Ils ont un id
+Elle: Voilà
+Elle: Sans name ça part pas
+Toi: Sérieux?
+Elle: Sérieux
+Elle: C'est validé, la fac a battu le BTS
+Toi: Ça compte pas t'as eu de la chance
+
+Elle: Jvais lancer mon pc par la fenêtre
+Toi: Qu'est-ce qui se passe
+Elle: Mon tp de C
+Elle: Segmentation fault
+Elle: C'est tout ce qu'il me dit
+Elle: Pas de ligne, pas d'explication, rien
+Toi: T'as un pointeur qui pointe nulle part
+Elle: Merci j'avais deviné
+Elle: Mais lequel
+Toi: Mets des printf partout
+Elle: C'est ça la méthode?
+Toi: C'est MA méthode
+Elle: Ok je tente
+Elle: Trouvé
+Elle: J'avais fait un malloc de la mauvaise taille
+Toi: Bien joué
+Elle: Le C c'est pas un langage c'est une punition
+
+Toi: Tu fais quoi
+Elle: Je débugge
+Toi: Encore?
+Elle: Toujours
+Elle: Ma boucle elle s'arrête jamais
+Toi: T'as incrémenté ton i?
+Elle: Bien sûr que oui
+Elle: Attends
+Elle: Non
+Toi: Mdr
+Elle: Fais comme si t'avais rien vu
+
+Elle: T'es là?
+Toi: Ouais
+Elle: Tu connais git?
+Toi: Un peu pourquoi
+Elle: J'ai fait un truc
+Elle: Et maintenant j'ai des <<<<<<< HEAD partout dans mon code
+Toi: C'est un conflit de merge
+Elle: Ok mais comment je le tue
+Toi: Tu ouvres le fichier, tu gardes la bonne version et tu supprimes les lignes avec les chevrons
+Elle: Les deux versions sont bonnes
+Elle: Enfin je crois
+Toi: Alors tu fusionnes à la main
+Elle: Sarah a modifié la même fonction que moi sans me prévenir
+Elle: Je vais la merge elle aussi
+Toi: Ptdr
+Elle: Bon c'est réglé
+Elle: Merci t'es un vrai
+Toi: Je sais
+
+Toi: Le prof nous a donné un code de base qui marche même pas
+Elle: Noooon
+Elle: Chez nous aussi ça arrive
+Elle: Genre la correction du td avait une erreur de syntaxe
+Toi: Et vous avez rien dit?
+Elle: Si un mec l'a dit devant tout l'amphi
+Elle: Le prof a dit "c'est pour voir si vous suivez"
+Toi: Le classique
+Elle: Jsuis morte il était tellement gêné
+
+Elle: J'ai une question bête
+Toi: Vas-y
+Elle: Pk 0.1 + 0.2 ça fait pas 0.3 en js
+Toi: Ah ça c'est les flottants
+Toi: L'ordi stocke les nombres en binaire et 0.1 tombe pas pile
+Elle: Donc l'ordinateur sait pas compter
+Toi: En gros
+Elle: Et on lui confie des avions
+Toi: Dit comme ça
+Elle: Je vais plus jamais prendre l'avion
+
+Toi: Ça avance ton site?
+Elle: Non
+Elle: J'ai tout cassé en voulant rendre le menu responsive
+Elle: Sur téléphone le menu prend tout l'écran
+Elle: Et on peut plus le fermer
+Toi: T'as mis un media query?
+Elle: J'en ai mis 4
+Toi: C'est peut-être ça le problème
+Elle: Peut-être
+Elle: Je les supprime tous et je recommence
+Toi: Courage
+Elle: Ce site va me tuer avant que je le finisse 🥀
+
+Elle: Il est quelle heure
+Toi: 23h40
+Elle: Le tp est à rendre à minuit
+Toi: Et t'en es où?
+Elle: Ça compile
+Toi: C'est déjà ça
+Elle: Ça compile mais ça fait pas ce qu'il faut
+Toi: Rends-le quand même
+Elle: Ouais je mets un commentaire "ça marche presque"
+Toi: Honnête
+Elle: Toujours
+
+Toi: Tu peux regarder un truc pour moi
+Elle: Envoie
+Toi: Ma requête sql renvoie rien alors que la table est pleine
+Elle: Montre la requête
+Toi: SELECT * FROM livres WHERE titre = 'harry'
+Elle: Le titre c'est exactement "harry"?
+Toi: Non c'est le titre complet
+Elle: Bah voilà
+Elle: Faut un LIKE '%harry%'
+Toi: Ah ouais
+Toi: Merci
+Elle: Ça fera 5 euros
+Toi: Je te paye en chips
+Elle: Accepté
+
+Elle: J'ai trouvé mon bug
+Elle: Ça fait 3 jours que je le cherche
+Toi: C'était quoi
+Elle: Une majuscule
+Elle: J'avais écrit getElementByID au lieu de getElementById
+Toi: Aïe
+Elle: Le js aurait pu me prévenir
+Elle: Il m'a juste dit "is not a function"
+Elle: Merci mon reuf très utile
+Toi: Au moins t'oublieras plus
+Elle: J'ai écrit Id sur un post-it et je l'ai collé sur mon écran
+
+Toi: Tu sais déboguer avec le débogueur de vs code?
+Elle: Le quoi
+Toi: Le truc avec les points d'arrêt
+Elle: Ah les petits points rouges
+Elle: Je pensais que c'était décoratif
+Toi: Mdr non
+Toi: Tu cliques à gauche du numéro de ligne et le programme s'arrête là
+Toi: Après tu peux voir toutes tes variables
+Elle: Attends
+Elle: Depuis le début je pouvais voir mes variables sans console.log??
+Toi: Oui
+Elle: J'ai perdu des années de ma vie
+Elle: Bon je teste
+Elle: Ok c'est incroyable 🔥
+Toi: Bienvenue dans le futur
+
+Elle: Ton code php il marche?
+Toi: Ouais enfin
+Elle: Bravo
+Elle: C'était quoi le problème
+Toi: Un point-virgule
+Elle: Mdr on est pareils
+Elle: Toute notre carrière ça va être des points-virgules
+Toi: C'est triste mais vrai
+
+Toi: Faustine
+Elle: Hm
+Toi: Pk mon css change rien
+Elle: T'as vidé le cache?
+Toi: Non
+Elle: Ctrl+F5
+Toi: ...
+Toi: Ça marche
+Elle: De rien
+Elle: Je note dans mon carnet des victoires
+
+Elle: Le python me déteste
+Toi: Qu'est-ce qu'il t'a fait
+Elle: IndentationError
+Elle: J'ai rien touché je te jure
+Toi: T'as mélangé des tabulations et des espaces
+Elle: Comment tu sais
+Toi: Parce que tout le monde le fait une fois
+Elle: Bon ok c'est réglé
+Elle: Mais c'est quand même un langage qui se vexe pour des espaces
+
+Toi: Mon image s'affiche pas sur ma page
+Elle: Montre le chemin
+Toi: src="C:/Users/moi/Bureau/projet/img/logo.png"
+Elle: Ah
+Elle: Non
+Elle: Faut un chemin relatif
+Elle: Genre img/logo.png
+Toi: Pourquoi
+Elle: Parce que le jour où tu mets ton site en ligne ton bureau il part pas avec
+Toi: Logique
+Elle: Je sais je suis brillante
+
+Elle: Tu sais la différence entre == et === toi
+Toi: Le triple vérifie aussi le type
+Elle: Ok donc c'est pour ça que "5" == 5 ça me dit vrai
+Toi: Voilà
+Elle: Le js est trop gentil en fait
+Elle: Il dit oui à tout
+Toi: Utilise toujours le triple
+Elle: C'est noté
+Elle: Le double est banni de ma vie
+
+Toi: T'es encore réveillée?
+Elle: Ouais
+Elle: J'ai fait npm install
+Elle: Et maintenant j'ai 847 vulnérabilités
+Toi: Mdr c'est normal ça
+Elle: C'est NORMAL??
+Toi: Ça arrive tout le temps, c'est des petites dépendances pas à jour
+Elle: Mon ordi va se faire pirater à cause d'un tp
+Toi: Mais non
+Toi: Va dormir
+Elle: Je peux pas dormir avec 847 vulnérabilités 🥀
+
+Elle: Bon j'ai un nouveau bug
+Toi: Évidemment
+Elle: Mon serveur veut pas se lancer
+Elle: Il me dit port 3000 already in use
+Toi: T'as un autre serveur lancé
+Elle: Non
+Toi: Regarde tes terminaux
+Elle: J'en ai 6 ouverts
+Elle: Ok peut-être que si
+Toi: Ferme-les
+Elle: C'est fait
+Elle: Ça marche
+Elle: Je vais faire semblant que ça s'est pas passé
+
+Toi: C'est quoi une erreur CORS
+Elle: Ah ça
+Elle: C'est le navigateur qui bloque ta requête parce que le serveur a pas dit qu'il t'autorisait
+Toi: Et comment je règle ça
+Elle: Côté serveur faut ajouter un header
+Elle: J'ai eu le problème la semaine dernière, j'ai passé une soirée entière à lire des forums et au final c'était une ligne à ajouter
+Toi: Une ligne?
+Elle: Une ligne
+Elle: Je t'envoie
+Toi: Merci t'es la meilleure
+Elle: Je sais mais c'est bien que tu le dises
+
+Elle: Pk mon tableau il se trie n'importe comment
+Toi: Montre
+Elle: [10, 1, 5, 2].sort() ça me donne 1, 10, 2, 5
+Toi: Le sort trie comme du texte par défaut
+Elle: Pourquoi il ferait ça
+Toi: Faut lui donner une fonction de comparaison
+Elle: Le js a vraiment des choix de vie étranges
+
+Toi: Ça marche sur mon pc mais pas sur celui du lycée
+Elle: La phrase maudite
+Toi: Je sais
+Elle: T'as installé quoi chez toi que t'as pas là-bas
+Toi: Jsp une extension php peut-être
+Elle: Voilà c'est ça
+Elle: Regarde le message d'erreur et cherche le nom de l'extension
+Toi: Ok je regarde demain
+Elle: Tiens-moi au courant
+
+Elle: Ça fait 20 minutes que je modifie mon code et rien change
+Toi: T'as enregistré le fichier?
+Elle: Bien sûr
+Elle: ...
+Elle: Il y a un petit rond blanc sur l'onglet
+Toi: Mdr
+Elle: J'active la sauvegarde automatique
+Elle: Plus jamais ça
+
+Toi: Ma fonction récursive fait planter tout le programme
+Elle: Stack overflow?
+Toi: Ouais
+Elle: T'as oublié le cas de base
+Toi: Comment tu sais
+Elle: Parce que la fac m'a traumatisée avec la récursivité
+Elle: On a fait que ça pendant un mois
+Toi: Ok j'ai rajouté le if
+Toi: Ça marche
+Elle: La fac sauve encore le BTS
+Toi: Ça compte pas
+
+Elle: J'ai une variable qui s'appelle nombreDeTrucs et une qui s'appelle nombreDeTruc
+Toi: Pourquoi
+Elle: Bonne question
+Elle: Et évidemment j'utilise la mauvaise
+Toi: Renomme-les
+Elle: En quoi
+Toi: Des noms qui veulent dire quelque chose
+Elle: Ok je mets truc1 et truc2
+Toi: Faustine
+Elle: Je plaisante
+
+Toi: T'as compris le tp sur les classes en js?
+Elle: Moyen
+Elle: Le this j'ai pas compris
+Toi: Personne a compris le this
+Elle: Ça me rassure
+Toi: En gros c'est l'objet sur lequel t'appelles la méthode
+Elle: Et pourquoi dans ma fonction il vaut undefined
+Toi: Parce que t'as utilisé une fonction normale et pas une fonction fléchée
+Elle: Attends je vérifie
+Elle: Oui
+Elle: Bon le this et moi on va devoir parler
+
+Elle: J'ai réussi
+Toi: Réussi quoi
+Elle: Mon formulaire de contact
+Elle: Il envoie le message, il vérifie l'email, il affiche un petit message vert
+Elle: Le petit message vert il est trop beau 🔥
+Toi: Bravo
+Toi: Il marche si je mets un email faux?
+Elle: Teste pas stp
+Elle: Laisse-moi vivre ce moment
+
+Toi: J'ai un z-index de 9999 et mon menu est toujours derrière
+Elle: Le parent il a un position?
+Toi: Euh
+Elle: Le z-index marche que si l'élément a une position
+Toi: Ah
+Elle: Et baisse ton z-index, 9999 c'est un appel à l'aide
+Toi: Mdr ok
+
+Elle: Je crois que j'ai cassé linux
+Toi: Qu'est-ce que t'as fait
+Elle: J'ai copié une commande d'un forum
+Toi: Faustine non
+Elle: Faustine oui
+Elle: Maintenant le terminal veut plus de mon mot de passe
+Toi: C'était quoi la commande
+Elle: Jsp un truc avec chmod
+Toi: Bon
+Toi: On regarde ça ensemble demain à la pause
+Elle: Merci
+Elle: Je toucherai plus à rien d'ici là
+Elle: Promis
+Elle: Enfin presque

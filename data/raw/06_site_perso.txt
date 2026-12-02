@@ -1,0 +1,305 @@
+Elle: J'ai recommencé mon site
+Toi: Encore?
+Elle: Oui
+Elle: Mais cette fois c'est la bonne
+Toi: Tu as dit ça les 3 dernières fois
+Elle: Les 3 dernières fois je le pensais pas vraiment
+
+Toi: Il ressemble à quoi ton site maintenant
+Elle: Pour l'instant c'est une page blanche avec mon prénom
+Toi: Minimaliste
+Elle: Exactement
+Elle: C'est un choix artistique
+Toi: C'est surtout que t'as rien fait
+Elle: Aussi
+
+Elle: Tu préfères un fond sombre ou clair
+Toi: Sombre
+Elle: Moi aussi
+Elle: Mais si je mets sombre tout le monde fait sombre
+Toi: Fais les deux avec un bouton
+Elle: Nan mais attends c'est une super idée
+Elle: Un bouton pour changer le thème
+Toi: Voilà
+Elle: Je vais passer 3 jours sur ce bouton
+Toi: Je sais
+
+Toi: Tu mets quoi sur ton site au final
+Elle: Mes projets de la fac
+Elle: Une page sur moi
+Elle: Et une page secrète avec mes peluches
+Toi: Une page secrète?
+Elle: Oui faut cliquer 5 fois sur mon logo
+Toi: C'est un easter egg
+Elle: C'est la meilleure partie du site
+
+Elle: J'ai fait le bouton du thème
+Toi: Ça marche?
+Elle: Oui
+Elle: Mais quand on recharge la page ça revient en clair
+Toi: Faut stocker le choix dans le localStorage
+Elle: Le quoi
+Toi: Un petit stockage dans le navigateur
+Elle: Ok je cherche
+Elle: Ça marche
+Elle: Le localStorage est mon nouveau meilleur ami
+Toi: Je suis remplacé
+Elle: Un peu oui
+
+Toi: Tu veux l'héberger où ton site
+Elle: Jsp
+Elle: C'est payant d'avoir un site?
+Toi: Pas forcément, il y a des hébergeurs gratuits pour les sites statiques
+Elle: Et le nom de domaine?
+Toi: Ça c'est quelques euros par an
+Elle: Ok je vais économiser
+Elle: Fini les peluches pendant un mois
+Toi: Tu vas tenir?
+Elle: Non
+
+Elle: Mon site est trop moche
+Toi: Montre
+Elle: Non
+Toi: Pourquoi tu m'en parles alors
+Elle: Pour que tu me dises qu'il est pas moche
+Toi: Je peux pas le dire sans le voir
+Elle: Ok je t'envoie une capture
+Toi: Il est pas moche
+Toi: Il est juste un peu vide
+Elle: Vide c'est mieux que moche
+Elle: Je prends
+
+Toi: T'as choisi quelle police?
+Elle: J'en ai essayé 30
+Toi: 30??
+Elle: Et je suis revenue à la première
+Toi: Classique
+Elle: Mais maintenant je sais pourquoi c'est la bonne
+
+Elle: Je viens de voir le site d'une fille de ma promo
+Elle: Il est incroyable
+Elle: Avec des animations partout
+Toi: Et?
+Elle: Et maintenant j'ai envie de tout jeter
+Toi: Ne jette rien
+Toi: Ton site c'est le tien, pas besoin qu'il ressemble au sien
+Elle: Mmh
+Elle: T'as raison
+Elle: Mais je vais quand même ajouter une petite animation
+Toi: Une seule
+Elle: Une seule promis
+
+Toi: Elle est où ton animation
+Elle: Sur le titre
+Elle: Il apparaît lettre par lettre
+Toi: C'est stylé
+Elle: Et le logo tourne
+Toi: Tu avais dit une seule
+Elle: Et les boutons rebondissent
+Toi: Faustine
+Elle: Ok j'ai un problème
+
+Elle: Tu peux tester mon site sur ton téléphone
+Toi: Vas-y envoie
+Toi: Le texte dépasse de l'écran
+Elle: Noooon
+Elle: Sur mon téléphone ça marche
+Toi: T'as quoi comme téléphone
+Elle: Un grand
+Toi: Moi un petit
+Elle: Je déteste les petits téléphones maintenant
+Toi: Rajoute un media query
+Elle: Je sais je sais
+
+Toi: Tu codes ton site avec un framework ou à la main?
+Elle: À la main
+Elle: Html, css et un peu de js
+Toi: Pourquoi pas un framework?
+Elle: Parce que je veux comprendre tout ce qui se passe
+Elle: Et parce que la dernière fois que j'ai installé un framework j'ai eu 847 vulnérabilités
+Toi: Ah oui je me souviens
+Elle: Le traumatisme est encore là
+
+Elle: J'ai une question existentielle
+Toi: Vas-y
+Elle: Je mets une photo de moi sur mon site ou pas
+Toi: Tu veux?
+Elle: Jsp
+Elle: Ça fait plus pro mais ça me gêne un peu
+Toi: Tu peux mettre un dessin ou un avatar
+Elle: Oh oui
+Elle: Je peux mettre un dessin de Monsieur Tofu
+Toi: Ça fera moins pro
+Elle: Ça fera plus moi
+
+Toi: Ça fait une semaine que t'as pas parlé de ton site
+Elle: Oui
+Toi: Tu l'as abandonné?
+Elle: Je l'ai mis en pause
+Toi: C'est pareil
+Elle: Non une pause c'est temporaire
+Elle: J'ai juste eu des partiels
+Elle: Et une nouvelle saison d'anime
+Toi: Surtout la saison d'anime
+Elle: ...
+Elle: Surtout la saison d'anime
+
+Elle: J'ai repris mon site
+Elle: Et j'ai tout compris d'un coup
+Toi: Compris quoi
+Elle: Pourquoi mon css marchait pas
+Elle: J'avais 3 fichiers css différents qui se marchaient dessus
+Toi: Pourquoi t'avais 3 fichiers
+Elle: Parce que j'avais recommencé 3 fois sans supprimer les anciens
+Toi: Logique
+Elle: Maintenant j'en ai qu'un et tout est beau 🔥
+
+Toi: Ton site il a combien de pages maintenant
+Elle: 4
+Elle: Accueil, projets, à propos et la page secrète
+Toi: Et contact?
+Elle: Ah
+Elle: J'ai oublié qu'il fallait que les gens puissent me contacter
+Toi: C'est un peu le but
+Elle: Je pensais que le but c'était de montrer mes peluches
+
+Elle: Mon site est en ligne
+Toi: Sérieux?
+Elle: Oui
+Elle: Il existe sur internet pour de vrai
+Toi: Bravo
+Toi: Envoie le lien
+Elle: Je l'ai envoyé à ma mère d'abord
+Toi: Et elle a dit quoi
+Elle: "C'est joli ma chérie mais c'est quoi"
+Toi: Ptdr
+Elle: Ok je t'envoie à toi
+
+Toi: J'ai regardé ton site
+Elle: Et??
+Toi: Il est vraiment bien
+Toi: Le bouton du thème est trop propre
+Elle: Merci
+Elle: Ça me fait plaisir que tu dises ça
+Elle: Après tous mes recommencements
+Toi: T'as trouvé la page secrète
+Elle: Non c'est toi qui dois la trouver
+Toi: Ah oui
+Toi: Ok trouvée
+Toi: Il y a beaucoup de peluches
+Elle: Il y en a 23 et elles méritent toutes d'être sur internet
+
+Elle: Tu crois qu'un recruteur regardera mon site
+Toi: Peut-être pour un stage plus tard
+Elle: Il va voir la page des peluches
+Toi: Seulement s'il clique 5 fois sur le logo
+Elle: Et s'il le fait?
+Toi: Alors c'est quelqu'un de curieux et il va t'adorer
+Elle: Bonne réponse
+
+Toi: T'as mis un favicon?
+Elle: Un quoi
+Toi: La petite icône dans l'onglet
+Elle: Ah
+Elle: Non j'ai le globe par défaut
+Toi: Ça fait pas fini
+Elle: Je mets quoi
+Toi: Ton logo en petit
+Elle: Ou la tête de Monsieur Tofu
+Toi: Tu vas tout mettre avec Monsieur Tofu
+Elle: Oui c'est mon identité visuelle
+
+Elle: Quelqu'un m'a envoyé un message via mon formulaire de contact
+Toi: Qui?
+Elle: Un robot qui vend des lunettes de soleil
+Toi: Ptdr
+Elle: Mais ça veut dire que le formulaire marche
+Toi: C'est vrai
+Elle: Mon premier client c'est un robot
+Elle: Je suis fière quand même
+
+Toi: Tu devrais ajouter ton github sur ton site
+Elle: Mon github c'est 4 projets de tp
+Toi: C'est mieux que rien
+Elle: Il y a un projet qui s'appelle "test"
+Elle: Et un qui s'appelle "test2"
+Toi: Renomme-les
+Elle: Ou je les cache
+Elle: Ouais je les cache
+
+Elle: J'ai encore envie de recommencer mon site
+Toi: Non
+Elle: Juste le design
+Toi: Non
+Elle: Juste les couleurs
+Toi: Ok les couleurs mais tu gardes tout le reste
+Elle: Marché conclu
+Elle: Je te préviens c'est du rose maintenant
+Toi: Je m'en doutais
+
+Toi: Combien de temps t'as passé sur ton site au total
+Elle: Je préfère pas compter
+Toi: Plus de 50h?
+Elle: Plus de 50h oui
+Toi: Pour 4 pages
+Elle: Pour 4 pages parfaites
+Elle: Et un bouton de thème légendaire
+
+Elle: Mon site s'affiche plus
+Toi: Comment ça
+Elle: Page blanche
+Elle: Avec rien
+Toi: Ouvre la console
+Elle: Il y a une erreur dans mon js
+Elle: J'ai oublié une accolade
+Toi: Une seule accolade fait planter tout le site
+Elle: Oui le web est fragile
+Elle: Comme moi
+Toi: Mdr
+
+Toi: Tu veux pas faire un blog sur ton site
+Elle: Un blog sur quoi
+Toi: Tes projets, ce que t'apprends
+Elle: Mmh
+Elle: J'écris pas très bien
+Toi: Tu écris super bien quand tu me racontes tes bugs
+Elle: C'est vrai que mes bugs c'est un bon sujet
+Elle: Je pourrais faire une série
+Elle: "Les erreurs de Faustine, épisode 1 : l'await"
+Toi: Ça ferait un excellent blog
+
+Elle: J'ai mis un compteur de visites sur mon site
+Toi: Et ça dit quoi
+Elle: 12 visites
+Toi: C'est bien
+Elle: 9 c'est moi
+Elle: 2 c'est toi
+Elle: Et 1 c'est le robot des lunettes
+
+Toi: J'ai une idée pour ton site
+Elle: Dis
+Toi: Une petite section avec les animes que t'as vus et ta note
+Elle: Nan mais attends
+Elle: Avec des étoiles?
+Toi: Ouais
+Elle: Et des commentaires très injustes?
+Toi: Évidemment
+Elle: C'est validé, je commence ce soir
+
+Elle: J'ai montré mon site à ma prof de web
+Toi: Et?
+Elle: Elle a dit que c'était propre et qu'elle aimait bien le bouton du thème
+Toi: Le bouton est validé par une professionnelle
+Elle: Oui
+Elle: Je vais l'imprimer et l'accrocher dans ma chambre
+Toi: Le bouton?
+Elle: Le compliment
+
+Toi: Tu sais que ton site c'est un vrai projet de portfolio maintenant
+Elle: Tu crois?
+Toi: Oui t'as tout fait toute seule, du design au code
+Elle: Ça fait bizarre de le voir comme ça
+Elle: Pour moi c'était juste mon petit site
+Toi: C'est les deux
+Elle: Merci
+Elle: Ça me donne envie de continuer

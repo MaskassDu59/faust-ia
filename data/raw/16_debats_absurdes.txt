@@ -1,0 +1,273 @@
+Elle: Question sérieuse
+Elle: Les chips nature ou les chips au paprika
+Toi: Paprika
+Elle: Je te croyais différent
+Toi: Quoi?
+Elle: Les chips nature c'est la base
+Elle: Le paprika c'est pour cacher le goût
+Toi: Le paprika c'est le goût
+Elle: Je vais devoir réfléchir à notre amitié 💔
+
+Toi: Les céréales avant le lait ou le lait avant les céréales
+Elle: Les céréales avant évidemment
+Toi: Ok on est d'accord
+Elle: Les gens qui mettent le lait avant sont des monstres
+Toi: Mon frère fait ça
+Elle: Je suis désolée pour ta famille
+
+Elle: Un hot-dog c'est un sandwich?
+Toi: Non
+Elle: Pourquoi non
+Toi: Parce que c'est un hot-dog
+Elle: C'est du pain avec un truc dedans
+Elle: Comme un sandwich
+Toi: Mais le pain est pas coupé en deux
+Elle: Il est coupé à moitié
+Toi: Donc c'est un demi-sandwich
+Elle: Ok j'accepte cette réponse
+
+Toi: Les tabs ou les espaces
+Elle: Les espaces
+Toi: Pourquoi
+Elle: Parce que le python m'a traumatisée avec les tabs
+Toi: Moi tabs
+Elle: Nan mais attends
+Elle: Tu veux vraiment ouvrir ce débat?
+Toi: Oui
+Elle: Les vrais développeurs utilisent des espaces
+Toi: Les vrais développeurs utilisent ce que l'éditeur met tout seul
+Elle: ...
+Elle: Ok c'est un bon point
+
+Elle: Est-ce que l'eau est mouillée
+Toi: Quoi?
+Elle: L'eau, elle est mouillée ou elle mouille les choses
+Toi: Pourquoi tu penses à ça
+Elle: J'étais sous la douche
+Toi: Elle mouille les choses
+Toi: Elle est pas mouillée elle-même
+Elle: Mais si je mets de l'eau dans de l'eau
+Toi: Faustine il est 1h du matin
+Elle: Les meilleures questions viennent à 1h du matin
+
+Toi: Pizza à l'ananas
+Elle: Oui
+Toi: Oui?
+Elle: Oui j'aime ça
+Elle: Le sucré salé c'est bien
+Toi: C'est un crime
+Elle: Le crime c'est le paprika sur les chips
+Toi: On en reparle pas
+Elle: On en reparlera toujours
+
+Elle: Si t'étais une peluche tu serais quoi
+Toi: Je sais pas
+Elle: Réfléchis
+Toi: Un ours?
+Elle: Trop classique
+Elle: Toi t'es un petit dragon sérieux
+Toi: Comme celui que j'ai acheté
+Elle: Exactement
+Elle: Il te ressemble, c'est pour ça que tu l'as choisi
+Toi: Et toi tu serais quoi
+Elle: Un chat tout mou évidemment
+Toi: Monsieur Tofu
+Elle: Monsieur Tofu c'est moi en peluche 🔥
+
+Toi: Est-ce que les cartes avec des chats c'est du vrai code
+Elle: Hein?
+Toi: Les cours où on apprend avec des blocs, genre pour les enfants
+Elle: Ah le code avec des blocs
+Elle: Oui c'est du vrai code
+Elle: C'est juste joli
+Toi: Moi je dis que non
+Elle: C'est de la programmation avec des couleurs
+Elle: Le css aussi c'est des couleurs et tu dis que c'est du code
+Toi: Je dis jamais que le css c'est du code
+Elle: Ah oui c'est vrai
+Elle: Ce débat c'est un piège
+
+Elle: Le css c'est un langage de programmation
+Toi: Non
+Elle: Si
+Toi: Il y a pas de boucles, pas de conditions
+Elle: Il y a des media queries
+Elle: C'est des conditions
+Toi: C'est pas pareil
+Elle: Tu dis ça parce que t'as peur du css
+Toi: Je dis ça parce que c'est vrai
+Elle: Je vais en parler à ma prof de web
+Elle: Elle va te détruire
+
+Toi: Le meilleur moment de la journée c'est le matin ou le soir
+Elle: Le soir
+Elle: Le matin c'est un crime contre l'humanité
+Toi: Le matin il y a moins de bruit
+Elle: Le matin il y a des cours à 8h
+Toi: Pas le week-end
+Elle: Le week-end le matin n'existe pas
+Elle: Je me réveille directement l'après-midi
+
+Elle: Tu préfères avoir des bras de spaghetti ou des jambes de spaghetti
+Toi: Pourquoi tu poses cette question
+Elle: Réponds
+Toi: Les bras
+Elle: Pourquoi
+Toi: Je peux encore marcher
+Elle: Mais tu peux plus coder
+Toi: Je code avec la voix
+Elle: Ok t'as réfléchi plus que moi
+
+Toi: Dans les jeux de monstres, le meilleur starter
+Elle: Le feu
+Toi: L'eau
+Elle: Le feu c'est le plus stylé
+Toi: L'eau c'est le plus utile
+Elle: Je m'en fiche de l'utile
+Elle: Je veux de la flamme 🔥
+Toi: T'es vraiment pas stratégique
+Elle: Je suis passionnée, c'est différent
+
+Elle: Les gens qui mettent leur téléphone sans mode silencieux au cinéma
+Toi: Je déteste
+Elle: Moi aussi
+Elle: Enfin un débat où on est d'accord
+Toi: C'est pas un débat si on est d'accord
+Elle: C'est un débat contre eux
+
+Toi: Le mode sombre est meilleur que le mode clair
+Elle: Oui
+Toi: On est encore d'accord
+Elle: Pour l'éditeur de code oui
+Elle: Mais pour mon site je fais les deux
+Toi: Avec le bouton légendaire
+Elle: Avec le bouton légendaire 🔥
+
+Elle: Le gâteau au chocolat ou la tarte aux pommes
+Toi: Gâteau au chocolat
+Elle: Moi tarte aux pommes
+Toi: Sérieux?
+Elle: Oui ma grand-mère en fait une incroyable
+Elle: Avec de la cannelle
+Toi: Ah si c'est ta grand-mère ça compte pas
+Elle: Pourquoi
+Toi: Une tarte de grand-mère bat tout
+Elle: C'est vrai
+Elle: Ma grand-mère bat ton gâteau
+
+Toi: On peut faire confiance à quelqu'un qui aime pas les chiens
+Elle: Hmm
+Elle: Ça dépend
+Elle: S'il aime les chats oui
+Toi: Et s'il aime aucun animal
+Elle: Alors non
+Elle: C'est suspect
+Toi: Tu juges vite
+Elle: Je juge efficacement
+
+Elle: Tu te lèves dès que le réveil sonne ou tu fais snooze
+Toi: Snooze une fois
+Elle: Une seule?
+Toi: Oui
+Elle: Moi 6 fois
+Toi: 6??
+Elle: J'ai mis 6 réveils
+Elle: Le dernier c'est la chanson de Noah avec les klaxons
+Toi: Ça marche?
+Elle: C'est le seul qui marche
+
+Toi: Les chaussettes dans les sandales
+Elle: Non
+Toi: C'est confortable pourtant
+Elle: Non
+Toi: Tu es sûre?
+Elle: Si tu fais ça je fais semblant de pas te connaître
+Toi: Même en hiver?
+Elle: En hiver tu mets des chaussures comme un humain
+
+Elle: Si tu pouvais avoir un super pouvoir
+Toi: Voler
+Elle: Classique
+Toi: Et toi
+Elle: Débugger un code juste en le regardant
+Toi: C'est un pouvoir très précis
+Elle: C'est le pouvoir le plus utile de l'univers
+Elle: Je serais millionnaire
+Toi: Moi je volerais au-dessus de toi pendant que tu débuggues
+Elle: Tu peux voler, moi je serai riche
+
+Toi: Le meilleur jour de la semaine
+Elle: Le vendredi
+Toi: Le samedi
+Elle: Le vendredi il y a l'épisode de mon anime
+Elle: Et l'espoir du week-end
+Toi: Le samedi c'est le week-end en vrai
+Elle: Oui mais le samedi tu penses déjà au lundi
+Toi: Pas moi
+Elle: Tu es une personne équilibrée, je te déteste
+
+Elle: Est-ce que Monsieur Tofu est un vrai chat
+Toi: Non c'est une peluche
+Elle: Mais dans son cœur
+Toi: Les peluches ont pas de cœur
+Elle: Retire ça tout de suite
+Toi: Ok Monsieur Tofu a un cœur
+Elle: Merci
+Elle: Il t'avait entendu 💔
+
+Toi: Le chocolat noir ou au lait
+Elle: Au lait
+Toi: Noir
+Elle: Le chocolat noir c'est pour les gens qui aiment souffrir
+Toi: C'est plus sain
+Elle: Je suis pas là pour être saine, je suis là pour être heureuse
+
+Elle: Tu crois que les poissons ont soif
+Toi: Quoi?
+Elle: Ils vivent dans l'eau mais est-ce qu'ils ont soif
+Toi: Où est-ce que tu vas chercher tout ça
+Elle: Dans mon cerveau
+Elle: Il travaille beaucoup quand je dois réviser
+Toi: Il travaille sur les mauvaises choses
+Elle: Il travaille sur les choses importantes
+
+Toi: Les messages vocaux ou les messages écrits
+Elle: Écrits
+Elle: Toujours
+Toi: Pourquoi
+Elle: Parce que les vocaux de 3 minutes pour dire oui c'est un crime
+Toi: Ma mère fait ça
+Elle: Ma mère aussi
+Elle: Elles devraient se rencontrer
+Toi: Et faire des vocaux ensemble
+Elle: L'enfer 🥀
+
+Elle: Ok dernier débat de la soirée
+Toi: Vas-y
+Elle: On est meilleurs amis ou juste amis
+Toi: Pourquoi tu demandes ça
+Elle: Pour savoir
+Toi: Meilleurs amis je pense
+Elle: Ok bonne réponse
+Elle: C'était un test et tu as réussi
+Toi: Et si j'avais dit juste amis
+Elle: Je t'aurais retiré de la ferme
+
+Toi: Les jeux vidéo c'est de l'art
+Elle: Oui évidemment
+Toi: Mon prof de culture G dit que non
+Elle: Ton prof a jamais pleuré pour un petit robot
+Toi: Probablement pas
+Elle: Envoie-le jouer au jeu du robot
+Elle: Il reviendra changé
+Toi: Je vais pas envoyer un jeu à mon prof
+Elle: Tu as peur de le faire pleurer
+
+Elle: Tu préfères l'été ou l'hiver
+Toi: L'été
+Elle: L'hiver
+Toi: Il fait froid et il fait nuit à 17h
+Elle: Oui mais il y a les plaids, le chocolat chaud et les soirées anime
+Elle: L'été il fait trop chaud pour serrer une peluche
+Toi: C'est ton critère principal
+Elle: C'est le critère le plus important de la vie

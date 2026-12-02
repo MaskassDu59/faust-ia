@@ -1,0 +1,262 @@
+Elle: Le CSS est un langage de sorcellerie
+Toi: Qu'est-ce qui se passe encore
+Elle: J'ai changé la marge d'un bouton
+Elle: Et c'est le footer qui a bougé
+Toi: Comment
+Elle: Personne sait
+Elle: Même pas moi
+
+Toi: Tu utilises flexbox ou grid
+Elle: Flexbox
+Toi: Pourquoi pas grid
+Elle: Parce que j'ai déjà mis 3 mois à comprendre flexbox
+Elle: Je vais pas recommencer
+Toi: Grid c'est plus simple pour les grilles
+Elle: Le nom est assez clair oui
+Elle: Bon je vais regarder
+Elle: Mais si ça marche pas c'est ta faute
+
+Elle: Ok grid c'est incroyable
+Toi: Je te l'avais dit
+Elle: J'ai fait une galerie de photos en 4 lignes
+Elle: Avec flexbox ça m'aurait pris une journée
+Toi: Bienvenue
+Elle: Je me sens trahie par toutes ces années de flexbox 💔
+
+Toi: Tu choisis comment tes couleurs
+Elle: Au feeling
+Toi: Et ça donne quoi
+Elle: Du rose
+Elle: Toujours du rose
+Toi: Tu devrais utiliser une palette
+Elle: J'ai une palette
+Elle: Rose clair, rose moyen et rose foncé
+Toi: C'est une palette honnête
+
+Elle: Pourquoi mon texte est flou sur certains écrans
+Toi: T'as mis un transform?
+Elle: Oui un petit scale sur le titre
+Toi: Ça peut flouter le texte parfois
+Elle: Même le css a des problèmes de vue
+Toi: Comme toi avec ta prof qui écrit petit
+Elle: Ne me rappelle pas
+
+Toi: J'ai un problème avec mon css
+Elle: Enfin c'est ton tour
+Toi: Mes deux colonnes sont pas de la même hauteur
+Elle: T'utilises quoi
+Toi: Des float
+Elle: Des FLOAT?
+Elle: On est en 2026
+Toi: C'est le code du prof
+Elle: Ah alors c'est pas ta faute
+Elle: Mets un display flex sur le parent et oublie les float pour toujours
+Toi: Ça marche
+Elle: Le bon vieux flex sauve encore
+
+Elle: Je viens de découvrir les variables css
+Toi: Les --couleur tout ça?
+Elle: Oui
+Elle: Je peux changer tout mon rose d'un coup
+Toi: C'est pratique
+Elle: C'est révolutionnaire
+Elle: Je change mon rose toutes les 5 minutes maintenant
+
+Toi: C'est quoi le truc le plus dur en css selon toi
+Elle: Centrer un truc verticalement
+Elle: Même si maintenant je sais faire
+Elle: Le traumatisme reste
+Toi: Et après?
+Elle: Les marges qui fusionnent
+Elle: Deux marges de 20 qui donnent 20 au lieu de 40
+Toi: Ah oui le margin collapse
+Elle: C'est de la magie noire
+
+Elle: J'ai mis une animation sur mon bouton
+Elle: Il grossit quand on passe dessus
+Toi: Sympa
+Elle: Mais il pousse tous les autres éléments
+Toi: Utilise transform scale au lieu de changer la taille
+Elle: Pourquoi c'est différent
+Toi: Transform change pas la place que l'élément prend dans la page
+Elle: Ok ça marche
+Elle: Tu connais trop de choses sur le css pour quelqu'un qui fait du php
+Toi: Je souffre aussi
+
+Toi: Tu fais tes sites d'abord sur papier?
+Elle: Oui je dessine
+Elle: Avec des carrés et des flèches
+Toi: Et ça ressemble au site à la fin?
+Elle: Jamais
+Elle: Mais ça me donne une direction
+
+Elle: Pourquoi ma page a une barre de défilement horizontale
+Toi: T'as un élément trop large
+Elle: Lequel
+Toi: Mets une bordure rouge sur tout pour voir
+Elle: Comment
+Toi: * { outline: 1px solid red }
+Elle: Ok c'est très moche
+Elle: Mais je vois le coupable
+Elle: C'est une image de 2000 pixels
+Toi: Mets-lui un max-width à 100 %
+Elle: Merci
+Elle: Cette astuce va me sauver la vie
+
+Toi: T'aimes bien les sites avec beaucoup d'animations?
+Elle: Oui mais pas trop
+Elle: Un site qui bouge partout ça donne mal à la tête
+Toi: Donc t'as retiré les tiennes?
+Elle: J'en ai gardé deux
+Toi: Lesquelles
+Elle: Le titre et le logo
+Elle: Les boutons qui rebondissaient c'était trop
+Toi: Bonne décision
+
+Elle: J'ai essayé de faire un dégradé
+Toi: Et?
+Elle: Ça ressemble à un site de 2008
+Toi: Ptdr
+Elle: Rose vers violet avec une ombre
+Toi: Ça peut être un style
+Elle: Non
+Elle: Je supprime tout
+Elle: Le dégradé est mort ce soir 🥀
+
+Toi: T'as une police préférée?
+Elle: Oui
+Elle: Mais je dis pas son nom
+Toi: Pourquoi
+Elle: Parce que si tout le monde l'utilise elle sera moins spéciale
+Toi: C'est un secret d'état
+Elle: C'est un secret de designer
+
+Elle: Le dark mode c'est plus dur que je pensais
+Toi: Pourquoi
+Elle: Mon rose est illisible sur fond noir
+Elle: Et mes ombres se voient plus
+Toi: Faut changer les couleurs pour chaque thème
+Elle: Donc deux fois plus de travail
+Toi: Les variables css vont t'aider
+Elle: Ah c'est vrai
+Elle: Mes variables vont enfin servir à quelque chose d'utile
+
+Toi: J'ai fait un site tout en noir et blanc
+Elle: Pourquoi
+Toi: J'avais pas d'idée pour les couleurs
+Elle: Envoie
+Toi: Voilà
+Elle: Ok c'est sobre
+Elle: Mets juste une couleur pour les liens et les boutons
+Toi: Laquelle
+Elle: N'importe laquelle sauf le rose
+Elle: Le rose c'est à moi
+
+Elle: Tu sais ce que j'ai appris aujourd'hui
+Toi: Non
+Elle: Que les icônes peuvent être des polices
+Toi: Ah oui les polices d'icônes
+Elle: Je pensais que c'était des images depuis le début
+Elle: Ma vie est un mensonge
+
+Toi: Pourquoi mon bouton change pas de couleur au survol
+Elle: Montre ton css
+Toi: button:hover { color: blue }
+Elle: Ça change la couleur du texte
+Elle: Toi tu veux le fond
+Toi: Ah
+Elle: background-color
+Toi: Je suis bête
+Elle: Non c'est le css qui est mal nommé
+
+Elle: J'ai fait un petit loader en css pur
+Elle: Un cercle qui tourne
+Toi: Sans js?
+Elle: Sans js
+Elle: Juste une bordure et une animation
+Toi: Stylé
+Elle: Je l'ai regardé tourner pendant 10 minutes
+Elle: C'est très apaisant
+Toi: Tu vas en mettre un sur ton site?
+Elle: Mon site charge trop vite pour en avoir besoin
+Elle: C'est un problème de riche
+
+Toi: Comment tu fais pour que ton site soit beau sur tous les écrans
+Elle: Je commence par le téléphone
+Toi: Et après?
+Elle: Après j'agrandis pour l'ordi
+Toi: Pourquoi dans ce sens
+Elle: Parce que c'est plus facile d'ajouter de la place que d'en enlever
+Elle: Ma prof appelle ça le mobile first
+Toi: C'est malin
+Elle: C'est ma prof qui est maline
+
+Elle: Il y a un pixel qui dépasse sur ma page
+Toi: Un seul?
+Elle: Un seul
+Elle: Et je le vois à chaque fois
+Toi: Personne d'autre va le voir
+Elle: Moi je le vois
+Elle: Ça fait 1h que je le cherche
+Toi: Laisse-le vivre
+Elle: Jamais
+
+Toi: Tu l'as trouvé ton pixel?
+Elle: Oui
+Elle: C'était une bordure de 1px sur un div invisible
+Toi: Un div invisible?
+Elle: Un div que j'avais oublié depuis 2 semaines
+Elle: Il vivait sa vie caché dans mon code
+Toi: Le squatteur
+Elle: Je l'ai expulsé 🔥
+
+Elle: Je crois que j'aime vraiment le design
+Toi: Ça se voit
+Elle: Genre peut-être plus que le code
+Toi: Tu peux faire les deux, il y a des métiers entre les deux
+Elle: Comme quoi
+Toi: Développeuse front, intégratrice, designer UI
+Elle: Mmh
+Elle: Développeuse front ça me plaît bien
+Toi: Ça te va bien
+
+Toi: Tu peux me conseiller pour mon site d'asso
+Elle: Bien sûr
+Elle: Montre
+Toi: Voilà
+Elle: Alors
+Elle: Le texte est trop petit
+Elle: Les boutons sont trop près les uns des autres
+Elle: Et pourquoi il y a 4 polices différentes
+Toi: Chaque membre du groupe a mis la sienne
+Elle: Choisissez-en une
+Elle: Une seule
+Toi: On va voter
+Elle: Les votes c'est comme ça qu'on finit avec 4 polices
+
+Elle: Est-ce que c'est grave d'utiliser !important
+Toi: C'est pas grave mais c'est souvent signe que ton css est mal organisé
+Elle: J'en ai mis 14
+Toi: Ah
+Elle: Oui
+Elle: Je crois que mon css est mal organisé
+
+Toi: Comment tu fais tes ombres
+Elle: Je les fais très légères
+Elle: Genre presque invisibles
+Toi: Pourquoi
+Elle: Parce que les grosses ombres noires ça fait vieux
+Elle: Une ombre doit se sentir, pas se voir
+Toi: C'est profond ça
+Elle: Je suis une artiste
+
+Elle: J'ai ouvert mon site sur un vieux navigateur
+Toi: Et alors?
+Elle: Plus rien est à sa place
+Elle: Mon grid est devenu une liste
+Elle: Mes couleurs ont disparu
+Toi: C'est quel navigateur
+Elle: Celui de l'ordi de ma grand-mère
+Toi: Bon personne va visiter ton site depuis là
+Elle: Ma grand-mère si
+Elle: Je vais devoir la faire passer à un nouveau navigateur

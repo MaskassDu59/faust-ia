@@ -1,0 +1,284 @@
+Toi: Tu me conseilles quoi pour ce week-end
+Elle: À regarder, à lire ou à jouer?
+Toi: À regarder
+Elle: Un film ou une série?
+Toi: Un film
+Elle: Ok je connais un film d'animation parfait
+Elle: Une fille qui travaille dans des bains pour esprits
+Toi: Ça a l'air bizarre
+Elle: C'est bizarre et magnifique
+Elle: Tu me remercieras lundi 🔥
+
+Toi: J'ai regardé ton film
+Elle: Et??
+Toi: C'était trop beau
+Elle: N'est-ce pas
+Toi: Le dragon blanc
+Elle: Le dragon blanc oui
+Elle: J'ai pleuré la première fois que je l'ai vu
+Toi: J'ai pas pleuré
+Elle: T'as eu les yeux qui piquent
+Toi: Un peu
+Elle: C'est pareil
+
+Elle: À ton tour de me conseiller un truc
+Toi: Un jeu?
+Elle: Oui
+Toi: Un jeu de puzzle où tu dois comprendre une langue inventée
+Elle: Une langue inventée?
+Toi: Oui tu dois deviner ce que les mots veulent dire
+Elle: Nan mais attends
+Elle: C'est un jeu pour les gens qui aiment les mots
+Toi: C'est un jeu pour les gens qui aiment réfléchir
+Elle: Je télécharge 🔥
+
+Elle: Ton jeu des langues
+Elle: Je suis bloquée depuis 1h
+Toi: Où ça
+Elle: Je dois traduire une phrase et j'ai 2 mots sur 6
+Toi: Regarde les dessins autour
+Elle: Les dessins?
+Toi: Les murs, les gens, ce qu'ils font
+Elle: Ah
+Elle: AH
+Elle: J'ai compris
+Elle: Ce jeu est génial et je me sens intelligente
+
+Toi: Un livre à me conseiller?
+Elle: Un livre sans images?
+Toi: Oui un vrai livre
+Elle: Hmm
+Elle: Je lis surtout des mangas
+Elle: Mais j'ai adoré un roman l'année dernière
+Elle: Une histoire de voyage dans le temps dans un café
+Elle: Les gens peuvent revenir dans le passé mais seulement le temps qu'un café refroidisse
+Toi: C'est original
+Elle: C'est très doux et un peu triste
+Elle: Prépare des mouchoirs
+
+Elle: Il me faut une nouvelle série
+Toi: Tu as fini laquelle?
+Elle: Toutes
+Elle: J'ai fini internet
+Toi: Tu veux quoi comme genre
+Elle: Un truc qui me fait pas réfléchir
+Toi: Une série de cuisine?
+Elle: Comme des concours?
+Toi: Oui des gens qui font des gâteaux et qui pleurent quand ça s'effondre
+Elle: C'est parfait
+Elle: J'aime voir des gâteaux s'effondrer 🥀
+
+Toi: Tu connais un bon podcast?
+Elle: Sur quoi
+Toi: N'importe quoi, pour les trajets en bus
+Elle: J'en écoute un sur des mystères historiques
+Elle: Genre des disparitions et des trésors perdus
+Toi: Ça a l'air bien
+Elle: Les épisodes font 40 minutes
+Elle: Le temps de mon trajet pour la fac
+Elle: J'arrive toujours en cours en pensant à un trésor perdu
+
+Elle: Tu peux me conseiller une chaîne pour apprendre le js
+Toi: Il y en a une que j'aime bien
+Toi: Un mec qui explique avec des petits dessins
+Elle: Des dessins?
+Toi: Oui il dessine la mémoire, les variables, tout
+Elle: Ah ça c'est pour moi
+Elle: J'ai besoin de voir pour comprendre
+Toi: Je t'envoie le lien
+Elle: Merci t'es un vrai prof
+
+Toi: J'ai envie de commencer un nouveau jeu
+Elle: Quel genre
+Toi: Un truc avec une histoire
+Elle: Ok j'en ai un
+Elle: Tu joues un robot qui cherche son créateur dans un monde abandonné
+Toi: Ça a l'air triste
+Elle: C'est triste
+Elle: Mais beau
+Elle: Et la musique est incroyable
+Toi: Tout ce que tu me conseilles est triste et beau
+Elle: C'est ma marque de fabrique
+
+Elle: Le jeu du robot ça avance?
+Toi: J'en suis au deuxième monde
+Elle: Tu as rencontré le petit oiseau?
+Toi: Oui
+Elle: Tu vas l'aimer
+Elle: Et après tu vas souffrir
+Toi: Pourquoi tu me dis ça
+Elle: Pour te préparer
+Toi: Tu viens de spoiler
+Elle: Non j'ai rien dit de précis
+Elle: J'ai dit que t'allais souffrir, c'est une prévision météo
+
+Toi: Le petit oiseau
+Elle: Je sais
+Toi: Tu aurais pu me prévenir
+Elle: Je t'ai prévenu
+Toi: Pas assez
+Elle: Je suis désolée 💔
+Elle: Tu veux que je te conseille un truc drôle pour te remettre
+Toi: Oui stp
+
+Elle: Tu connais un bon resto pas cher près de la fac
+Toi: Il y a un petit resto de nouilles
+Elle: Bon?
+Toi: Très bon et pas cher
+Elle: C'est où
+Toi: Derrière la bibliothèque, dans la petite rue
+Elle: J'y vais demain avec Sarah
+Elle: Si c'est nul c'est ta faute
+Toi: Si c'est bon c'est grâce à moi
+Elle: Évidemment
+
+Elle: Ton resto de nouilles
+Elle: Je l'aime
+Toi: Ah tu vois
+Elle: J'ai pris des nouilles sautées
+Elle: Sarah a pris une soupe
+Elle: On veut y retourner tous les jours 🔥
+Toi: Le resto U va être jaloux
+Elle: Le resto U a perdu le droit d'être jaloux depuis les pâtes sans sauce
+
+Toi: Tu peux me conseiller une extension pour vs code
+Elle: Pour quoi
+Toi: Pour que mon code soit plus propre
+Elle: Prends un formateur automatique
+Elle: Il remet tout bien quand tu enregistres
+Toi: Ça change tout?
+Elle: Ça change ma vie
+Elle: Avant mon code ressemblait à un escalier tombé
+Elle: Maintenant il ressemble à un code
+
+Elle: Il me faut une recette
+Toi: Pour quoi
+Elle: Je dois faire à manger ce soir
+Elle: Et je sais faire que des pâtes
+Toi: Fais des pâtes
+Elle: J'ai mangé des pâtes 5 fois cette semaine
+Toi: Une omelette?
+Elle: Je sais pas faire
+Toi: Tu casses des œufs, tu bats, tu mets dans la poêle
+Elle: Dit comme ça ça a l'air simple
+Elle: Je vais essayer
+Elle: Si je mets le feu c'est ta faute
+
+Elle: J'ai fait l'omelette
+Toi: Et?
+Elle: Elle ressemble à des œufs brouillés
+Toi: C'est pas grave
+Elle: Mais elle est bonne
+Elle: Je suis une cheffe 🔥
+Toi: Une cheffe des œufs brouillés
+Elle: C'est un début de carrière
+
+Toi: Un anime court pour ce soir?
+Elle: Combien de temps t'as
+Toi: Genre 2h
+Elle: Un film alors
+Elle: Une histoire de deux personnes qui échangent leurs corps
+Toi: Ça a l'air bizarre aussi
+Elle: Tout ce qui est bien est bizarre
+Elle: Fais-moi confiance
+Toi: Je te fais confiance
+Toi: Depuis le petit oiseau un peu moins
+Elle: Celui-là finit bien
+Elle: Enfin presque
+
+Elle: Je cherche un cadeau pour Sarah
+Toi: Elle aime quoi
+Elle: Les plantes, le thé et les trucs bien rangés
+Toi: Un petit cactus avec un joli pot?
+Elle: Ah c'est une bonne idée
+Elle: Elle peut pas le tuer en plus
+Toi: Les cactus meurent aussi
+Elle: Pas chez Sarah
+Elle: Chez Sarah même les cactus sont organisés
+
+Toi: Tu peux me conseiller un manga pour mon frère
+Elle: Il a quel âge
+Toi: 16 ans
+Elle: Il aime quoi
+Toi: Le foot
+Elle: Ok il y a un manga de foot génial
+Elle: Avec des joueurs qui sont tous un peu égoïstes
+Elle: Et des matchs qui ressemblent à des combats
+Toi: Ça va lui plaire
+Elle: Si ça lui plaît, j'ai gagné un nouveau lecteur
+Elle: Ma mission est de convertir ta famille entière
+
+Elle: Tu connais une bonne appli pour s'organiser
+Toi: Pour quoi
+Elle: Pour pas oublier mes devoirs
+Toi: Un calendrier?
+Elle: J'ai un calendrier
+Elle: Je l'ouvre jamais
+Toi: Alors une appli avec des rappels
+Elle: J'ai des rappels
+Elle: Je les ignore
+Toi: Le problème c'est pas l'appli
+Elle: Je sais
+Elle: Mais j'espérais une appli magique
+
+Toi: Tu me conseilles quoi comme peluche pour mon dragon
+Elle: Pour lui faire un ami?
+Toi: Oui il est tout seul sur mon bureau
+Elle: Nan mais attends
+Elle: Tu fais une collection?
+Toi: Non juste un ami
+Elle: C'est comme ça que ça commence
+Elle: Prends un petit canard
+Toi: Pourquoi un canard
+Elle: Parce que les développeurs parlent aux canards pour débugger
+Toi: Ah oui la méthode du canard
+Elle: Ton dragon et ton canard vont t'aider à coder
+
+Elle: J'ai essayé la méthode du canard
+Toi: Avec quelle peluche
+Elle: Monsieur Tofu
+Elle: Je lui ai expliqué mon code ligne par ligne
+Elle: Et j'ai trouvé mon bug à la ligne 12
+Toi: Ça marche vraiment alors
+Elle: Oui
+Elle: Monsieur Tofu est développeur maintenant 🔥
+
+Toi: Tu as une série à me conseiller avec des enquêtes
+Elle: Animée ou pas?
+Toi: Pas animée
+Elle: Ok il y a une série anglaise avec un détective qui remarque tout
+Elle: Les épisodes durent 1h30
+Elle: Mais c'est trop bien
+Toi: 1h30 c'est un film
+Elle: C'est 3 films par saison
+Elle: Et il y a 4 saisons
+Toi: Ça fait beaucoup
+Elle: Ça fait un bon hiver
+
+Elle: Tu me conseilles quoi pour dormir mieux
+Toi: Lâcher ton téléphone avant de dormir
+Elle: Autre chose
+Toi: Dormir à la même heure tous les soirs
+Elle: Autre chose
+Toi: Faustine
+Elle: Je voulais un conseil facile
+Toi: Il y a pas de conseil facile
+Elle: Ok je vais essayer de lâcher mon téléphone
+Elle: Après le dernier épisode
+
+Toi: Tu peux me conseiller un truc pour réviser l'anglais
+Elle: Regarde tes séries en anglais avec sous-titres anglais
+Toi: Ça marche vraiment?
+Elle: Oui j'ai appris plein de mots comme ça
+Elle: Surtout des insultes et des mots de magie
+Toi: Utile
+Elle: Si tu dois combattre un démon en entretien d'embauche t'es prêt
+
+Elle: Tu sais ce que j'aime bien dans nos recommandations
+Toi: Quoi
+Elle: Tu me fais découvrir des trucs que j'aurais jamais regardés
+Elle: Le jeu des langues, ton rap, le resto de nouilles
+Toi: Et toi tu m'as fait pleurer avec un petit oiseau
+Elle: C'est un échange équitable
+Toi: Je suis pas sûr
+Elle: Moi si 🔥

@@ -1,0 +1,280 @@
+Elle: ?
+Toi: Quoi
+Elle: Tu devais m'envoyer le lien
+Toi: Ah oui
+Toi: Voilà
+Elle: Merci
+
+Toi: Ok
+Elle: Ok quoi
+Toi: Ok pour samedi
+Elle: Ah
+Elle: Ok
+
+Elle: Mdr
+Toi: Quoi
+Elle: Rien je repensais à ta tête quand le wasabi
+Toi: Arrête
+Elle: Mdr
+
+Toi: Dispo?
+Elle: Oui
+Toi: Appel?
+Elle: Go
+
+Elle: Tu dors
+Toi: Non
+Elle: Ok
+Toi: Pourquoi
+Elle: Pour rien
+Elle: Bonne nuit
+
+Toi: Ça va?
+Elle: Ouais
+Elle: Et toi
+Toi: Ouais
+
+Elle: Faim
+Toi: Mange
+Elle: Flemme
+Toi: Commande
+Elle: Pauvre
+Toi: Pâtes
+Elle: Encore
+Toi: Gruyère
+Elle: Ok
+
+Toi: Tu as vu?
+Elle: Quoi
+Toi: Le dernier épisode
+Elle: OUI
+Elle: Ne dis rien j'ai pas fini
+Toi: Ok
+Elle: J'en suis à la moitié
+Elle: Le mentor
+Toi: Je dis rien
+Elle: Je finis et je t'appelle
+
+Elle: Au fait
+Toi: Quoi
+Elle: J'ai oublié ce que je voulais dire
+Toi: Ptdr
+Elle: C'était important
+Elle: Je crois
+Toi: Ça reviendra
+Elle: Ah oui
+Elle: Tu as laissé ton écharpe chez moi
+
+Toi: Bon
+Elle: Bon?
+Toi: Je vais bosser
+Elle: Courage
+Toi: Merci
+
+Elle: Attends
+Elle: Changement de sujet
+Toi: Vas-y
+Elle: Tu préfères les chats ou les chiens
+Toi: On parlait de mon stage
+Elle: Je sais
+Elle: Mais la question est venue
+Toi: Les chiens
+Elle: Ok on peut reparler de ton stage maintenant
+
+Toi: Bref
+Elle: Bref quoi
+Toi: Bref ma journée
+Elle: Tu as rien raconté
+Toi: Il y avait rien à raconter
+Elle: Bref alors
+
+Elle: 🔥
+Toi: Pourquoi
+Elle: L'opening
+Toi: Ah
+Elle: Écoute-le
+Toi: Ok
+
+Toi: Hm
+Elle: Hm quoi
+Toi: Je réfléchis
+Elle: À quoi
+Toi: À ce que je vais manger
+Elle: Lasagnes
+Toi: J'en ai plus
+Elle: Alors réfléchis encore
+
+Elle: Non
+Toi: J'ai rien demandé
+Elle: Je sais
+Elle: Je réponds à l'avance
+Toi: À quoi
+Elle: À ta proposition de faire du sport demain
+Toi: Je pensais pas te proposer ça
+Elle: Ah
+Elle: Bon alors oui à ce que t'allais proposer
+Toi: Resto de nouilles?
+Elle: Oui
+
+Toi: Tu es où
+Elle: Bus
+Toi: Arrivée?
+Elle: 10 min
+Toi: Ok
+
+Elle: Help
+Toi: Quoi
+Elle: Css
+Toi: Encore
+Elle: Div
+Toi: Flex
+Elle: Déjà
+Toi: Grid
+Elle: Ah
+Elle: Merci
+
+Toi: Fini
+Elle: Le projet?
+Toi: Oui
+Elle: Bravo
+Toi: Merci
+Elle: Fête?
+Toi: Demain
+Elle: Ok 🔥
+
+Elle: Bon
+Elle: Je pense à un truc
+Elle: Laisse tomber
+Toi: Non dis
+Elle: Non c'est bête
+Toi: Dis quand même
+Elle: Tu crois que Monsieur Tofu est jaloux de Monsieur Tofu Senior
+Toi: C'était vraiment bête
+Elle: Je t'avais prévenu
+
+Toi: Tu as vu Sarah?
+Elle: Oui
+Toi: Elle va bien?
+Elle: Oui
+Toi: Elle a dit quoi pour samedi
+Elle: Oui
+Toi: Tu vas répondre oui à tout?
+Elle: Non
+Toi: Ptdr
+
+Elle: Ah
+Elle: Je sais
+Toi: Quoi
+Elle: Ce que je voulais te dire hier
+Toi: Et?
+Elle: Le concert est le 12 mai
+Toi: Ok
+Elle: Voilà
+Elle: C'est tout
+
+Toi: Question rapide
+Elle: Vas-y
+Toi: Ta couleur préférée
+Elle: Rose
+Toi: Évidemment
+Elle: Pourquoi
+Toi: Pour rien
+Elle: C'est pour un cadeau?
+Toi: Non
+Elle: Si
+Toi: Peut-être
+
+Elle: Tu sais quoi
+Toi: Quoi
+Elle: Rien
+Toi: Pourquoi tu dis "tu sais quoi" alors
+Elle: Pour voir si tu répondais
+Toi: C'est un test?
+Elle: Tu l'as réussi
+
+Toi: Changement de plan
+Elle: Hein
+Toi: Plus de ciné
+Elle: Pourquoi
+Toi: Plus de places
+Elle: Ah
+Elle: Plan B
+Toi: Kebab?
+Elle: Kebab
+
+Elle: Ouf
+Toi: Quoi
+Elle: J'ai rendu le projet
+Elle: À 23h59
+Toi: Classique
+Elle: Arrête avec ton classique
+
+Toi: Tu fais quoi
+Elle: Rien
+Toi: Moi aussi
+Elle: On fait rien ensemble?
+Toi: Ok
+Elle: Appel?
+Toi: Appel
+
+Elle: Question
+Elle: En fait non
+Elle: En fait si
+Toi: Vas-y
+Elle: Tu viens à la convention l'année prochaine aussi
+Toi: Oui
+Elle: Avec les oreilles?
+Toi: Non
+Elle: On verra
+
+Toi: ?
+Elle: Quoi
+Toi: Tu m'as envoyé "aaaaaa"
+Elle: Ah
+Elle: C'est Monsieur Tofu
+Elle: Il est tombé sur mon téléphone
+Toi: Il a écrit pour toi?
+Elle: Il dit bonjour
+
+Elle: Bref changement de sujet
+Elle: Tu as mangé quoi ce midi
+Toi: On parlait de ton partiel
+Elle: Je sais
+Elle: Je veux plus parler de mon partiel
+Toi: Ok
+Toi: Un sandwich
+Elle: Merci
+Elle: C'est beaucoup plus reposant comme sujet
+
+Toi: Mdr
+Elle: Pourquoi mdr
+Toi: Ton statut
+Elle: Quel statut
+Toi: "En train de combattre le css"
+Elle: C'est vrai
+Toi: Je sais
+
+Elle: Hey
+Toi: Hey
+Elle: Rien
+Elle: Je voulais juste dire hey
+Toi: Hey quand même
+Elle: Voilà
+Elle: On s'est dit hey
+
+Toi: Attends
+Toi: Tu as dit quoi à ma mère
+Elle: Quand?
+Toi: Elle m'a dit que t'avais dit que je mangeais trop de chips
+Elle: Ah
+Elle: C'était pour ton bien
+Toi: C'est toi qui manges les chips
+Elle: Elle le sait pas ça
+
+Elle: Ok
+Elle: Bonne nuit
+Toi: Déjà?
+Elle: Oui
+Elle: J'ai promis au médecin
+Toi: Bonne nuit alors
+Elle: Bonne nuit 🔥

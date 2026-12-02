@@ -17,3 +17,5 @@ checkpoints/*
 
 # Jupyter
 .ipynb_checkpoints/
+data/*.bin
+data/meta.pkl
