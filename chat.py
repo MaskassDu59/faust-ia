@@ -14,6 +14,14 @@ Modes :
 
 Réglages : --temperature 0.8 --top_k 20 --top_p 0.9 --seed 1337 --marge 100
            (python chat.py --help pour la liste complète)
+
+Ce fichier peut aussi être IMPORTÉ (ex. par check_recitation.py) : l'import ne
+lance pas le chat, seul "python chat.py" le fait (voir main() tout en bas).
+Utilisation depuis un autre script :
+    import chat
+    chat.charger_modele("checkpoints/essai2")
+    contexte = chat.construire_contexte([], "Salut", limite=156)
+    reponse = chat.generer_reponse(contexte, temperature=0.8, top_k=20, top_p=None)
 """
 
 import argparse
@@ -27,34 +35,10 @@ import torch.nn.functional as F
 from assemble import normaliser   # même nettoyage que les données d'entraînement
 from model import BigramLanguageModel
 
-# ---------------------------------------------------------------------------
-# Arguments
-# ---------------------------------------------------------------------------
-parser = argparse.ArgumentParser(description="Discuter avec le mini-GPT.")
-parser.add_argument("--ckpt_dir", type=str, default="checkpoints/essai2",
-                    help="dossier contenant best.pt et meta.pkl")
-parser.add_argument("--seed", type=int, default=1337,
-                    help="graine aléatoire (même graine = même texte)")
-parser.add_argument("--temperature", type=float, default=0.8,
-                    help="< 1 : plus prudent, > 1 : plus créatif / chaotique")
-parser.add_argument("--top_k", type=int, default=20,
-                    help="garde seulement les k caractères les plus probables (0 = désactivé)")
-parser.add_argument("--top_p", type=float, default=0,
-                    help="garde les caractères les plus probables jusqu'à p en cumulé, "
-                         "entre 0 et 1 (0 = désactivé, par défaut)")
-parser.add_argument("--marge", type=int, default=100,
-                    help="caractères gardés libres pour la réponse dans la fenêtre block_size")
-parser.add_argument("--debug", action="store_true",
-                    help="affiche le contexte exact envoyé au modèle avant chaque réponse")
-parser.add_argument("--message", type=str, default=None,
-                    help="une seule réponse à ce message (sans --message : boucle de chat)")
-parser.add_argument("--comparer", action="store_true",
-                    help="avec --message : une réponse par réglage (température / top-k / top-p)")
-parser.add_argument("--brut", action="store_true",
-                    help="génération brute : texte libre à partir de \"Toi: \"")
-parser.add_argument("--max_new", type=int, default=300,
-                    help="nombre de caractères à générer (mode --brut)")
-args = parser.parse_args()
+device = "cpu"  # le modèle tourne sur le PC, en CPU
+
+# Dossier du projet : les chemins relatifs (--ckpt_dir) sont pris par rapport à lui
+ROOT = os.path.dirname(os.path.abspath(__file__))
 
 
 # ---------------------------------------------------------------------------
@@ -84,67 +68,57 @@ def verifier_top_p(p):
     return p
 
 
-# Réglages modifiables pendant le chat (par les commandes "/").
-# top_k / top_p valent None quand le filtre est désactivé.
-try:
-    reglages = {
-        "temperature": verifier_temperature(args.temperature),
-        "top_k": verifier_top_k(args.top_k),
-        "top_p": verifier_top_p(args.top_p),
-        "debug": args.debug,
-    }
-except ValueError as erreur:
-    parser.error(str(erreur))
-
-if args.comparer and args.message is None:
-    parser.error("--comparer s'utilise avec --message")
-
-device = "cpu"  # le modèle tourne sur le PC, en CPU
-torch.manual_seed(args.seed)
-
-# Même règle que train.py : chemin relatif -> par rapport au dossier du projet
-ROOT = os.path.dirname(os.path.abspath(__file__))
-CKPT_DIR = os.path.join(ROOT, args.ckpt_dir)
-CKPT_PATH = os.path.join(CKPT_DIR, "best.pt")
-META_PATH = os.path.join(CKPT_DIR, "meta.pkl")
-
-for chemin in (CKPT_PATH, META_PATH):
-    if not os.path.exists(chemin):
-        raise SystemExit(f"Fichier introuvable : {chemin}")
-
 # ---------------------------------------------------------------------------
-# Modèle : on le reconstruit avec les MÊMES arguments qu'à l'entraînement
-# (model_args est stocké dans le checkpoint), puis on charge les poids.
+# Chargement du modèle et du vocabulaire
 # ---------------------------------------------------------------------------
-# map_location="cpu" : les tenseurs sauvegardés sur GPU (Colab) sont ramenés
-# en mémoire CPU. Sans ça, torch.load chercherait une carte graphique -> erreur.
-checkpoint = torch.load(CKPT_PATH, map_location="cpu")
+# Variables globales du module, remplies par charger_modele().
+# Les fonctions plus bas (encode, generer_reponse...) les utilisent directement.
+model = None              # le GPT, poids chargés, en mode eval
+checkpoint = None         # le dictionnaire de best.pt (step, val_loss, model_args...)
+chemin_checkpoint = None  # chemin complet de best.pt
+meta = None               # le dictionnaire de meta.pkl
+stoi, itos = None, None   # stoi : caractère -> numéro, itos : numéro -> caractère
+block_size = None         # longueur max du contexte du modèle
+n_params = None           # nombre de paramètres
 
-model_args = checkpoint["model_args"]   # dict : vocab_size, n_embd, block_size, n_head, n_layer, dropout
-model = BigramLanguageModel(**model_args).to(device)
-model.load_state_dict(checkpoint["model"])  # on remplace les poids aléatoires par ceux appris
-model.eval()  # mode évaluation : désactive le dropout pendant la génération
 
-block_size = model_args["block_size"]
-n_params = sum(p.numel() for p in model.parameters())
+def charger_modele(ckpt_dir):
+    """Charge <ckpt_dir>/best.pt et meta.pkl sur CPU et remplit les variables globales."""
+    # "global" : on modifie les variables du module, pas des copies locales
+    global model, checkpoint, chemin_checkpoint, meta, stoi, itos, block_size, n_params
 
-# Le prompt ne doit pas dépasser block_size - marge caractères
-if not 0 <= args.marge < block_size:
-    parser.error(f"--marge doit être entre 0 et {block_size - 1} (block_size = {block_size})")
-limite_prompt = block_size - args.marge
+    # Même règle que train.py : chemin relatif -> par rapport au dossier du projet
+    dossier = os.path.join(ROOT, ckpt_dir)
+    chemin_checkpoint = os.path.join(dossier, "best.pt")
+    chemin_meta = os.path.join(dossier, "meta.pkl")
+    for chemin in (chemin_checkpoint, chemin_meta):
+        if not os.path.exists(chemin):
+            raise SystemExit(f"Fichier introuvable : {chemin}")
 
-# ---------------------------------------------------------------------------
-# Vocabulaire (copié par train.py à côté du checkpoint)
-# ---------------------------------------------------------------------------
-with open(META_PATH, "rb") as f:
-    meta = pickle.load(f)
-stoi, itos = meta["stoi"], meta["itos"]   # stoi : caractère -> numéro, itos : numéro -> caractère
+    # Modèle : on le reconstruit avec les MÊMES arguments qu'à l'entraînement
+    # (model_args est stocké dans le checkpoint), puis on charge les poids.
+    # map_location="cpu" : les tenseurs sauvegardés sur GPU (Colab) sont ramenés
+    # en mémoire CPU. Sans ça, torch.load chercherait une carte graphique -> erreur.
+    checkpoint = torch.load(chemin_checkpoint, map_location="cpu")
 
-# Sécurité : le vocabulaire doit être celui de l'entraînement. Sinon les numéros
-# de caractères ne correspondent plus aux lignes de la table d'embedding.
-if meta["vocab_size"] != model_args["vocab_size"]:
-    raise SystemExit(f"meta.pkl ({meta['vocab_size']} car.) ne correspond pas au modèle "
-                     f"({model_args['vocab_size']} car.)")
+    model_args = checkpoint["model_args"]   # dict : vocab_size, n_embd, block_size, n_head, n_layer, dropout
+    model = BigramLanguageModel(**model_args).to(device)
+    model.load_state_dict(checkpoint["model"])  # on remplace les poids aléatoires par ceux appris
+    model.eval()  # mode évaluation : désactive le dropout pendant la génération
+
+    block_size = model_args["block_size"]
+    n_params = sum(p.numel() for p in model.parameters())
+
+    # Vocabulaire (copié par train.py à côté du checkpoint)
+    with open(chemin_meta, "rb") as f:
+        meta = pickle.load(f)
+    stoi, itos = meta["stoi"], meta["itos"]
+
+    # Sécurité : le vocabulaire doit être celui de l'entraînement. Sinon les numéros
+    # de caractères ne correspondent plus aux lignes de la table d'embedding.
+    if meta["vocab_size"] != model_args["vocab_size"]:
+        raise SystemExit(f"meta.pkl ({meta['vocab_size']} car.) ne correspond pas au modèle "
+                         f"({model_args['vocab_size']} car.)")
 
 
 def encode(s):
@@ -288,10 +262,11 @@ def generer_reponse(contexte, temperature, top_k=None, top_p=None, max_car=200):
 # ---------------------------------------------------------------------------
 # Contexte (historique)
 # ---------------------------------------------------------------------------
-def construire_contexte(historique, message, limite=limite_prompt):
+def construire_contexte(historique, message, limite):
     """
     historique : liste de tours, ex. ["Toi: Salut", "Elle: Coucou", ...]
     message    : le nouveau message (déjà nettoyé)
+    limite     : nombre max de caractères du prompt (block_size - marge)
     Renvoie le prompt "tour1\\ntour2\\n...\\nToi: <message>\\nElle:"
     d'au plus `limite` caractères.
     """
@@ -336,10 +311,10 @@ def texte_reglages(reglages):
     return (f"température {reglages['temperature']} | "
             f"top-k {reglages['top_k'] or 'désactivé'} | "
             f"top-p {reglages['top_p'] or 'désactivé'} | "
-            f"seed {args.seed} | debug {'oui' if reglages['debug'] else 'non'}")
+            f"seed {reglages['seed']} | debug {'oui' if reglages['debug'] else 'non'}")
 
 
-def afficher_banniere(reglages):
+def afficher_banniere(reglages, marge, limite_prompt):
     """Résumé du modèle chargé et des réglages, au lancement."""
     infos = [f"{n_params:,} paramètres", f"block_size {block_size}",
              f"vocab {meta['vocab_size']}"]
@@ -348,10 +323,10 @@ def afficher_banniere(reglages):
     if "val_loss" in checkpoint:
         infos.append(f"loss val {checkpoint['val_loss']:.4f}")
     print("=" * 70)
-    print(f"  Mini-GPT — modèle : {os.path.relpath(CKPT_PATH, ROOT)}")
+    print(f"  Mini-GPT — modèle : {os.path.relpath(chemin_checkpoint, ROOT)}")
     print(f"  {' | '.join(infos)}")
     print(f"  Réglages : {texte_reglages(reglages)}")
-    print(f"  Marge : {args.marge} (prompt <= {limite_prompt} caractères)")
+    print(f"  Marge : {marge} (prompt <= {limite_prompt} caractères)")
     print("=" * 70)
 
 
@@ -412,78 +387,136 @@ def executer_commande(ligne, reglages, historique):
 
 
 # ---------------------------------------------------------------------------
-# Programme principal
+# Programme principal (seulement avec "python chat.py", pas à l'import)
 # ---------------------------------------------------------------------------
-afficher_banniere(reglages)
+def main():
+    """Lit les arguments, charge le modèle et lance le mode demandé."""
+    parser = argparse.ArgumentParser(description="Discuter avec le mini-GPT.")
+    parser.add_argument("--ckpt_dir", type=str, default="checkpoints/essai2",
+                        help="dossier contenant best.pt et meta.pkl")
+    parser.add_argument("--seed", type=int, default=1337,
+                        help="graine aléatoire (même graine = même texte)")
+    parser.add_argument("--temperature", type=float, default=0.8,
+                        help="< 1 : plus prudent, > 1 : plus créatif / chaotique")
+    parser.add_argument("--top_k", type=int, default=20,
+                        help="garde seulement les k caractères les plus probables (0 = désactivé)")
+    parser.add_argument("--top_p", type=float, default=0,
+                        help="garde les caractères les plus probables jusqu'à p en cumulé, "
+                             "entre 0 et 1 (0 = désactivé, par défaut)")
+    parser.add_argument("--marge", type=int, default=100,
+                        help="caractères gardés libres pour la réponse dans la fenêtre block_size")
+    parser.add_argument("--debug", action="store_true",
+                        help="affiche le contexte exact envoyé au modèle avant chaque réponse")
+    parser.add_argument("--message", type=str, default=None,
+                        help="une seule réponse à ce message (sans --message : boucle de chat)")
+    parser.add_argument("--comparer", action="store_true",
+                        help="avec --message : une réponse par réglage (température / top-k / top-p)")
+    parser.add_argument("--brut", action="store_true",
+                        help="génération brute : texte libre à partir de \"Toi: \"")
+    parser.add_argument("--max_new", type=int, default=300,
+                        help="nombre de caractères à générer (mode --brut)")
+    args = parser.parse_args()
 
-if args.brut:
-    # Texte libre, sans arrêt au retour à la ligne
-    print(generer("Toi: ", args.max_new, reglages["temperature"],
-                  reglages["top_k"], reglages["top_p"]))
-
-elif args.message is not None:
-    # Une seule réponse (avec --comparer : une par réglage)
-    message, ignores = nettoyer_message(args.message)
-    afficher_ignores(ignores)
-    if not message:
-        raise SystemExit("Message vide après nettoyage : rien à envoyer.")
-    prompt = construire_contexte([], message)
-    if reglages["debug"]:
-        afficher_debug(prompt)
-
-    if args.comparer:
-        # Même message, plusieurs réglages, MÊME seed pour chacun
-        # -> les différences viennent uniquement des réglages.
-        print(f"Toi: {message}\n")
-        print(f"{'temp':>5} {'top-k':>6} {'top-p':>6} | réponse")
-        print("-" * 70)
-        for temperature in (0.5, 0.8, 1.0):
-            for top_k, top_p in ((None, None), (20, None), (None, 0.9)):
-                torch.manual_seed(args.seed)    # on repart du même hasard
-                reponse = generer_reponse(prompt, temperature, top_k, top_p)
-                print(f"{temperature:>5} {top_k or '-':>6} {top_p or '-':>6} | Elle: {reponse}")
-            print()
-    else:
-        reponse = generer_reponse(prompt, reglages["temperature"],
-                                  reglages["top_k"], reglages["top_p"])
-        print(f"Toi: {message}")
-        print(f"Elle: {reponse}")
-
-else:
-    # Boucle de chat avec historique
-    print("Tape ton message, ou /aide pour les commandes.\n")
-    historique = []   # liste de tours, au format exact des données
-
-    # Le try entoure TOUTE la boucle : Ctrl+C quitte proprement même s'il arrive
-    # pendant que Faustine écrit sa réponse (pas seulement pendant input()).
+    # Réglages modifiables pendant le chat (par les commandes "/").
+    # top_k / top_p valent None quand le filtre est désactivé.
     try:
-        while True:
-            saisie = input("Toi: ").strip()
+        reglages = {
+            "temperature": verifier_temperature(args.temperature),
+            "top_k": verifier_top_k(args.top_k),
+            "top_p": verifier_top_p(args.top_p),
+            "debug": args.debug,
+            "seed": args.seed,     # affichée seulement, pas modifiable par commande
+        }
+    except ValueError as erreur:
+        parser.error(str(erreur))
 
-            # Commande : traitée ici, jamais envoyée au modèle
-            if saisie.startswith("/"):
-                if not executer_commande(saisie, reglages, historique):
-                    break
-                continue
+    if args.comparer and args.message is None:
+        parser.error("--comparer s'utilise avec --message")
 
-            message, ignores = nettoyer_message(saisie)
-            afficher_ignores(ignores)
-            if not message:   # vide (ou vide après nettoyage) : on ignore
-                continue
+    # La graine AVANT le chargement : la création du modèle tire aussi des nombres
+    # au hasard (poids initiaux), on garde donc exactement le même ordre qu'avant.
+    torch.manual_seed(args.seed)
+    charger_modele(args.ckpt_dir)
 
-            contexte = construire_contexte(historique, message)
-            if reglages["debug"]:
-                afficher_debug(contexte)
+    # Le prompt ne doit pas dépasser block_size - marge caractères
+    if not 0 <= args.marge < block_size:
+        parser.error(f"--marge doit être entre 0 et {block_size - 1} (block_size = {block_size})")
+    limite_prompt = block_size - args.marge
 
-            reponse = generer_reponse(contexte, reglages["temperature"],
+    afficher_banniere(reglages, args.marge, limite_prompt)
+
+    if args.brut:
+        # Texte libre, sans arrêt au retour à la ligne
+        print(generer("Toi: ", args.max_new, reglages["temperature"],
+                      reglages["top_k"], reglages["top_p"]))
+
+    elif args.message is not None:
+        # Une seule réponse (avec --comparer : une par réglage)
+        message, ignores = nettoyer_message(args.message)
+        afficher_ignores(ignores)
+        if not message:
+            raise SystemExit("Message vide après nettoyage : rien à envoyer.")
+        prompt = construire_contexte([], message, limite_prompt)
+        if reglages["debug"]:
+            afficher_debug(prompt)
+
+        if args.comparer:
+            # Même message, plusieurs réglages, MÊME seed pour chacun
+            # -> les différences viennent uniquement des réglages.
+            print(f"Toi: {message}\n")
+            print(f"{'temp':>5} {'top-k':>6} {'top-p':>6} | réponse")
+            print("-" * 70)
+            for temperature in (0.5, 0.8, 1.0):
+                for top_k, top_p in ((None, None), (20, None), (None, 0.9)):
+                    torch.manual_seed(args.seed)    # on repart du même hasard
+                    reponse = generer_reponse(prompt, temperature, top_k, top_p)
+                    print(f"{temperature:>5} {top_k or '-':>6} {top_p or '-':>6} | Elle: {reponse}")
+                print()
+        else:
+            reponse = generer_reponse(prompt, reglages["temperature"],
                                       reglages["top_k"], reglages["top_p"])
+            print(f"Toi: {message}")
             print(f"Elle: {reponse}")
 
-            # On mémorise l'échange (les deux tours), avec le message NETTOYÉ
-            historique.append(f"Toi: {message}")
-            historique.append(f"Elle: {reponse}")
+    else:
+        # Boucle de chat avec historique
+        print("Tape ton message, ou /aide pour les commandes.\n")
+        historique = []   # liste de tours, au format exact des données
 
-    except (KeyboardInterrupt, EOFError):
-        # Ctrl+C -> KeyboardInterrupt, Ctrl+D -> EOFError
-        print()   # passe à la ligne après le "Toi: " resté affiché
-    print("À plus !")
+        # Le try entoure TOUTE la boucle : Ctrl+C quitte proprement même s'il arrive
+        # pendant que Faustine écrit sa réponse (pas seulement pendant input()).
+        try:
+            while True:
+                saisie = input("Toi: ").strip()
+
+                # Commande : traitée ici, jamais envoyée au modèle
+                if saisie.startswith("/"):
+                    if not executer_commande(saisie, reglages, historique):
+                        break
+                    continue
+
+                message, ignores = nettoyer_message(saisie)
+                afficher_ignores(ignores)
+                if not message:   # vide (ou vide après nettoyage) : on ignore
+                    continue
+
+                contexte = construire_contexte(historique, message, limite_prompt)
+                if reglages["debug"]:
+                    afficher_debug(contexte)
+
+                reponse = generer_reponse(contexte, reglages["temperature"],
+                                          reglages["top_k"], reglages["top_p"])
+                print(f"Elle: {reponse}")
+
+                # On mémorise l'échange (les deux tours), avec le message NETTOYÉ
+                historique.append(f"Toi: {message}")
+                historique.append(f"Elle: {reponse}")
+
+        except (KeyboardInterrupt, EOFError):
+            # Ctrl+C -> KeyboardInterrupt, Ctrl+D -> EOFError
+            print()   # passe à la ligne après le "Toi: " resté affiché
+        print("À plus !")
+
+
+if __name__ == "__main__":
+    main()

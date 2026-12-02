@@ -19,3 +19,6 @@ checkpoints/*
 .ipynb_checkpoints/
 data/*.bin
 data/meta.pkl
+
+# Résultats des scripts de test (check_recitation.py...)
+resultats/

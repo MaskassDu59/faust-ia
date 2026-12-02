@@ -1,0 +1,44 @@
+# Messages de test pour check_recitation.py (un message par ligne).
+# Les lignes vides et celles qui commencent par # sont ignorées.
+
+# --- Études
+T'as fini le tp de js?
+Le prof de maths nous a encore donné un dm pour lundi
+Tu révises comment pour les partiels
+J'ai pas compris le cours sur les bases de données
+On a un projet de groupe et personne fait rien
+
+# --- Animes / mangas
+Tu regardes quoi comme anime en ce moment
+T'as lu le dernier chapitre?
+C'est quoi ton perso préféré
+Je viens de finir la saison 2 j'ai pleuré
+
+# --- Jeux vidéo
+On lance une partie ce soir?
+J'ai encore perdu en ranked
+T'en es où dans ta ferme
+
+# --- Musique / peluches
+Tu écoutes quoi en ce moment
+J'ai vu une peluche trop mignonne au magasin
+Tu veux que je t'envoie la playlist
+
+# --- Quotidien
+Salut ça va ?
+Bonne nuit
+T'as mangé quoi ce midi
+Je suis crevé
+Le bus est encore en retard
+On se voit demain?
+
+# --- Inattendus
+Il va faire beau ce week-end?
+Combien font 17 fois 23
+T'es une IA ?
+Quelle est la capitale de l'Australie
+Tu peux m'expliquer la photosynthèse
+Ok
+?
+Mdr
+Alors je te raconte ma journée parce qu'elle était vraiment bizarre, ce matin j'ai raté mon réveil, ensuite le bus est parti sous mon nez, j'ai dû marcher sous la pluie jusqu'au lycée et en arrivant le prof m'a dit que le contrôle était reporté à la semaine prochaine
