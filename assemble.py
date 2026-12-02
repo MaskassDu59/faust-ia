@@ -40,6 +40,8 @@ REMPLACEMENTS = {
 
 
 def normaliser(texte):
+    """Uniformise les caractères (apostrophes, guillemets, espaces...) d'un texte.
+    Aussi utilisée par chat.py pour nettoyer les messages tapés."""
     texte = texte.replace("\r\n", "\n")
     for avant, apres in REMPLACEMENTS.items():
         texte = texte.replace(avant, apres)
@@ -49,58 +51,66 @@ def normaliser(texte):
     return texte.strip()
 
 
-conversations, erreurs = [], []
-fichiers = sorted(glob.glob(os.path.join(RAW_DIR, "*.txt")))
-if not fichiers:
-    raise SystemExit(f"Aucun fichier .txt dans {RAW_DIR}")
+def main():
+    """Lit data/raw/, vérifie, dédoublonne, mélange et écrit data/input.txt."""
+    conversations, erreurs = [], []
+    fichiers = sorted(glob.glob(os.path.join(RAW_DIR, "*.txt")))
+    if not fichiers:
+        raise SystemExit(f"Aucun fichier .txt dans {RAW_DIR}")
 
-for chemin in fichiers:
-    with open(chemin, encoding="utf-8") as f:
-        texte = normaliser(f.read())
-    for i, conv in enumerate(texte.split(SEPARATEUR), start=1):
-        lignes = [l.strip() for l in conv.strip().split("\n")]
-        # une ligne valide = "Toi: " ou "Elle: " suivi d'au moins un caractère
-        mauvaises = [l for l in lignes
-                     if not any(l.startswith(p) and l[len(p):].strip() for p in LOCUTEURS)]
-        if mauvaises:
-            erreurs.append(f"{os.path.basename(chemin)} conv {i} : {mauvaises[0][:60]!r}")
-            continue
-        if not any(l.startswith("Elle: ") for l in lignes):
-            erreurs.append(f"{os.path.basename(chemin)} conv {i} : aucune réplique de Elle")
-            continue
-        conversations.append("\n".join(lignes))
+    for chemin in fichiers:
+        with open(chemin, encoding="utf-8") as f:
+            texte = normaliser(f.read())
+        for i, conv in enumerate(texte.split(SEPARATEUR), start=1):
+            lignes = [l.strip() for l in conv.strip().split("\n")]
+            # une ligne valide = "Toi: " ou "Elle: " suivi d'au moins un caractère
+            mauvaises = [l for l in lignes
+                         if not any(l.startswith(p) and l[len(p):].strip() for p in LOCUTEURS)]
+            if mauvaises:
+                erreurs.append(f"{os.path.basename(chemin)} conv {i} : {mauvaises[0][:60]!r}")
+                continue
+            if not any(l.startswith("Elle: ") for l in lignes):
+                erreurs.append(f"{os.path.basename(chemin)} conv {i} : aucune réplique de Elle")
+                continue
+            conversations.append("\n".join(lignes))
 
-# Doublons exacts
-avant = len(conversations)
-conversations = list(dict.fromkeys(conversations))
-doublons = avant - len(conversations)
+    # Doublons exacts
+    avant = len(conversations)
+    conversations = list(dict.fromkeys(conversations))
+    doublons = avant - len(conversations)
 
-# Mélange reproductible
-random.Random(SEED).shuffle(conversations)
+    # Mélange reproductible
+    random.Random(SEED).shuffle(conversations)
 
-sortie = SEPARATEUR.join(conversations) + "\n"
-with open(OUT_PATH, "w", encoding="utf-8") as f:
-    f.write(sortie)
+    sortie = SEPARATEUR.join(conversations) + "\n"
+    with open(OUT_PATH, "w", encoding="utf-8") as f:
+        f.write(sortie)
 
-# ---------------------------------------------------------------------------
-# Statistiques
-# ---------------------------------------------------------------------------
-compte = Counter(sortie)
-lignes = sortie.count("\n") - 2 * (len(conversations) - 1)
-repliques_elle = Counter(l for c in conversations for l in c.split("\n") if l.startswith("Elle: "))
+    # ---------------------------------------------------------------------------
+    # Statistiques
+    # ---------------------------------------------------------------------------
+    compte = Counter(sortie)
+    lignes = sortie.count("\n") - 2 * (len(conversations) - 1)
+    repliques_elle = Counter(l for c in conversations for l in c.split("\n") if l.startswith("Elle: "))
 
-print(f"Fichiers lus         : {len(fichiers)}")
-print(f"Conversations gardées : {len(conversations)}  (doublons retirés : {doublons})")
-print(f"Taille               : {len(sortie.encode('utf-8')) / 1024:.0f} Ko  ({len(sortie):,} caractères)")
-print(f"Vocabulaire          : {len(compte)} caractères")
-rares = sorted((c for c, n in compte.items() if n < SEUIL_RARE), key=compte.get)
-if rares:
-    print(f"Caractères rares (<{SEUIL_RARE}) : " + " ".join(f"{c!r}x{compte[c]}" for c in rares))
-print("Répliques de Elle les plus répétées :")
-for ligne, n in repliques_elle.most_common(8):
-    if n > 1:
-        print(f"  {n:3d}x  {ligne[:70]}")
-if erreurs:
-    print(f"\n{len(erreurs)} conversation(s) rejetée(s) (format invalide) :")
-    for e in erreurs[:20]:
-        print("  -", e)
+    print(f"Fichiers lus         : {len(fichiers)}")
+    print(f"Conversations gardées : {len(conversations)}  (doublons retirés : {doublons})")
+    print(f"Taille               : {len(sortie.encode('utf-8')) / 1024:.0f} Ko  ({len(sortie):,} caractères)")
+    print(f"Vocabulaire          : {len(compte)} caractères")
+    rares = sorted((c for c, n in compte.items() if n < SEUIL_RARE), key=compte.get)
+    if rares:
+        print(f"Caractères rares (<{SEUIL_RARE}) : " + " ".join(f"{c!r}x{compte[c]}" for c in rares))
+    print("Répliques de Elle les plus répétées :")
+    for ligne, n in repliques_elle.most_common(8):
+        if n > 1:
+            print(f"  {n:3d}x  {ligne[:70]}")
+    if erreurs:
+        print(f"\n{len(erreurs)} conversation(s) rejetée(s) (format invalide) :")
+        for e in erreurs[:20]:
+            print("  -", e)
+
+
+# Ce bloc ne s'exécute que si on lance "python assemble.py".
+# Un "from assemble import normaliser" (dans chat.py) ne lance donc PAS l'assemblage.
+if __name__ == "__main__":
+    main()
