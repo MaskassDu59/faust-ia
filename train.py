@@ -2,17 +2,22 @@
 train.py — Boucle d'entraînement.
 
   - évalue régulièrement la loss train ET val (moyenne sur plusieurs lots)
-  - sauvegarde le meilleur modèle (loss val la plus basse) dans checkpoints/best.pt
+  - sauvegarde le meilleur modèle (loss val la plus basse) dans <out_dir>/best.pt
   - affiche un exemple de génération à chaque évaluation
-  - trace les courbes de loss dans checkpoints/loss.png
+  - trace les courbes de loss dans <out_dir>/loss.png
+  - copie le vocabulaire (data/meta.pkl) dans <out_dir>/meta.pkl
 
 Lancement : python prepare.py   (une fois, pour créer les .bin)
-            python train.py
+            python train.py                       (valeurs par défaut)
+            python train.py --max_iters 2000 --out_dir checkpoints/essai2
+            python train.py --help                (liste des options)
 """
 
+import argparse
 import math
 import os
 import pickle
+import shutil
 
 import matplotlib
 matplotlib.use("Agg")  # pas de fenêtre : on écrit directement le PNG (marche aussi sur Colab / serveur)
@@ -25,22 +30,58 @@ from model import BigramLanguageModel
 # ---------------------------------------------------------------------------
 # Hyperparamètres (tous regroupés ici)
 # ---------------------------------------------------------------------------
+# Les valeurs par défaut sont écrites dans argparse : on peut les changer
+# en ligne de commande sans toucher au code, par ex. sur Colab :
+#   python train.py --n_layer 6 --n_head 6 --n_embd 384 --block_size 256 --out_dir checkpoints/gros
+# "python train.py --help" affiche la liste complète.
+parser = argparse.ArgumentParser(description="Entraîne le mini-GPT.")
 # --- modèle
-batch_size = 32        # B : nombre de séquences par lot
-block_size = 64        # T : longueur max d'une séquence (contexte)
-n_embd = 64            # C : taille des vecteurs d'embedding
-n_head = 2             # nombre de têtes d'attention (n_embd doit être divisible par n_head)
-n_layer = 2            # nombre de blocs Transformer empilés
-dropout = 0.1          # proportion de valeurs mises à zéro à l'entraînement (0 = désactivé)
+parser.add_argument("--batch_size", type=int, default=32,
+                    help="B : nombre de séquences par lot")
+parser.add_argument("--block_size", type=int, default=64,
+                    help="T : longueur max d'une séquence (contexte)")
+parser.add_argument("--n_embd", type=int, default=64,
+                    help="C : taille des vecteurs d'embedding")
+parser.add_argument("--n_head", type=int, default=2,
+                    help="nombre de têtes d'attention (n_embd doit être divisible par n_head)")
+parser.add_argument("--n_layer", type=int, default=2,
+                    help="nombre de blocs Transformer empilés")
+parser.add_argument("--dropout", type=float, default=0.1,
+                    help="proportion de valeurs mises à zéro à l'entraînement (0 = désactivé)")
 # --- entraînement
-max_iters = 500        # nombre d'étapes d'entraînement
-learning_rate = 1e-2   # pas de l'optimiseur
-seed = 1337            # graine aléatoire -> résultats reproductibles
+parser.add_argument("--max_iters", type=int, default=500,
+                    help="nombre d'étapes d'entraînement")
+parser.add_argument("--learning_rate", type=float, default=1e-2,
+                    help="pas de l'optimiseur")
 # --- évaluation / sauvegarde
-eval_interval = 100    # tous les combien d'étapes on mesure la loss train/val
-eval_iters = 50        # nombre de lots moyennés pour estimer la loss
+parser.add_argument("--eval_interval", type=int, default=100,
+                    help="tous les combien d'étapes on mesure la loss train/val")
+parser.add_argument("--eval_iters", type=int, default=50,
+                    help="nombre de lots moyennés pour estimer la loss")
+parser.add_argument("--out_dir", type=str, default="checkpoints",
+                    help="dossier où écrire best.pt, loss.png et meta.pkl")
+args = parser.parse_args()
+
+# On recopie dans des variables simples : le reste du code ne change pas.
+batch_size = args.batch_size
+block_size = args.block_size
+n_embd = args.n_embd
+n_head = args.n_head
+n_layer = args.n_layer
+dropout = args.dropout
+max_iters = args.max_iters
+learning_rate = args.learning_rate
+eval_interval = args.eval_interval
+eval_iters = args.eval_iters
+
+# Réglages fixes (pas en ligne de commande)
+seed = 1337            # graine aléatoire -> résultats reproductibles
 sample_tokens = 200    # longueur de l'exemple généré à chaque évaluation
 sample_prompt = "Toi:" # début de l'exemple généré
+
+# Vérification précoce : sinon l'erreur n'apparaîtrait qu'à la création du modèle
+if n_embd % n_head != 0:
+    parser.error(f"n_embd ({n_embd}) doit être divisible par n_head ({n_head})")
 
 # Détection automatique du device : GPU (Colab) si dispo, sinon CPU (local)
 device = "cuda" if torch.cuda.is_available() else "cpu"
@@ -52,10 +93,17 @@ torch.manual_seed(seed)
 # ---------------------------------------------------------------------------
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(ROOT, "data")
-CKPT_DIR = os.path.join(ROOT, "checkpoints")
+# Un --out_dir relatif est pris par rapport au dossier du projet ;
+# un chemin absolu (ex. /content/drive/... sur Colab) est utilisé tel quel
+# (os.path.join ignore ROOT si le 2e chemin est absolu).
+CKPT_DIR = os.path.join(ROOT, args.out_dir)
 CKPT_PATH = os.path.join(CKPT_DIR, "best.pt")
 PLOT_PATH = os.path.join(CKPT_DIR, "loss.png")
 os.makedirs(CKPT_DIR, exist_ok=True)
+
+# Copie du vocabulaire à côté du checkpoint : le dossier devient autonome,
+# chat.py n'a besoin que de lui (même si data/ change ou n'existe pas).
+shutil.copy(os.path.join(DATA_DIR, "meta.pkl"), os.path.join(CKPT_DIR, "meta.pkl"))
 
 # ---------------------------------------------------------------------------
 # Chargement des données
@@ -237,3 +285,4 @@ for step in range(max_iters + 1):
 print(f"Meilleure loss val : {best_val_loss:.4f} (étape {best_step})")
 print(f"Modèle sauvegardé  : {os.path.relpath(CKPT_PATH, ROOT)}")
 print(f"Courbes de loss    : {os.path.relpath(PLOT_PATH, ROOT)}")
+print(f"Pour discuter      : python chat.py --out_dir {args.out_dir}")
