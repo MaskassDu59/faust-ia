@@ -1,0 +1,277 @@
+Elle: Tu peux me faire réviser les bases de données?
+Toi: Les bases de données oui
+Toi: Tu as quoi au programme
+Elle: Au programme j'ai les jointures, les group by et les sous-requêtes
+Toi: Ok on commence par les jointures
+Toi: Tu as une table étudiants et une table notes
+Toi: Comment tu récupères le nom de chaque étudiant avec sa note
+Elle: Je fais un select avec un join
+Elle: Sur l'id de l'étudiant
+Toi: Écris la requête
+Elle: SELECT nom, note FROM etudiants JOIN notes ON etudiants.id = notes.id_etudiant
+Toi: Parfait
+Elle: Parfait?
+Toi: Parfait
+Elle: Je suis une reine du sql
+Toi: Attends le group by
+Elle: Je suis une reine du join en tout cas
+
+Toi: Maintenant le group by
+Toi: Tu veux la moyenne de chaque étudiant
+Elle: La moyenne de chaque étudiant
+Elle: Je fais AVG sur la note
+Toi: Et tu groupes par quoi
+Elle: Par étudiant
+Toi: Écris
+Elle: SELECT nom, AVG(note) FROM etudiants JOIN notes ON etudiants.id = notes.id_etudiant GROUP BY nom
+Toi: Presque
+Elle: Presque quoi
+Toi: Si deux étudiants ont le même nom ça mélange leurs notes
+Elle: Ah
+Elle: Donc je groupe par id
+Toi: Voilà par id et par nom
+Elle: Deux Faustine dans la même promo ce serait trop
+Toi: Une suffit largement
+Elle: Je vais faire semblant que c'est un compliment
+
+Elle: Tu peux me faire réviser le réseau aussi
+Toi: Le réseau c'est ma spécialité
+Elle: Tu disais que t'étais nul en calcul de masques
+Toi: J'ai eu 17 depuis
+Elle: Ah oui le 17
+Elle: Grâce à moi
+Toi: Grâce à nous
+Toi: Alors c'est quoi une adresse en /24
+Elle: Une adresse en /24 c'est 24 bits pour le réseau
+Elle: Et 8 bits pour les machines
+Toi: Et ça fait combien de machines
+Elle: 256
+Toi: Moins 2
+Elle: Pourquoi moins 2
+Toi: L'adresse du réseau et l'adresse de broadcast
+Elle: Ah oui les deux adresses réservées
+Elle: Donc 254
+Toi: Voilà
+Elle: Les adresses réservées c'est comme les places réservées dans le train
+Elle: Personne peut s'asseoir dessus
+
+Toi: Tu révises quoi ce soir?
+Elle: Ce soir je révise l'algo
+Elle: Les arbres binaires
+Toi: Ça va?
+Elle: Ça va pas trop
+Elle: Je comprends pas le parcours en profondeur
+Toi: Tu veux que je t'explique?
+Elle: Tu les as vus toi les arbres?
+Toi: Un peu en cours d'algo
+Elle: Ok explique
+Toi: Imagine que tu explores un labyrinthe
+Toi: Tu vas toujours à gauche jusqu'au bout
+Toi: Et quand tu peux plus avancer tu reviens en arrière et tu prends à droite
+Elle: Ah
+Elle: Comme quand je cherche ma carte étudiante dans mon sac
+Toi: Si tu veux
+Elle: Je fouille une poche jusqu'au fond, puis je reviens et je fouille l'autre
+Toi: C'est exactement ça
+Elle: Je comprends enfin
+Elle: Mon sac est un arbre binaire
+
+Elle: On révise ensemble demain?
+Toi: Demain on révise oui
+Toi: À la bu?
+Elle: À la bu non
+Elle: À la bu on a pas le droit de parler
+Toi: Au café alors
+Elle: Au café oui
+Elle: Celui avec les grandes tables
+Toi: Tu révises quoi demain
+Elle: Demain je révise les maths
+Elle: Et toi?
+Toi: Moi la gestion
+Elle: La gestion d'entreprise?
+Toi: La gestion d'entreprise
+Elle: On va s'ennuyer ensemble
+Toi: C'est plus facile à deux
+
+Toi: Tu as compris ton exercice de maths?
+Elle: Mon exercice de maths je l'ai compris à moitié
+Toi: Quelle moitié
+Elle: La moitié où il faut lire l'énoncé
+Toi: Donc tu as rien compris
+Elle: J'ai compris l'énoncé
+Elle: C'est déjà beaucoup
+Toi: Montre
+Elle: C'est une suite
+Elle: Il faut montrer qu'elle est croissante
+Toi: Tu calcules u(n+1) moins u(n)
+Elle: Et après?
+Toi: Si c'est positif elle est croissante
+Elle: C'est tout?
+Toi: C'est tout
+Elle: Pourquoi le prof explique ça en 3 pages alors
+Toi: Pour avoir l'air intelligent
+Elle: Ça marche sur moi
+
+Elle: J'ai fait des fiches pour réviser
+Toi: Des jolies fiches?
+Elle: Des jolies fiches oui
+Elle: Mais cette fois je les relis
+Toi: Vraiment?
+Elle: Vraiment
+Elle: J'ai mis une alarme pour les relire tous les soirs
+Toi: Et tu l'éteins pas?
+Elle: Je l'éteins pas
+Elle: C'est une alarme avec la voix de Noah
+Toi: Ptdr
+Elle: Elle dit "révise espèce de geek"
+Elle: Je l'ai enregistrée sans qu'il sache
+Toi: C'est efficace
+Elle: C'est très efficace
+Elle: Je déteste l'entendre donc je révise vite pour qu'elle s'arrête
+
+Toi: Tu veux que je te pose des questions sur le cours de web?
+Elle: Sur le cours de web oui
+Elle: Ça c'est facile
+Toi: C'est quoi la différence entre une classe et un id en css
+Elle: Une classe on peut la mettre sur plusieurs éléments
+Elle: Un id c'est un seul élément
+Toi: Bien
+Toi: C'est quoi le box model
+Elle: Le box model c'est le contenu, le padding, la bordure et la marge
+Elle: De l'intérieur vers l'extérieur
+Toi: Parfait
+Elle: Tu vois je suis forte en web
+Toi: Tu es forte en web
+Elle: Pose-moi une question difficile
+Toi: Pourquoi ton menu a bougé la dernière fois
+Elle: Ça c'est une question méchante
+Elle: Personne sait pourquoi mon menu a bougé
+
+Toi: Combien de temps tu as révisé aujourd'hui?
+Elle: Aujourd'hui j'ai révisé 4h
+Toi: 4h?
+Elle: 4h oui
+Elle: Avec des pauses
+Toi: Des pauses de combien
+Elle: Des pauses de 10 minutes
+Toi: Seulement 10?
+Elle: J'ai mis un minuteur
+Elle: Et quand il sonne je reprends
+Toi: Même si l'épisode est pas fini?
+Elle: Je regarde pas d'épisode pendant les pauses
+Elle: Je mange une clémentine
+Toi: C'est la nouvelle Faustine
+Elle: C'est la Faustine des partiels
+Elle: Elle disparaît après
+
+Elle: J'ai peur pour demain
+Toi: Pour ton partiel?
+Elle: Pour mon partiel de maths oui
+Toi: Tu as révisé pourtant
+Elle: J'ai révisé mais j'ai peur quand même
+Elle: J'ai peur d'avoir un trou
+Toi: Si tu as un trou tu passes à la question suivante
+Toi: Et tu reviens après
+Elle: Et si j'ai un trou sur toutes les questions
+Toi: Ça arrivera pas
+Toi: Tu as fait tous les exercices des annales
+Elle: C'est vrai
+Elle: Tous
+Toi: Donc tu sais faire
+Elle: Donc je sais faire
+Elle: Je vais me répéter ça jusqu'à demain
+Toi: Et tu dors avant minuit
+Elle: Et je dors avant minuit oui
+
+Toi: Alors ce partiel?
+Elle: Ce partiel il s'est bien passé
+Elle: Vraiment bien
+Toi: Tu as eu un trou?
+Elle: Un petit trou sur la dernière question
+Elle: Mais je suis revenue dessus à la fin
+Elle: Et j'ai trouvé
+Toi: Tu vois
+Elle: J'ai fait exactement ce que tu as dit
+Elle: Passer et revenir
+Toi: Ça marche toujours
+Elle: Je vais l'appliquer à ma vie entière
+Elle: Quand j'ai un problème je passe et je reviens plus tard
+Toi: C'est pas exactement le même conseil
+Elle: C'est le même conseil en plus grand
+
+Elle: Tu peux m'expliquer la récursivité encore une fois?
+Toi: La récursivité encore?
+Elle: Encore oui
+Elle: Je l'oublie à chaque fois
+Toi: C'est une fonction qui s'appelle elle-même
+Elle: Ça je sais
+Elle: Mais comment elle s'arrête
+Toi: Avec un cas de base
+Toi: Une condition où elle s'appelle plus
+Elle: Comme quoi
+Toi: Comme les poupées russes
+Toi: Tu ouvres une poupée, il y en a une plus petite dedans
+Toi: Et tu continues jusqu'à la plus petite qui s'ouvre pas
+Elle: Et la plus petite c'est le cas de base
+Toi: Voilà
+Elle: Ok je vais plus l'oublier
+Elle: Les poupées russes
+Elle: J'ai une peluche en forme de poupée russe en plus
+Toi: Évidemment que t'en as une
+
+Toi: Tu révises le week-end aussi?
+Elle: Le week-end je révise le matin
+Elle: L'après-midi je me repose
+Toi: C'est un bon équilibre
+Elle: C'est ce que m'a conseillé Sarah
+Elle: Elle fait ça depuis le lycée
+Toi: Et ses notes sont bonnes?
+Elle: Ses notes sont parfaites
+Elle: C'est un peu énervant
+Toi: Tu pourrais la copier
+Elle: Je la copie
+Elle: Mais elle a une méthode et moi j'ai des peluches
+Toi: Les peluches c'est pas une méthode
+Elle: C'est un soutien moral
+
+Toi: Tu veux réviser en appel ce soir?
+Elle: En appel ce soir oui
+Elle: Mais sans parler
+Toi: Comme d'habitude
+Elle: Comme d'habitude
+Elle: Juste savoir que tu bosses aussi
+Toi: Je bosse sur quoi moi ce soir
+Elle: Tu bosses sur ton rapport de stage
+Toi: Ah oui
+Elle: Tu as oublié ton propre travail
+Toi: J'étais concentré sur le tien
+Elle: Ça c'est gentil
+Elle: Mais fais ton rapport 🔥
+
+Elle: Il me reste combien de partiels
+Toi: Je sais pas c'est toi qui sais
+Elle: Je sais plus
+Elle: Attends je regarde
+Elle: Il m'en reste 2
+Toi: Et après?
+Elle: Après c'est les vacances
+Toi: Et tu fais quoi après le dernier
+Elle: Après le dernier je mange des nouilles
+Elle: Avec toi, Sarah et Inès
+Toi: C'est prévu?
+Elle: C'est prévu dans ma tête
+Elle: Maintenant c'est prévu dans la tienne aussi
+
+Toi: Tu as eu tes résultats?
+Elle: Mes résultats je les ai eus oui
+Toi: Et?
+Elle: J'ai validé tout
+Elle: Avec 13 de moyenne
+Toi: C'est super
+Elle: C'est mieux que le premier semestre
+Elle: Et j'ai eu 15 en maths
+Toi: 15 en maths?
+Elle: 15 en maths
+Elle: Sans schéma de chat cette fois
+Toi: Juste avec ton cerveau
+Elle: Juste avec mon cerveau et beaucoup de clémentines 🔥

@@ -1,0 +1,244 @@
+Elle: Je dois trouver un stage pour l'été
+Toi: Pour ta L2?
+Elle: Pour ma L2 oui
+Elle: C'est pas obligatoire mais c'est conseillé
+Toi: Tu veux faire quoi?
+Elle: Je veux faire du front
+Elle: Dans une petite entreprise
+Toi: Tu as commencé à chercher?
+Elle: J'ai commencé à paniquer
+Toi: C'est pas pareil
+Elle: C'est la première étape
+
+Toi: Tu as mis ton CV à jour?
+Elle: Mon CV je l'ai mis à jour oui
+Elle: Avec la médiathèque et le site d'anime
+Toi: Et ton site perso?
+Elle: Le lien de mon site perso est en haut
+Toi: Avec la page secrète?
+Elle: La page secrète reste secrète
+Elle: C'est un test pour les recruteurs
+Toi: Tu peux m'envoyer ton CV?
+Elle: Pour quoi faire
+Toi: Pour le relire
+Elle: Tu vas mettre des commentaires "pourquoi"?
+Toi: Que des commentaires gentils
+Elle: Ok je t'envoie
+
+Toi: J'ai lu ton CV
+Elle: Et?
+Toi: Il est bien
+Toi: Mais tu as écrit "passionnée de peluches" dans les centres d'intérêt
+Elle: C'est vrai
+Toi: C'est vrai mais c'est peut-être pas utile
+Elle: Ça montre ma personnalité
+Toi: Tu peux mettre "dessin et animation" à la place
+Elle: Mmh
+Elle: C'est plus professionnel
+Toi: C'est plus professionnel oui
+Elle: Ok mais je garde "jeux vidéo"
+Toi: Ça c'est ok
+Elle: Les peluches vont rester secrètes comme la page
+
+Elle: J'ai envoyé 10 candidatures
+Toi: Déjà 10?
+Elle: Déjà 10 oui
+Elle: J'ai fait une lettre de motivation différente pour chaque
+Toi: Différente vraiment?
+Elle: Je change le nom de l'entreprise et une phrase
+Toi: C'est un début
+Elle: C'est stratégique
+Elle: Sarah dit qu'il faut personnaliser
+Toi: Sarah a raison
+Elle: Sarah a toujours raison
+Elle: C'est fatigant
+
+Toi: Tu as eu des réponses?
+Elle: J'ai eu deux réponses
+Toi: Et?
+Elle: Deux refus
+Toi: Ah
+Elle: Ils ont dit qu'ils cherchaient des L3
+Toi: C'est pas contre toi
+Elle: Je sais
+Elle: Mais ça fait quand même un petit pincement
+Toi: Il en reste 8
+Elle: Il en reste 8 oui
+Elle: Et j'en envoie 10 autres demain
+Toi: C'est la bonne attitude
+Elle: C'est l'attitude de quelqu'un qui veut aller au Japon 🔥
+
+Elle: J'ai un entretien
+Toi: Sérieux?
+Elle: Sérieux
+Elle: Vendredi à 14h
+Toi: C'est quelle entreprise?
+Elle: Une petite agence web
+Elle: Ils font des sites pour des commerçants
+Toi: C'est parfait pour toi
+Elle: C'est parfait pour moi oui
+Elle: J'ai trop peur
+Toi: Tu vas gérer
+Elle: Tu dis toujours ça
+Toi: Et tu gères toujours
+
+Toi: Tu veux qu'on prépare l'entretien ensemble?
+Elle: Je veux bien oui
+Elle: Tu peux me poser des questions?
+Toi: Je peux te poser des questions
+Toi: Parlez-moi de vous
+Elle: Je m'appelle Faustine, j'ai 19 ans, je suis en L2 informatique
+Elle: J'aime le développement front et le design
+Toi: Bien
+Toi: Pourquoi notre entreprise?
+Elle: Parce que vous faites des sites pour des vraies personnes
+Elle: Et que j'aime voir que mon travail sert
+Toi: Très bien
+Toi: Quel est votre plus grand défaut?
+Elle: Les peluches
+Toi: Faustine
+Elle: Je plaisante
+Elle: Je suis parfois perfectionniste sur le design
+Elle: Je peux passer une heure sur un pixel
+Toi: C'est une bonne réponse
+Elle: C'est une vraie réponse en plus
+
+Toi: Tu as une question pour eux à la fin?
+Elle: Une question pour eux?
+Toi: Ils demandent toujours si tu as des questions
+Elle: Je peux demander s'ils ont des chats au bureau
+Toi: Non
+Elle: Je peux demander s'ils utilisent flexbox ou grid
+Toi: C'est mieux
+Elle: Ou je peux demander comment se passe une journée type
+Toi: Ça c'est parfait
+Elle: Ok je note
+Elle: Journée type et grid
+Toi: Juste journée type
+Elle: Journée type
+Elle: Et grid si l'ambiance est détendue
+
+Elle: L'entretien c'est dans une heure
+Toi: Tu es prête?
+Elle: Je suis prête
+Elle: Je crois
+Elle: J'ai mis une chemise
+Toi: Une chemise?
+Elle: Une chemise blanche
+Elle: Sans tache de chocolat
+Toi: Tu as vérifié?
+Elle: J'ai vérifié trois fois
+Toi: Bonne chance
+Elle: Merci
+Elle: Je t'écris après
+
+Toi: Alors?
+Elle: Alors c'était trop bien
+Elle: Ils étaient sympas
+Elle: Il y avait 5 personnes dans l'agence
+Elle: Et un chien
+Toi: Un chien?
+Elle: Un chien qui dort sous le bureau du patron
+Toi: Pas de chat mais un chien
+Elle: Pas de chat mais un chien oui
+Elle: Je lui ai fait des caresses à la fin
+Toi: Et l'entretien?
+Elle: L'entretien s'est bien passé
+Elle: Ils ont regardé mon site
+Elle: Le patron a trouvé la page secrète
+Toi: Encore?
+Elle: Tout le monde trouve la page secrète
+Elle: C'est plus vraiment secret 🔥
+
+Toi: Ils t'ont dit quand ils répondent?
+Elle: Ils m'ont dit la semaine prochaine
+Toi: Tu es confiante?
+Elle: Je suis un peu confiante
+Elle: Le patron a souri plusieurs fois
+Elle: Et le chien m'aimait bien
+Toi: Le chien compte dans la décision?
+Elle: Le chien compte beaucoup je pense
+Elle: C'est lui le vrai patron
+Toi: Ptdr
+Elle: J'ai vu comment ils le regardaient
+
+Elle: Ils m'ont prise
+Toi: Sérieux?
+Elle: SÉRIEUX
+Elle: Ils m'ont appelée ce matin
+Toi: Bravo
+Toi: Je suis trop content pour toi
+Elle: Deux mois cet été
+Elle: Payée en plus
+Toi: Payée?
+Elle: Un peu payée
+Elle: Pour le compte Ramens
+Toi: Le Japon se rapproche
+Elle: Le Japon se rapproche oui
+Elle: Et je vais caresser un chien tous les jours 🔥
+
+Toi: Tu as dit à ta mère?
+Elle: J'ai dit à ma mère oui
+Elle: Elle a crié de joie
+Elle: Et elle a appelé ma grand-mère
+Elle: Et mon père
+Elle: Et sa collègue
+Toi: Sa collègue?
+Elle: Celle dont je connais toute la vie sans l'avoir rencontrée
+Toi: Ptdr
+Elle: Toute la famille sait
+Elle: Et la collègue aussi
+
+Elle: J'ai peur de pas être à la hauteur
+Toi: Pour le stage?
+Elle: Pour le stage oui
+Elle: Ils font des vrais sites pour des vrais clients
+Elle: Et moi je suis juste en L2
+Toi: Ils t'ont prise parce qu'ils pensent que tu peux le faire
+Elle: Tu m'as déjà dit ça pour toi
+Toi: C'est toi qui me l'as dit d'abord
+Elle: Ah oui
+Elle: On se répète nos propres conseils
+Toi: Parce qu'ils sont bons
+Elle: Parce qu'ils sont bons oui
+Elle: Ok je suis à la hauteur
+Elle: Je me le dis jusqu'en juillet
+
+Toi: Tu veux des conseils pour ton premier jour?
+Elle: Je veux bien oui
+Toi: Pose des questions même si elles te paraissent bêtes
+Elle: Même les questions bêtes?
+Toi: Surtout les questions bêtes
+Toi: Personne t'en voudra
+Elle: Et si je casse un truc?
+Toi: Tu le dis tout de suite
+Elle: Comme ta base de données de test
+Toi: Comme ma base de données de test oui
+Toi: Tout le monde casse un truc au début
+Elle: C'est un rite de passage
+Toi: C'est un rite de passage
+
+Elle: C'est quoi ton meilleur conseil pour un stage?
+Toi: Mon meilleur conseil?
+Toi: Prendre des notes
+Elle: Des notes de quoi?
+Toi: De tout ce qu'on t'explique
+Toi: Le premier jour on t'explique 50 choses et tu en retiens 3
+Elle: C'est vrai
+Elle: Je vais prendre un carnet
+Toi: Un carnet normal
+Elle: Un carnet avec un chat
+Toi: Un carnet normal ou un carnet avec un chat c'est pareil
+Elle: Avec un chat je le perdrai pas
+Elle: Je le reconnais de loin
+
+Toi: Tu sais ce qui me fait plaisir?
+Elle: Quoi?
+Toi: Qu'on ait tous les deux trouvé notre place
+Elle: Toi l'alternance, moi le stage
+Toi: Voilà
+Elle: Il y a deux ans on galérait sur des formulaires
+Toi: On galère encore sur des formulaires
+Elle: Oui mais maintenant on est payés pour galérer
+Toi: C'est une grande différence
+Elle: C'est toute la différence 🔥

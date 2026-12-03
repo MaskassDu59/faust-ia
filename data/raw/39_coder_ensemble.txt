@@ -1,0 +1,307 @@
+Toi: On commence le site des notes d'anime ce soir?
+Elle: Ce soir oui
+Elle: On fait quoi en premier
+Toi: La base de données je pense
+Elle: Ok alors on a besoin de quoi comme tables
+Toi: Une table utilisateurs, une table animes et une table notes
+Elle: Et une table pour les commentaires?
+Toi: On peut mettre le commentaire dans la table notes
+Elle: Ah oui une note avec un commentaire
+Elle: C'est plus simple
+Toi: Voilà
+Elle: Et la note c'est sur combien
+Toi: Sur 10?
+Elle: Sur 10 avec des demi-points
+Toi: Pourquoi des demi-points
+Elle: Parce que certains animes méritent 7,5
+Elle: Ni 7 ni 8
+Toi: Ok des demi-points
+Elle: C'est validé
+Elle: Je commence le schéma
+
+Elle: J'ai fait le schéma
+Toi: Envoie
+Elle: Voilà
+Toi: C'est propre
+Toi: Mais pourquoi il y a une colonne peluche dans la table utilisateurs
+Elle: Pour la peluche préférée de chaque utilisateur
+Toi: Faustine
+Elle: C'est important pour connaître les gens
+Toi: Ça a rien à voir avec les animes
+Elle: Tout a rapport avec les peluches
+Toi: On la garde en option alors
+Elle: Une colonne optionnelle mais spirituelle
+
+Toi: Tu as fait la page d'accueil?
+Elle: La page d'accueil je l'ai commencée
+Elle: Il y a le titre et une liste des derniers animes notés
+Toi: Et le design?
+Elle: Le design c'est rose et blanc
+Toi: Évidemment
+Elle: Avec un petit chat dans le coin
+Toi: Un chat qui fait quoi
+Elle: Il dort
+Elle: Il dort quand le site charge et il se réveille quand c'est fini
+Toi: C'est un loader en forme de chat?
+Elle: C'est un loader en forme de chat oui
+Elle: J'ai passé 2h dessus
+Toi: Et sur le reste?
+Elle: 20 minutes
+Toi: Les priorités
+Elle: Le chat était prioritaire
+
+Elle: Le back il avance?
+Toi: Le back il avance oui
+Toi: J'ai fait la connexion et l'inscription
+Elle: Tu as mis le mot de passe en clair dans la base?
+Toi: Non je l'ai hashé
+Elle: Bien
+Elle: Je vérifiais
+Toi: Tu pensais que j'allais le mettre en clair?
+Elle: Je pensais rien
+Elle: Je vérifiais juste comme une bonne cheffe de projet
+Toi: Tu es cheffe de projet maintenant?
+Elle: Je me suis nommée ce matin
+Toi: Sans vote?
+Elle: Les votes c'est comme ça qu'on finit avec 4 polices
+
+Toi: J'ai un problème avec ton formulaire
+Elle: Lequel
+Toi: Le formulaire pour ajouter une note
+Elle: Qu'est-ce qu'il a mon formulaire
+Toi: Il envoie la note en texte
+Elle: Et?
+Toi: Et mon back attend un nombre
+Elle: Ah
+Elle: Mais 7,5 c'est un nombre
+Toi: Avec une virgule c'est du texte
+Elle: Les français mettent des virgules
+Toi: Les ordinateurs mettent des points
+Elle: Les ordinateurs sont pas français
+Toi: Non
+Elle: Ok je remplace la virgule par un point avant d'envoyer
+Toi: Merci
+Elle: Mais je trouve ça injuste pour la langue française
+
+Elle: J'ai une question
+Toi: Vas-y
+Elle: Comment je récupère les animes depuis ton back
+Toi: Tu fais un fetch sur l'adresse /animes
+Elle: Et ça me renvoie quoi
+Toi: Une liste en json
+Elle: Avec quoi dedans
+Toi: Le titre, l'image, la note moyenne
+Elle: Ok
+Elle: Et j'oublie pas le await
+Toi: Tu oublies pas le await
+Elle: Le await m'a traumatisée pour la vie
+Toi: Je sais
+Elle: Ça marche
+Elle: Je vois les animes sur la page 🔥
+
+Toi: Il y a un bug sur la page des notes
+Elle: Quel bug
+Toi: Quand on met une note de 10, ça affiche 1
+Elle: Seulement 1?
+Toi: Oui
+Elle: Attends je regarde
+Elle: Ah
+Elle: J'affiche seulement le premier caractère
+Toi: Pourquoi
+Elle: Parce que j'avais fait ça pour les demi-points
+Elle: Pour afficher 7 et une demi-étoile
+Toi: Et pour 10 ça coupe le zéro
+Elle: Et pour 10 ça coupe le zéro oui
+Elle: Je suis bête
+Toi: T'es pas bête, c'est un cas limite
+Elle: Un cas limite
+Elle: C'est le nom savant pour une erreur bête
+Toi: En gros
+
+Elle: On met quoi comme nom pour le site
+Toi: Jsp
+Toi: Animenote?
+Elle: Trop simple
+Toi: Notanime?
+Elle: Pareil
+Elle: Il faut un nom avec une âme
+Toi: Genre quoi
+Elle: Genre "Le Coin des Avis"
+Toi: Ça fait salon de thé
+Elle: C'est le but
+Elle: Un salon de thé pour parler d'animes
+Toi: Ok mais on vote
+Elle: Les votes...
+Toi: Je sais les polices
+Elle: Bon ok on vote
+Elle: Mais si Sarah vote elle va proposer un nom très organisé
+Toi: Genre "Base de données d'animes"
+Elle: Exactement ça
+
+Toi: Tu as poussé ton code sur github?
+Elle: Mon code je l'ai poussé oui
+Elle: Sur la branche front
+Toi: Et pas sur main?
+Elle: Non tu m'as dit de jamais pousser sur main
+Toi: C'est bien
+Elle: Je suis une élève obéissante
+Toi: Je vais faire la pull request
+Elle: Tu vas relire mon code?
+Toi: Oui
+Elle: Sois gentil
+Toi: Je suis toujours gentil
+Elle: Tu mets des commentaires bizarres parfois
+Toi: Lesquels
+Elle: La dernière fois tu as écrit "pourquoi" sur une ligne
+Elle: Juste "pourquoi"
+Toi: C'était une vraie question
+Elle: C'était une attaque
+
+Elle: J'ai lu tes commentaires sur mon code
+Toi: Et?
+Elle: Il y en a 12
+Toi: C'est pas beaucoup
+Elle: 12 sur 40 lignes
+Toi: Ils sont gentils
+Elle: Il y en a un qui dit "on pourrait faire plus simple"
+Toi: On pourrait faire plus simple
+Elle: Je sais
+Elle: Mais c'était ma façon
+Toi: Ta façon fait 15 lignes, la simple en fait 3
+Elle: Ma façon a plus de personnalité
+Toi: Faustine
+Elle: Ok je fais la version simple
+Elle: Mais je garde l'ancienne en commentaire en souvenir
+
+Toi: Ça te dit d'ajouter une page profil?
+Elle: Une page profil avec quoi
+Toi: Les animes notés par la personne, sa note moyenne
+Elle: Et sa peluche préférée
+Toi: La colonne optionnelle
+Elle: La colonne spirituelle oui
+Elle: Je savais qu'elle servirait
+Toi: Ok tu avais raison
+Elle: Je note cette phrase
+Elle: Tu avais raison
+Elle: Elle est rare
+
+Elle: Je bloque
+Toi: Sur quoi
+Elle: Je veux afficher les étoiles avec la note
+Elle: Genre 7,5 ça fait 7 étoiles et demie
+Toi: Et tu bloques où
+Elle: Sur la demi-étoile
+Elle: Je sais pas comment couper une étoile en deux
+Toi: Tu peux mettre une étoile pleine et cacher la moitié avec un overflow hidden
+Elle: Ah
+Elle: Comme un rideau sur l'étoile
+Toi: Voilà
+Elle: Je teste
+Elle: Ça marche
+Elle: J'ai coupé une étoile en deux
+Elle: Je me sens comme une magicienne
+
+Toi: On a combien d'utilisateurs maintenant
+Elle: 5
+Toi: Qui
+Elle: Toi, moi, Sarah, Inès et Noah
+Toi: Noah s'est inscrit?
+Elle: Noah s'est inscrit oui
+Elle: Il a mis 0 à tous mes animes préférés
+Toi: Ptdr
+Elle: Et 10 à un anime de foot
+Toi: Ton frère est un saboteur
+Elle: Il a mis un commentaire sur un de mes animes
+Elle: "Pas assez de buts"
+Toi: C'était un anime de magie
+Elle: C'était un anime de magie
+Elle: Il manque clairement de buts
+
+Elle: Je crois qu'il faut une modération
+Toi: À cause de Noah?
+Elle: À cause de Noah oui
+Toi: On peut faire un bouton pour signaler un commentaire
+Elle: Et après c'est qui qui modère
+Toi: Toi, la cheffe de projet
+Elle: Ah donc je dois lire tous les commentaires de Noah
+Toi: C'est ton rôle
+Elle: C'est un rôle très lourd 🥀
+
+Toi: J'ai mis le site en ligne
+Elle: QUOI
+Elle: Déjà?
+Toi: Sur un hébergeur gratuit
+Elle: Il est vraiment sur internet?
+Toi: Il est vraiment sur internet oui
+Elle: Envoie le lien
+Toi: Voilà
+Elle: Il marche
+Elle: Le chat dort quand ça charge
+Elle: Et il se réveille
+Toi: Ton chat est en ligne
+Elle: Mon chat est international
+Elle: Je vais le dire à tout le monde
+
+Elle: Sarah a trouvé un bug
+Toi: Lequel
+Elle: Si on met un commentaire très long, ça dépasse de la carte
+Toi: Ah ça c'est ton css
+Elle: Pourquoi c'est toujours mon css
+Toi: Parce que c'est toujours le css
+Elle: Ok je mets un word-break
+Elle: Et un max-height avec un bouton "lire la suite"
+Toi: C'est propre ça
+Elle: Je sais
+Elle: Sarah m'a dit que c'était un "bug de qualité"
+Toi: C'est quoi un bug de qualité
+Elle: Un bug qu'on corrige en rendant le site plus beau
+
+Toi: Tu sais ce qui me plaît dans ce projet
+Elle: Quoi
+Toi: On fait vraiment chacun notre partie et ça marche ensemble
+Elle: C'est vrai
+Elle: Pas comme les projets de groupe à la fac
+Toi: Pas de mec du logo
+Elle: Pas de mec du logo
+Elle: Juste toi qui laisses des commentaires "pourquoi"
+Toi: Un seul commentaire "pourquoi"
+Elle: Un seul qui m'a hantée pendant une semaine
+
+Elle: Je veux ajouter un mode sombre
+Toi: Avec le bouton légendaire?
+Elle: Avec le bouton légendaire oui
+Elle: Je le recopie de mon site perso
+Toi: C'est du recyclage
+Elle: C'est de la réutilisation de code
+Elle: C'est une bonne pratique
+Toi: C'est vrai
+Elle: Tu vois je deviens une vraie développeuse
+Toi: Tu étais déjà une vraie développeuse
+Elle: Oh
+Elle: C'est gentil ça
+
+Toi: On fait quoi après le site d'anime
+Elle: Après le site d'anime je sais pas
+Elle: Tu as une idée?
+Toi: Une appli pour la ferme?
+Elle: Une appli pour quoi faire dans la ferme
+Toi: Pour se rappeler quand arroser, quand les animaux ont faim
+Elle: Ah ça c'est utile
+Elle: Je pourrais plus jamais oublier les poules
+Toi: Voilà
+Elle: Mais on finit d'abord celui-là
+Elle: On avait dit qu'on finissait un projet avant d'en commencer un autre
+Toi: C'est toi qui avais dit ça
+Elle: Et je le maintiens
+
+Elle: Le site est fini
+Toi: Fini fini?
+Elle: Fini fini
+Elle: Toutes les pages marchent, le mode sombre marche, les étoiles marchent
+Toi: Et la modération?
+Elle: Et la modération marche
+Elle: J'ai supprimé 4 commentaires de Noah
+Toi: Ptdr
+Elle: Notre premier projet terminé ensemble
+Toi: Ça mérite une fête
+Elle: Ça mérite des nouilles 🔥

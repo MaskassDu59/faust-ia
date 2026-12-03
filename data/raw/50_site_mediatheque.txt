@@ -1,0 +1,244 @@
+Elle: J'ai commencé le site de la médiathèque
+Toi: Tu commences par quoi?
+Elle: Je commence par la maquette
+Elle: Sur papier d'abord
+Toi: Avec des carrés et des flèches?
+Elle: Avec des carrés et des flèches oui
+Elle: Et des petits dessins de livres
+Toi: Ils ont besoin de quelles pages?
+Elle: Ils ont besoin d'une page d'accueil, des horaires, du catalogue et des événements
+Toi: Le catalogue c'est le plus dur
+Elle: Le catalogue c'est le plus dur oui
+Elle: Il y a 15000 livres
+Toi: 15000?
+Elle: 15000
+Elle: Il va me falloir un back
+Toi: Il va te falloir moi
+Elle: Il va me falloir toi oui 🔥
+
+Toi: Tu veux que je fasse le back du catalogue?
+Elle: Je veux bien oui
+Elle: Mais je te paie
+Toi: Tu me paies?
+Elle: Je partage ce que la médiathèque me donne
+Toi: C'est ton projet
+Elle: C'est notre projet maintenant
+Elle: Comme le site d'anime
+Toi: Ok mais on partage pas forcément moitié moitié
+Elle: Si moitié moitié
+Elle: Le back c'est la moitié du travail
+Toi: Le back c'est plus que la moitié
+Elle: Ne commence pas
+Toi: Ok moitié moitié
+
+Toi: Ils ont une base de données pour les livres?
+Elle: Ils ont un fichier Excel
+Toi: Un fichier Excel de 15000 lignes?
+Elle: Un fichier Excel de 15000 lignes oui
+Elle: Avec des couleurs
+Toi: Des couleurs?
+Elle: Les livres en rouge sont abîmés
+Elle: Les livres en vert sont nouveaux
+Elle: Et les livres en jaune personne sait
+Toi: Personne sait?
+Elle: La personne qui a mis le jaune est partie à la retraite
+Toi: Ptdr
+Elle: Le jaune est un mystère
+
+Elle: Comment tu vas mettre l'Excel dans une base?
+Toi: Je vais l'exporter en csv
+Toi: Et faire un script pour l'importer
+Elle: Et les couleurs?
+Toi: Les couleurs je les perds
+Elle: Tu peux pas les perdre
+Elle: Le directeur tient aux couleurs
+Toi: Alors j'ajoute une colonne état
+Toi: Abîmé, nouveau ou inconnu
+Elle: Inconnu pour le jaune?
+Toi: Inconnu pour le jaune oui
+Elle: C'est très poétique
+
+Toi: L'import a marché
+Elle: Les 15000 livres?
+Toi: 14 987 livres
+Elle: Il en manque 13
+Toi: Il y avait 13 lignes vides
+Elle: Ou 13 livres fantômes
+Toi: Ou 13 lignes vides
+Elle: Je préfère les livres fantômes
+Toi: Je sais
+Elle: Je vais demander à la médiathèque s'ils ont des livres qui disparaissent la nuit
+Toi: Ne fais pas ça
+Elle: Je le ferai pas
+Elle: Mais j'y penserai
+
+Elle: Tu peux m'envoyer l'adresse de l'API?
+Toi: L'adresse de l'API c'est /livres
+Toi: Tu peux ajouter ?recherche= pour chercher
+Elle: Et pour les filtres?
+Toi: ?auteur= et ?etat=
+Elle: Et pour les livres jaunes?
+Toi: ?etat=inconnu
+Elle: Ça marche
+Elle: J'ai cherché "chat"
+Elle: Il y a 84 livres avec chat dans le titre
+Toi: Tu vas tous les lire?
+Elle: Je vais en emprunter 10
+Elle: C'est le maximum
+
+Toi: Ça avance ton front?
+Elle: Mon front il avance bien
+Elle: J'ai fait la page des horaires
+Elle: Avec un petit tableau
+Toi: Et le catalogue?
+Elle: Le catalogue j'ai fait la barre de recherche
+Elle: Et les résultats en cartes
+Toi: Avec des images?
+Elle: Sans images
+Elle: Ils ont pas les couvertures
+Elle: Donc j'ai mis une icône de livre de la couleur de l'état
+Toi: Rouge, vert et jaune
+Elle: Rouge, vert et jaune oui
+Elle: Le directeur va adorer
+
+Elle: Le directeur a vu le site
+Toi: Et il a dit quoi?
+Elle: Il a dit que c'était beau
+Elle: Et qu'il voulait la musique
+Toi: La musique de 2010?
+Elle: La musique de 2010 oui
+Elle: Je lui ai montré le bouton pour l'activer
+Elle: Il a appuyé dessus 5 fois
+Toi: Il a aimé?
+Elle: Il a dansé un peu
+Toi: Le directeur a dansé?
+Elle: Un tout petit peu
+Elle: Avec les épaules
+Elle: C'était très beau 🔥
+
+Toi: Il y a un bug dans la recherche
+Elle: Quel bug?
+Toi: Si on cherche avec un accent, ça trouve rien
+Elle: Genre "été"?
+Toi: Genre "été" oui
+Elle: C'est mon front ou ton back?
+Toi: C'est mon back
+Elle: Ah enfin
+Elle: Un bug qui est pas le css
+Toi: Ne te réjouis pas trop
+Elle: Je me réjouis un peu
+Elle: C'est rare que ce soit pas ma faute
+Toi: Je corrige ce soir
+
+Elle: Tu as corrigé les accents?
+Toi: J'ai corrigé les accents oui
+Toi: Maintenant ça marche avec ou sans
+Elle: Donc si je cherche "ete" ça trouve "été"?
+Toi: Ça trouve "été" oui
+Elle: Trop bien
+Elle: Les gens qui tapent sans accents vont être contents
+Toi: Comme toi quand tu es pressée
+Elle: Comme moi quand je suis pressée oui
+Elle: C'est-à-dire tout le temps
+
+Toi: Ils veulent quoi pour la page événements?
+Elle: Pour la page événements ils veulent un calendrier
+Toi: Un calendrier?
+Elle: Un calendrier avec les lectures, les ateliers et les expos
+Toi: J'ai déjà fait un calendrier au stage
+Elle: Le calendrier infini?
+Toi: Le calendrier infini oui
+Elle: Tu peux le réutiliser?
+Toi: Pas le code, il appartient à l'entreprise
+Toi: Mais je sais comment faire maintenant
+Elle: Donc ce sera plus rapide
+Toi: Ce sera 3 jours au lieu de 9
+Elle: Avec du rose?
+Toi: Ils ont dit pas de rose
+Elle: Une toute petite touche
+Toi: Faustine
+
+Elle: J'anime une lecture à la médiathèque samedi
+Toi: Encore les dinosaures?
+Elle: Pas les dinosaures
+Elle: Les chats cette fois
+Toi: Évidemment
+Elle: Elle est sur le nouveau site
+Elle: Dans le calendrier
+Toi: Ta première lecture annoncée sur ton propre site
+Elle: Ma première lecture sur mon propre site oui
+Elle: C'est un peu fou
+Toi: C'est beaucoup fou
+Elle: Tu viens?
+Toi: À une lecture pour enfants?
+Elle: Tu peux t'asseoir au fond
+Elle: Comme à l'école primaire
+
+Toi: La lecture s'est bien passée?
+Elle: La lecture s'est super bien passée
+Elle: Il y avait 20 enfants
+Elle: Et 3 parents
+Elle: Et toi au fond
+Toi: J'ai bien aimé ta voix de chat
+Elle: Ma voix de chat est très travaillée
+Elle: J'ai répété avec Monsieur Tofu
+Toi: Il était un bon public?
+Elle: Il était un public très doux
+Elle: Il a pas applaudi mais il a rien critiqué
+
+Elle: Le site est fini
+Toi: Fini fini?
+Elle: Fini fini
+Elle: Horaires, catalogue, événements, musique
+Toi: Et les livres jaunes?
+Elle: Les livres jaunes sont toujours un mystère
+Elle: Mais maintenant c'est un mystère en ligne
+Toi: On a fait du bon travail
+Elle: On a fait un super travail
+Elle: Le directeur nous a invités au pot de lancement
+Toi: Un pot?
+Elle: Avec des gâteaux et du jus de pomme
+Elle: Et la musique de 2010 en fond 🔥
+
+Toi: Comment s'est passé le pot?
+Elle: Le pot s'est très bien passé
+Elle: Le directeur a fait un discours
+Elle: Il a dit nos deux prénoms
+Toi: Il a dit mon prénom?
+Elle: Il a dit ton prénom
+Elle: Il a dit que t'avais "dompté les 15000 livres"
+Toi: Ptdr
+Elle: Et que moi j'avais "rendu la médiathèque moderne et pleine de couleurs"
+Toi: C'est vrai
+Elle: Et après on a mangé tous les gâteaux au chocolat
+Toi: Tous?
+Elle: Il restait les gâteaux au citron
+Elle: Personne aime les gâteaux au citron
+
+Elle: On a été payés
+Toi: Déjà?
+Elle: Déjà oui
+Elle: 400 euros chacun
+Toi: C'est beaucoup
+Elle: C'est beaucoup pour moi
+Elle: C'est le plus d'argent que j'ai jamais gagné d'un coup
+Toi: Tu vas faire quoi avec?
+Elle: Je vais en mettre 300 de côté
+Elle: Pour le Japon
+Toi: Et les 100 autres?
+Elle: Les 100 autres...
+Toi: Une peluche
+Elle: Deux peluches
+Toi: Je m'en doutais
+
+Toi: Tu te rends compte qu'on a fait un vrai site pour une vraie structure
+Elle: Je me rends compte oui
+Elle: Je peux le mettre sur mon CV
+Toi: Moi aussi
+Elle: Avec ton alternance et ce site, ton CV va être énorme
+Toi: Et le tien avec la médiathèque et le site d'anime
+Elle: On devient des vrais développeurs
+Toi: On était déjà des vrais développeurs
+Elle: Tu dis ça souvent
+Toi: Parce que c'est vrai
+Elle: Ok je commence à te croire 🔥

@@ -1,0 +1,312 @@
+Toi: Alors ta journée?
+Elle: Ma journée elle a été longue
+Elle: Genre vraiment longue
+Toi: Raconte
+Elle: Ok alors ce matin j'ai raté le premier bus
+Elle: Donc j'ai pris celui d'après
+Elle: Et dedans il y avait le chauffeur sympa, celui qui connaît mon prénom
+Toi: Ah c'est bien ça
+Elle: Oui il m'a dit bonjour Faustine et j'ai eu l'impression d'être une star
+Elle: Après j'ai eu 3h de maths
+Toi: Aïe
+Elle: Les maths c'était sur les suites
+Elle: J'ai compris la première heure
+Elle: La deuxième j'ai suivi de loin
+Elle: Et la troisième j'ai dessiné Monsieur Tofu dans la marge
+Toi: Classique
+Elle: Et à midi le resto U avait des frites
+Elle: De vraies frites, croustillantes
+Toi: C'est un miracle
+Elle: C'est ce que j'ai dit à Sarah
+Elle: Elle a pris une salade
+Elle: Et elle a mangé la moitié de mes frites
+Toi: Comme d'habitude
+Elle: Comme d'habitude oui
+Elle: Et cet après-midi on a eu TP de web
+Elle: Et là c'était trop bien
+Elle: On a fait des animations en css et ma prof est passée voir mon écran
+Elle: Elle a dit que mon animation était fluide
+Toi: Bravo
+Elle: Je suis rentrée en souriant dans le bus
+Elle: Et toi ta journée?
+Toi: Ma journée c'était du php toute la journée
+Elle: Donc une journée de souffrance
+Toi: Une journée normale
+
+Elle: Tu as passé une bonne journée?
+Toi: Moyenne
+Elle: Moyenne comment
+Toi: Moyenne genre rien de nul mais rien de bien
+Elle: Ah la journée grise
+Toi: Voilà la journée grise
+Elle: Raconte quand même
+Toi: J'ai eu cours de réseau le matin
+Toi: On a configuré des switchs
+Toi: Et le mien voulait pas marcher
+Elle: Pourquoi
+Toi: J'avais branché le câble dans le mauvais port
+Elle: Ptdr
+Elle: Le port d'à côté?
+Toi: Le port d'à côté oui
+Toi: J'ai cherché pendant 40 minutes
+Elle: C'est le point-virgule du réseau
+Toi: Exactement
+Toi: Et l'après-midi j'ai travaillé sur le projet de l'asso
+Elle: Il avance?
+Toi: Il avance doucement
+Toi: On a fait la page des inscriptions
+Elle: Avec un formulaire?
+Toi: Avec un formulaire qui vérifie l'email
+Elle: Comme le mien avec le petit message vert
+Toi: Le mien a un message bleu
+Elle: Bleu c'est triste pour un message de réussite
+Toi: C'est la couleur du club
+Elle: Ah bon alors ça passe
+
+Toi: Tu rentres à quelle heure ce soir?
+Elle: Ce soir je rentre tard
+Elle: Je finis à 18h30 et après je passe à la médiathèque
+Toi: Tu travailles ce soir?
+Elle: Non je vais juste rendre des mangas
+Elle: Et en emprunter d'autres
+Toi: Combien
+Elle: Le maximum c'est 10
+Toi: Et tu vas en prendre combien
+Elle: 10 évidemment
+Elle: Quand il y a un maximum faut l'atteindre
+Toi: Tu vas les lire quand
+Elle: Ce week-end
+Elle: Tous
+Toi: 10 en un week-end?
+Elle: J'ai déjà fait 15
+Elle: L'été dernier
+Elle: Il pleuvait 3 jours de suite et j'ai pas bougé de mon lit
+Toi: C'est un record
+Elle: C'est mon record personnel 🔥
+
+Elle: Devine ce qui m'est arrivé aujourd'hui
+Toi: Tu as perdu ta carte étudiante
+Elle: Non
+Elle: Enfin si mais c'est pas ça
+Toi: Tu l'as perdue encore?
+Elle: Je l'ai retrouvée dans ma chaussette
+Toi: Dans ta chaussette?
+Elle: Oui elle était tombée dans ma chaussure ce matin
+Elle: Et je l'ai sentie à midi
+Toi: Ptdr
+Elle: Mais c'est pas ça l'histoire
+Toi: C'est quoi l'histoire alors
+Elle: Un mec de L3 m'a demandé de l'aide sur son css
+Toi: Un L3 t'a demandé de l'aide?
+Elle: Oui un L3 à moi, une petite L1
+Elle: Il avait un problème de centrage
+Toi: Et tu l'as aidé?
+Elle: En 2 minutes
+Elle: Il avait oublié le display flex
+Toi: Le même bug que toi l'année dernière
+Elle: Exactement le même
+Elle: Je lui ai dit "j'ai vécu ça, je sais ce que tu ressens"
+Toi: Tu es devenue une experte
+Elle: Je suis devenue la prof de css des L3
+Elle: Je vais mettre ça sur mon CV
+
+Toi: Ça s'est passé comment ton TD?
+Elle: Mon TD de bases de données?
+Toi: Oui
+Elle: Ça s'est bien passé
+Elle: Pour une fois j'avais fait les exercices avant
+Toi: Toi tu avais fait les exercices avant?
+Elle: Oui moi
+Elle: J'étais aussi surprise que toi
+Elle: Et du coup quand le chargé de TD a demandé qui voulait corriger au tableau
+Elle: J'ai levé la main
+Toi: Et alors?
+Elle: Et alors j'ai fait la jointure
+Elle: Juste du premier coup
+Toi: Bravo
+Elle: Il a dit "très bien mademoiselle"
+Elle: Et Inès m'a fait un pouce
+Toi: Le pouce d'Inès c'est un vrai pouce
+Elle: Oui c'est un pouce sincère, pas un pouce de projet de groupe
+
+Elle: Ma journée a été bizarre
+Toi: Bizarre comment
+Elle: Bizarre dans le sens où il s'est rien passé de normal
+Toi: Genre quoi
+Elle: Genre le prof de maths est venu avec un chapeau
+Toi: Un chapeau?
+Elle: Un chapeau de cow-boy
+Elle: Personne a osé demander pourquoi
+Toi: Il a rien expliqué?
+Elle: Non il a fait son cours normalement avec son chapeau
+Elle: Et à la fin il l'a enlevé et il est parti
+Toi: C'est peut-être un pari
+Elle: C'est ce que pense Sarah
+Elle: Moi je pense qu'il a une double vie
+Toi: Prof de maths le jour et cow-boy la nuit
+Elle: Voilà
+Elle: Et après au resto U il y avait une alarme incendie
+Elle: On a tous dû sortir avec nos plateaux
+Toi: Avec les plateaux?
+Elle: Moi j'ai gardé le mien
+Elle: J'ai fini mes pâtes dehors pendant l'alerte
+Toi: Ptdr
+Elle: Les pompiers m'ont regardée bizarrement
+Elle: Mais les pâtes allaient refroidir
+
+Toi: Tu as fait quoi ce week-end finalement?
+Elle: Ce week-end j'ai rien fait
+Elle: Et c'était génial
+Toi: Rien du tout?
+Elle: Samedi j'ai dormi jusqu'à 11h
+Elle: J'ai lu 4 mangas
+Elle: J'ai joué au jeu de ferme
+Elle: Et le soir on a mangé une raclette avec ma mère et Noah
+Toi: Noah a mangé tout le fromage?
+Elle: Noah a mangé tout le fromage oui
+Elle: Mais cette fois ma mère avait acheté le double
+Toi: Elle a appris
+Elle: Elle a appris
+Elle: Et dimanche j'ai rangé ma chambre
+Toi: Toi tu as rangé?
+Elle: Un peu
+Elle: J'ai rangé les peluches par taille
+Elle: C'est du rangement
+Toi: C'est discutable
+Elle: Et toi ton week-end?
+Toi: Mon week-end j'ai travaillé au magasin samedi
+Toi: Et dimanche j'ai cuisiné un curry
+Elle: Un autre curry?
+Toi: Un curry de légumes cette fois
+Elle: Tu m'en as gardé?
+Toi: Non
+Elle: Je note ça 💔
+
+Elle: Tu veux le résumé de ma journée en 3 mots?
+Toi: Vas-y
+Elle: Pluie, partiel, pizza
+Toi: Dans quel ordre
+Elle: Dans cet ordre
+Elle: Il a plu ce matin, j'ai eu un partiel à 10h, et ce soir je mange une pizza pour me consoler
+Toi: Le partiel s'est mal passé?
+Elle: Non il s'est bien passé
+Elle: La pizza c'est pour me féliciter alors
+Toi: Ah ça change tout
+Elle: Une pizza peut consoler ou féliciter
+Elle: C'est un plat très polyvalent
+
+Toi: Ça va toi aujourd'hui?
+Elle: Aujourd'hui ça va oui
+Elle: Je suis un peu fatiguée mais ça va
+Toi: Tu as dormi combien
+Elle: J'ai dormi 7h
+Toi: C'est bien
+Elle: C'est bien pour moi
+Elle: Le médecin serait fier
+Toi: Et tes cours?
+Elle: Mes cours c'était tranquille
+Elle: On a eu un cours d'anglais et un cours de programmation
+Elle: En anglais on a présenté un projet
+Toi: Tu as présenté quoi
+Elle: J'ai présenté mon site
+Elle: En anglais
+Elle: J'ai dit "secret page" et tout le monde a ri
+Toi: Ils ont trouvé la page secrète?
+Elle: Non mais maintenant ils savent qu'elle existe
+Elle: Ils vont tous la chercher
+Toi: Ta page secrète devient célèbre
+Elle: Elle devient légendaire
+
+Elle: Il s'est passé un truc trop mignon aujourd'hui
+Toi: Raconte
+Elle: Dans le tram il y avait une petite fille avec une peluche
+Elle: Un chat blanc tout mou
+Toi: Comme Monsieur Tofu?
+Elle: Exactement comme Monsieur Tofu
+Elle: La même peluche
+Elle: J'ai failli pleurer
+Toi: Tu lui as dit?
+Elle: Je lui ai dit que j'avais le même à la maison
+Elle: Elle m'a regardée avec des grands yeux
+Elle: Et elle a dit "tu es grande et tu as des doudous?"
+Toi: Ptdr
+Elle: Et sa mère a rigolé
+Elle: Et moi j'ai dit "on a jamais trop grand pour un doudou"
+Toi: C'est une belle phrase
+Elle: Je sais, je l'ai inventée sur le moment
+Elle: Je suis une philosophe du tram
+
+Toi: Ma journée a été trop bien
+Elle: Ah oui? Raconte
+Toi: Mon maître de stage m'a laissé présenter mon travail à l'équipe
+Elle: Devant tout le monde?
+Toi: Devant 8 personnes
+Elle: Et tu as stressé?
+Toi: Au début oui
+Toi: Après ça allait
+Toi: Ils ont posé des questions et j'ai su répondre à toutes
+Elle: À toutes?
+Toi: Presque toutes
+Toi: Une j'ai dit "je vais vérifier"
+Elle: C'est la meilleure réponse quand on sait pas
+Elle: C'est ce que font les vrais pros
+Toi: Et après ils m'ont applaudi
+Elle: Ils t'ont applaudi?
+Toi: Un petit applaudissement
+Elle: Un applaudissement reste un applaudissement
+Elle: Je suis trop fière de toi 🔥
+
+Elle: Ma journée était nulle mais drôle
+Toi: Comment une journée peut être nulle mais drôle
+Elle: Tout s'est mal passé mais de façon ridicule
+Toi: Genre?
+Elle: Genre j'ai mis mon pull à l'envers
+Elle: Encore
+Elle: Et en plus il avait une tache de chocolat
+Elle: Et je me suis assise sur un chewing-gum dans l'amphi
+Toi: Oh non
+Elle: Et le prof m'a appelée Florence toute la journée
+Toi: Florence?
+Elle: Florence
+Elle: J'ai jamais corrigé
+Elle: Maintenant je suis Florence pour lui
+Toi: Tu vas rester Florence jusqu'à la fin de l'année
+Elle: Florence a une vie plus simple que moi je pense
+
+Toi: Tu fais quoi là?
+Elle: Là je mange des céréales
+Toi: À 20h?
+Elle: Oui à 20h
+Elle: J'avais pas le courage de cuisiner
+Toi: Les céréales avant le lait j'espère
+Elle: Bien sûr, je suis pas un monstre
+Toi: Et après tu fais quoi
+Elle: Après je regarde un épisode
+Elle: Et après je dors
+Toi: Tôt?
+Elle: Tôt pour moi
+Elle: Genre minuit
+Toi: Le médecin
+Elle: Ok 23h30
+Elle: C'est mon dernier prix
+
+Elle: Je viens de rentrer
+Elle: Je suis morte
+Toi: Tu viens de rentrer d'où?
+Elle: Je viens de rentrer de la médiathèque
+Elle: J'ai travaillé 5h
+Toi: Il y avait du monde?
+Elle: Il y avait une classe de primaire
+Elle: 25 enfants qui voulaient tous le même livre
+Toi: Le même?
+Elle: Un livre sur les dinosaures
+Elle: Il y en avait qu'un
+Elle: J'ai dû organiser une lecture collective
+Toi: Tu as lu à 25 enfants?
+Elle: J'ai lu à 25 enfants
+Elle: Avec des voix de dinosaures
+Toi: Ptdr
+Elle: J'ai plus de voix
+Elle: Mais ils ont applaudi à la fin
+Toi: Tu es une star de la médiathèque
+Elle: La star des dinosaures 🔥

@@ -1,0 +1,260 @@
+Elle: C'est la rentrée demain
+Toi: La rentrée en L2
+Elle: La rentrée en L2 oui
+Elle: J'ai peur
+Toi: Peur de quoi?
+Elle: Peur que ce soit plus dur
+Elle: Tout le monde dit que la L2 c'est plus dur que la L1
+Toi: Tu as validé ta L1 avec 13
+Elle: Avec 13 oui
+Elle: Mais la L2 c'est une autre bête
+Toi: Tu vas y arriver
+Elle: Tu dis toujours ça
+Toi: Et j'ai toujours raison
+Elle: Presque toujours
+Toi: Presque toujours alors
+
+Toi: Alors cette rentrée?
+Elle: Cette rentrée elle était bizarre
+Toi: Bizarre comment?
+Elle: Bizarre parce qu'on est moins nombreux
+Elle: On était 400 en L1
+Elle: En L2 on est 180
+Toi: Les autres ont arrêté?
+Elle: Les autres ont arrêté ou redoublé ou changé de filière
+Toi: C'est beaucoup
+Elle: C'est beaucoup oui
+Elle: L'amphi paraît vide
+Toi: Tu peux t'asseoir où tu veux maintenant
+Elle: Je me suis assise au deuxième rang
+Toi: Au deuxième rang?
+Elle: Je suis une étudiante sérieuse en L2
+Elle: Enfin je vais essayer
+
+Elle: Sarah est dans tous mes cours cette année
+Toi: Tous?
+Elle: Tous oui
+Elle: On a choisi les mêmes options
+Toi: Et Inès?
+Elle: Inès a pris l'option réseau
+Elle: Donc on la voit moins
+Toi: L'option réseau
+Elle: Elle va devenir comme toi
+Toi: C'est une bonne chose
+Elle: Elle va parler de masques de sous-réseau à table
+Toi: C'est passionnant les masques de sous-réseau
+Elle: Pour toi oui 🥀
+
+Toi: Vous avez quels cours cette année?
+Elle: Cette année on a de la programmation objet
+Elle: Des bases de données avancées
+Elle: Du développement web
+Elle: Et encore des maths
+Toi: Encore des maths?
+Elle: Encore des maths oui
+Elle: Des probabilités et de la logique
+Toi: Tu as aimé les probabilités l'année dernière
+Elle: J'ai aimé quand j'ai compris
+Elle: Avant de comprendre je détestais
+Toi: Comme tout en fait
+Elle: Comme tout oui
+Elle: Je déteste tout jusqu'à ce que je comprenne
+
+Elle: Devine qui est ma prof de web cette année
+Toi: La même que l'année dernière?
+Elle: La même que l'année dernière oui
+Elle: Elle est revenue de son congé
+Toi: Trop bien
+Elle: Elle m'a reconnue
+Elle: Elle a dit "ah la fille au bouton de thème"
+Toi: Ptdr
+Elle: Je suis connue pour mon bouton
+Toi: Le bouton légendaire
+Elle: Le bouton qui me suit partout
+Elle: Il y a pire comme réputation 🔥
+
+Toi: C'est quoi la programmation objet?
+Elle: La programmation objet c'est faire des classes
+Elle: Et des objets à partir des classes
+Toi: Comme en java?
+Elle: Comme en java oui
+Elle: On fait du java cette année
+Toi: Tu aimes?
+Elle: Pas encore
+Elle: Il faut écrire beaucoup pour pas grand-chose
+Toi: C'est le java
+Elle: Pour afficher bonjour il faut 5 lignes
+Elle: En python c'est une ligne
+Toi: Le java aime les cérémonies
+Elle: Le java est un langage de mariage
+
+Elle: Le prof d'objet a fait un exemple avec des chats
+Toi: Des chats?
+Elle: Une classe Chat avec un nom et une couleur
+Elle: Et une méthode miauler
+Toi: Il a fait ça pour toi
+Elle: Il me connaît pas
+Elle: Mais il a eu un bon instinct
+Toi: Et tu as fait quoi?
+Elle: J'ai créé un objet Monsieur Tofu
+Elle: Couleur blanc
+Elle: Et quand il miaule il dit "je suis mou"
+Toi: Ptdr
+Elle: Le prof a ri
+Elle: Il a mis mon code au tableau
+Toi: Monsieur Tofu est au tableau
+Elle: Monsieur Tofu enseigne le java maintenant
+
+Toi: Tu as des nouveaux dans ta promo?
+Elle: Il y a des nouveaux oui
+Elle: Des gens qui viennent d'autres facs
+Elle: Et des gens qui viennent de BTS
+Toi: De BTS?
+Elle: De BTS oui
+Elle: Il y a deux anciens SIO
+Toi: Ils sont comment?
+Elle: Ils sont très forts en php
+Toi: Évidemment
+Elle: Et très perdus en maths
+Toi: Évidemment aussi
+Elle: Je les aide en maths
+Elle: Et ils m'aident en php
+Toi: Tu vois le BTS et la fac s'entraident
+Elle: La paix entre les filières 🔥
+
+Elle: J'ai un emploi du temps horrible
+Toi: Horrible comment?
+Elle: Horrible genre j'ai cours à 8h tous les jours
+Toi: Tous les jours?
+Elle: Tous les jours sauf le mercredi
+Elle: Le mercredi c'est 10h
+Toi: Le réveil humain va reprendre du service
+Elle: Le réveil humain oui
+Elle: Si tu es d'accord
+Toi: Avec mon alternance je me lève à 6h30
+Elle: Donc tu peux me réveiller à 7h
+Toi: Je peux te réveiller à 7h
+Elle: Tu es le meilleur réveil du monde
+
+Toi: Comment ça se passe l'alternance avec les cours?
+Elle: Pour toi?
+Toi: Non je te raconte
+Elle: Ah vas-y
+Toi: C'est intense
+Toi: Deux semaines en entreprise, deux semaines en cours
+Elle: Et tu préfères quoi?
+Toi: L'entreprise
+Elle: Évidemment
+Toi: Mais les cours de licence pro sont intéressants
+Elle: Tu as des maths?
+Toi: Un peu
+Elle: Bienvenue à la fac
+Toi: C'est une fac à temps partiel
+Elle: C'est une fac quand même
+Elle: Je t'avais dit que tu reviendrais vers la lumière
+
+Elle: J'ai un nouveau projet de groupe
+Toi: Avec qui?
+Elle: Avec Sarah et les deux anciens SIO
+Toi: Pas de mec du logo?
+Elle: Pas de mec du logo
+Elle: Il a changé de filière
+Toi: Il est parti où?
+Elle: En design graphique
+Toi: Ptdr
+Toi: Il va faire des logos toute la journée
+Elle: Il a trouvé sa vocation
+Elle: Je suis contente pour lui en vrai
+Toi: Tu es sérieuse?
+Elle: Je suis sérieuse
+Elle: Ses logos étaient vraiment beaux
+
+Toi: C'est quoi votre projet?
+Elle: Notre projet c'est une application de gestion de bibliothèque
+Toi: Comme la médiathèque?
+Elle: Comme la médiathèque oui
+Elle: J'ai de l'expérience maintenant
+Toi: Tu vas recycler les 15000 livres?
+Elle: Je vais recycler mon savoir
+Elle: Pas les livres
+Toi: Et les livres jaunes?
+Elle: Les livres jaunes restent à la médiathèque
+Elle: C'est un mystère local
+
+Elle: J'ai eu mon premier TP noté
+Toi: Déjà?
+Elle: Déjà oui
+Elle: En programmation objet
+Toi: Et ça s'est passé comment?
+Elle: Ça s'est bien passé
+Elle: J'ai eu 16
+Toi: 16?
+Elle: 16 oui
+Elle: Grâce à Monsieur Tofu
+Toi: Il était dans le TP?
+Elle: Je l'ai mis en commentaire
+Elle: Pour me porter chance
+Toi: Le prof a vu?
+Elle: Le prof a mis "joli chat" dans la correction 🔥
+
+Toi: Tu te sens comment en L2 finalement?
+Elle: En L2 je me sens mieux que je pensais
+Elle: C'est plus dur mais je comprends mieux
+Toi: Parce que tu as de l'expérience
+Elle: Parce que j'ai de l'expérience oui
+Elle: Et parce que je dors
+Toi: Tu dors vraiment?
+Elle: Je dors 7h par nuit
+Elle: Depuis le médecin
+Toi: Ça change tout
+Elle: Ça change tout oui
+Elle: Je comprends plus vite quand je suis pas un zombie
+Toi: C'est la science
+Elle: C'est la science du sommeil
+
+Elle: Tu sais ce qui me manque de la L1?
+Toi: Quoi
+Elle: L'amphi de 400
+Toi: Sérieux?
+Elle: Un peu
+Elle: On pouvait se cacher
+Elle: En L2 le prof voit tout
+Toi: Il voit quoi?
+Elle: Il voit quand je dessine dans la marge
+Elle: Il m'a demandé si mon dessin était sur le cours
+Toi: Et c'était sur le cours?
+Elle: C'était Monsieur Tofu en java
+Elle: Donc un peu sur le cours
+
+Toi: Tu as revu le mec qui t'avait fait la remarque sexiste en L1?
+Elle: Il est en L2 aussi
+Toi: Et ça se passe comment?
+Elle: Ça se passe bien en fait
+Elle: Il s'est excusé
+Toi: Il s'est excusé?
+Elle: Il s'est excusé à la rentrée
+Elle: Il a dit qu'il avait dit un truc bête et qu'il le pensait pas
+Toi: C'est bien qu'il l'ait fait
+Elle: C'est bien oui
+Elle: Les gens peuvent changer
+Toi: Et toi tu as dit quoi?
+Elle: J'ai dit ok
+Elle: Et je lui ai demandé de l'aide en réseau
+Toi: Tu l'as mis au travail
+Elle: Je l'ai mis au travail oui
+Elle: C'est ma façon de pardonner
+
+Elle: Je crois que j'aime vraiment ce que je fais
+Toi: Les études?
+Elle: Les études oui
+Elle: Au début de la L1 je savais pas si j'étais à ma place
+Elle: Maintenant je sais
+Toi: C'est quoi qui a changé?
+Elle: Je sais pas exactement
+Elle: Les projets je pense
+Elle: La médiathèque, le site d'anime
+Elle: Voir que ce que je fais sert à des vraies personnes
+Toi: C'est ce que je ressens avec mon alternance
+Elle: On ressent la même chose
+Toi: On a choisi la bonne voie
+Elle: On a choisi la bonne voie oui 🔥

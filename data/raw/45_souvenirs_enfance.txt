@@ -1,0 +1,283 @@
+Toi: C'est quoi ton premier souvenir?
+Elle: Mon premier souvenir?
+Toi: Oui le plus vieux
+Elle: Je crois que c'est à la plage
+Elle: J'avais 3 ans
+Elle: Je construisais un château de sable avec mon père
+Elle: Et une vague l'a détruit
+Elle: Et j'ai pleuré tellement fort que tout le monde a regardé
+Toi: Ptdr
+Elle: Mon père a dit qu'on allait en faire un plus grand
+Elle: Et on l'a fait
+Elle: Avec un fossé autour pour arrêter les vagues
+Toi: Ça a marché?
+Elle: Non
+Elle: Mais j'ai arrêté de pleurer
+Toi: Et toi c'est quoi ton premier souvenir
+Toi: Moi c'est mon frère qui me pousse dans une flaque
+Elle: Ton grand frère?
+Toi: Oui il avait 6 ans et moi 3
+Elle: Il était déjà méchant
+Toi: Il était déjà grand frère
+
+Elle: Tu étais comment à l'école primaire?
+Toi: À l'école primaire j'étais calme
+Toi: Je parlais pas beaucoup
+Elle: Toi?
+Toi: Moi oui
+Toi: J'étais le petit qui lisait au fond de la classe
+Elle: Et moi j'étais la petite qui parlait tout le temps
+Toi: Ça m'étonne pas
+Elle: La maîtresse me changeait de place toutes les semaines
+Elle: Mais je parlais avec mes nouveaux voisins aussi
+Toi: Tu étais une menace
+Elle: J'étais une menace sociale
+Elle: J'ai fait parler tous les enfants calmes de ma classe
+Toi: Tu m'aurais fait parler aussi
+Elle: Évidemment
+Elle: C'est ce que je fais maintenant
+
+Toi: Tu avais quoi comme jouet préféré?
+Elle: Comme jouet préféré j'avais Lapin
+Toi: Ton lapin d'enfance?
+Elle: Oui Lapin
+Elle: Je l'emmenais partout
+Elle: À l'école, chez le médecin, au supermarché
+Elle: Une fois je l'ai perdu au supermarché
+Toi: Oh non
+Elle: J'ai crié dans tout le magasin
+Elle: Un monsieur de la sécurité l'a retrouvé dans le rayon des céréales
+Toi: Il était assis dans les céréales?
+Elle: Il était assis entre deux paquets de céréales
+Elle: Comme s'il voulait faire ses courses
+Toi: Ptdr
+Elle: Depuis ce jour je le tenais avec deux mains
+
+Elle: Et toi ton jouet préféré?
+Toi: Moi c'était un petit robot
+Toi: Qui marchait avec des piles
+Elle: Il faisait quoi?
+Toi: Il marchait tout droit et il faisait des bruits
+Elle: Juste ça?
+Toi: Juste ça
+Toi: Mais je le trouvais incroyable
+Elle: Tu l'as encore?
+Toi: Je l'ai encore oui
+Toi: Dans une boîte chez ma mère
+Elle: Comme Lapin
+Toi: Comme Lapin
+Elle: On a tous les deux un trésor dans une boîte
+Toi: C'est peut-être pour ça qu'on fait de l'informatique
+Elle: Toi à cause du robot
+Elle: Moi à cause de Lapin?
+Toi: Ça marche moins bien pour toi
+Elle: Lapin m'a appris la patience
+Elle: C'est utile pour débugger
+
+Toi: Tu te souviens de ton premier ordinateur?
+Elle: Mon premier ordinateur je m'en souviens oui
+Elle: C'était le vieux portable de ma mère
+Elle: J'avais 10 ans
+Toi: Tu faisais quoi dessus?
+Elle: Je faisais des diaporamas
+Elle: Avec des animations partout
+Elle: Les textes qui tournent, qui rebondissent
+Toi: Déjà les animations
+Elle: Déjà les animations oui
+Elle: Je faisais des diaporamas sur mes peluches
+Toi: Évidemment
+Elle: Avec une slide par peluche
+Elle: Et je les présentais à ma mère le soir
+Toi: Elle était obligée de regarder?
+Elle: Elle était obligée oui
+Elle: C'était ma première cliente
+
+Elle: Et toi ton premier ordinateur?
+Toi: Mon premier ordinateur c'était celui de mon frère
+Toi: Il me laissait l'utiliser quand il était pas là
+Elle: Il te laissait vraiment?
+Toi: Non je le prenais en secret
+Elle: Ptdr
+Elle: Tu faisais quoi en secret?
+Toi: Je jouais à des petits jeux en ligne
+Toi: Et un jour j'ai découvert qu'on pouvait voir le code d'une page
+Elle: Le clic droit "afficher le code source"?
+Toi: Oui
+Toi: Je comprenais rien mais je trouvais ça magique
+Elle: C'est comme ça que t'as commencé
+Toi: C'est comme ça oui
+Elle: Grâce à un ordi volé
+Toi: Emprunté
+
+Toi: Tu voulais faire quoi quand tu étais petite?
+Elle: Quand j'étais petite je voulais être vétérinaire
+Toi: Pour les animaux?
+Elle: Pour les chats surtout
+Elle: Après j'ai voulu être dessinatrice de mangas
+Elle: Après chanteuse
+Elle: Après astronaute pendant une semaine
+Toi: Et maintenant développeuse
+Elle: Maintenant développeuse oui
+Elle: C'est le seul métier où je peux faire un peu de tout ça
+Toi: Comment ça
+Elle: Je dessine des interfaces, je crée des choses
+Elle: Et parfois je fais des sites sur les chats
+Toi: Et l'astronaute?
+Elle: L'astronaute c'est quand je suis dans la lune pendant les cours
+
+Elle: Tu voulais faire quoi toi petit?
+Toi: Moi je voulais être inventeur
+Elle: Inventeur de quoi?
+Toi: De robots
+Toi: À cause du petit robot
+Elle: Et maintenant?
+Toi: Maintenant je fais des applis
+Elle: C'est un peu des robots
+Toi: Des robots sans bras
+Elle: Des robots qui réservent des salles de sport
+Toi: C'est moins glorieux dit comme ça
+Elle: C'est très glorieux
+Elle: Le gérant était content
+
+Toi: Tu étais comment au collège?
+Elle: Au collège j'étais bizarre
+Toi: Bizarre comment
+Elle: Bizarre genre je dessinais des mangas dans mes cahiers
+Elle: Et je parlais de mes animes à des gens qui en avaient rien à faire
+Toi: Tu avais des amis?
+Elle: J'avais deux amies
+Elle: On était les trois bizarres de la classe
+Toi: Tu les vois encore?
+Elle: Une oui, on s'écrit de temps en temps
+Elle: L'autre elle a déménagé
+Toi: Et ça allait au collège?
+Elle: Ça allait
+Elle: C'était pas toujours facile
+Elle: Mais j'avais mes animes et mes deux bizarres
+Toi: Et maintenant tu as plein de bizarres
+Elle: Maintenant j'ai une collection de bizarres
+Elle: Toi, Sarah, Inès
+
+Toi: J'étais pas super bien au collège non plus
+Elle: Ah oui?
+Toi: J'étais trop timide
+Toi: Je parlais à personne
+Elle: Personne?
+Toi: Presque personne
+Toi: J'avais un ami avec qui je jouais aux jeux vidéo
+Elle: Tu le vois encore?
+Toi: Non on s'est perdus de vue
+Elle: C'est triste
+Toi: Un peu
+Toi: Mais au lycée ça a été mieux
+Elle: Et maintenant tu as moi
+Toi: Et maintenant je t'ai toi
+Elle: C'est mieux qu'un ami qui joue aux jeux vidéo
+Toi: Tu joues aussi aux jeux vidéo
+Elle: Je suis la version améliorée 🔥
+
+Elle: Tu te souviens de ton premier anime?
+Toi: Mon premier anime c'était celui de volley
+Elle: Non avant
+Elle: Quand tu étais petit
+Toi: Ah petit
+Toi: Il y avait un dessin animé japonais le mercredi matin
+Toi: Avec des petits monstres qui se battaient
+Elle: Tout le monde regardait ça
+Toi: Tout le monde oui
+Elle: Moi aussi
+Elle: J'avais les cartes
+Toi: Moi aussi
+Elle: On aurait pu s'échanger des cartes
+Toi: Tu m'aurais arnaqué
+Elle: Je t'aurais arnaqué oui
+Elle: J'étais une redoutable échangeuse de cartes
+
+Toi: C'est quoi ta plus grosse bêtise d'enfant?
+Elle: Ma plus grosse bêtise?
+Elle: J'ai coupé les cheveux de ma poupée
+Elle: Et après ceux de Noah
+Toi: Ceux de Noah?
+Elle: Il avait 2 ans
+Elle: Il dormait
+Elle: Je voulais lui faire une coupe comme ma poupée
+Toi: Ptdr
+Elle: Ma mère a crié tellement fort
+Elle: Noah avait un trou dans les cheveux pendant un mois
+Toi: Il le sait?
+Elle: Il le sait oui
+Elle: Il me le ressort à chaque dispute
+
+Elle: Et ta plus grosse bêtise à toi?
+Toi: Moi j'ai cassé la télé
+Elle: La télé?
+Toi: Avec une manette de jeu
+Toi: Je l'ai lancée parce que j'avais perdu
+Elle: Toi tu as ragequit?
+Toi: À 8 ans oui
+Elle: Je comprends tout maintenant
+Elle: Tu juges mes ragequit mais tu as cassé une télé
+Toi: J'ai changé depuis
+Elle: Tu es un ancien ragequitteur repenti
+Toi: Voilà
+
+Toi: Tu as des souvenirs avec ta grand-mère petite?
+Elle: Plein de souvenirs avec ma grand-mère
+Elle: Elle me gardait tous les mercredis
+Elle: On faisait des gâteaux
+Elle: Et je léchais la cuillère
+Toi: La meilleure partie
+Elle: La meilleure partie oui
+Elle: Et l'après-midi on regardait des vieux films
+Elle: Elle s'endormait toujours au milieu
+Elle: Et moi je regardais la fin toute seule
+Toi: C'est pour ça que tu aimes les films
+Elle: C'est peut-être pour ça oui
+Elle: Et pour ça que j'aime les tartes
+
+Elle: Je viens de retrouver une vieille photo
+Toi: De quoi?
+Elle: De moi à 7 ans
+Elle: Avec un déguisement de chat
+Toi: Ptdr
+Elle: Fait main par ma mère
+Elle: Avec des moustaches dessinées au feutre
+Toi: Tu étais déjà obsédée par les chats
+Elle: J'étais déjà obsédée oui
+Elle: J'ai refusé d'enlever le déguisement pendant 3 jours
+Toi: 3 jours?
+Elle: J'ai dormi avec
+Elle: Et je suis allée à l'école avec
+Toi: Personne t'a rien dit?
+Elle: La maîtresse m'a appelée "le chat" toute la semaine
+Elle: J'étais trop fière 🔥
+
+Toi: Tu sais ce qui me manque de l'enfance?
+Elle: Quoi?
+Toi: Les grandes vacances qui duraient une éternité
+Elle: Oh oui
+Elle: L'été durait mille ans
+Toi: Maintenant ça passe en une semaine
+Elle: Maintenant tout passe trop vite
+Elle: On grandit et le temps accélère
+Toi: C'est triste
+Elle: Un peu
+Elle: Mais maintenant on peut choisir ce qu'on fait de nos vacances
+Toi: C'est vrai
+Elle: Comme aller à la mer avec des amis
+Elle: À 8 ans j'aurais rêvé de ça
+
+Elle: Tu crois qu'on se serait entendus petits?
+Toi: Petits?
+Elle: Oui si on s'était rencontrés à 8 ans
+Toi: Tu m'aurais trouvé ennuyeux
+Toi: Je lisais au fond de la classe
+Elle: Et moi je t'aurais forcé à parler
+Toi: Et je t'aurais aidée à faire tes devoirs
+Elle: Et je t'aurais montré mes diaporamas de peluches
+Toi: Et je t'aurais montré mon robot
+Elle: On aurait été amis alors
+Toi: On aurait été amis
+Elle: C'est juste qu'on s'est rencontrés plus tard
+Elle: Mais c'est pas grave
+Toi: On rattrape le temps perdu

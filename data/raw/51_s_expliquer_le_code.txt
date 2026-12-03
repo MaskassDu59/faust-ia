@@ -1,0 +1,224 @@
+Elle: Tu peux m'expliquer ce que c'est une API?
+Toi: Une API c'est une façon pour deux programmes de se parler
+Elle: Se parler comment
+Toi: Imagine un restaurant
+Toi: Toi tu es le client, la cuisine c'est le serveur
+Elle: Et l'API c'est quoi
+Toi: L'API c'est le menu et le serveur qui prend la commande
+Toi: Tu demandes un plat précis, il revient avec le plat
+Elle: Et je peux pas entrer dans la cuisine?
+Toi: Tu peux pas entrer dans la cuisine non
+Toi: Tu passes toujours par le serveur
+Elle: Ah c'est clair
+Elle: Donc quand je fais un fetch je passe commande
+Toi: Exactement
+Elle: Et le json c'est le plat
+Toi: Le json c'est le plat oui
+Elle: Je vais commander des nouilles à ton API
+
+Toi: Tu peux m'expliquer flexbox simplement?
+Elle: Flexbox simplement oui
+Elle: Imagine une étagère
+Toi: Une étagère
+Elle: Tu mets des peluches dessus
+Toi: Évidemment des peluches
+Elle: Flexbox ça décide comment les peluches se rangent sur l'étagère
+Elle: Collées à gauche, au milieu, espacées
+Toi: Et justify-content?
+Elle: Justify-content c'est comment elles se répartissent sur la longueur de l'étagère
+Toi: Et align-items?
+Elle: Align-items c'est si elles sont assises en bas, au milieu ou accrochées en haut
+Toi: C'est très clair
+Elle: Toutes les explications sont plus claires avec des peluches
+
+Elle: C'est quoi la différence entre get et post?
+Toi: Get c'est pour demander quelque chose
+Toi: Post c'est pour envoyer quelque chose
+Elle: Genre?
+Toi: Quand tu cherches un livre dans le catalogue, c'est un get
+Toi: Quand tu remplis le formulaire de contact, c'est un post
+Elle: Et pourquoi on peut pas tout faire en get?
+Toi: Parce que le get met tout dans l'adresse
+Toi: Tout le monde peut voir
+Elle: Même le mot de passe?
+Toi: Même le mot de passe oui
+Elle: Ah donc le post c'est une enveloppe fermée
+Toi: Le post c'est une enveloppe fermée
+Elle: Et le get c'est une carte postale
+Toi: Exactement
+Elle: Je comprends tout avec la poste
+
+Toi: Comment tu fais une animation en css?
+Elle: Une animation en css?
+Elle: Tu fais un keyframes
+Toi: C'est quoi un keyframes
+Elle: C'est comme un dessin animé
+Elle: Tu dis à quoi ça ressemble au début
+Elle: Et à quoi ça ressemble à la fin
+Elle: Et le navigateur dessine tout ce qu'il y a entre
+Toi: Comme les dessinateurs d'animes?
+Elle: Comme les dessinateurs d'animes oui
+Elle: Toi tu dessines les poses importantes
+Elle: Et le navigateur fait les dessins du milieu
+Toi: C'est pratique
+Elle: C'est magique
+Elle: C'est pour ça que mon chat dort et se réveille
+
+Elle: C'est quoi un hash pour les mots de passe?
+Toi: Un hash c'est une transformation à sens unique
+Elle: À sens unique?
+Toi: Tu transformes le mot de passe en une suite de caractères
+Toi: Mais tu peux jamais revenir en arrière
+Elle: Comme une omelette
+Toi: Comme une omelette?
+Elle: Tu peux faire une omelette avec un œuf
+Elle: Mais tu peux pas refaire l'œuf avec l'omelette
+Toi: C'est exactement ça
+Elle: Et pour vérifier le mot de passe?
+Toi: Tu refais une omelette avec le nouveau mot de passe
+Toi: Et tu compares les deux omelettes
+Elle: Si elles sont pareilles c'est le bon
+Toi: Voilà
+Elle: Les mots de passe sont des omelettes
+Elle: J'aurai jamais oublié ça
+
+Toi: Tu peux m'expliquer le responsive?
+Elle: Le responsive c'est faire que ton site soit beau sur tous les écrans
+Toi: Ça je sais
+Toi: Mais comment tu fais concrètement
+Elle: Concrètement tu utilises des media queries
+Elle: C'est des conditions
+Elle: Si l'écran fait moins de 600 pixels, alors tu changes le style
+Toi: Donc le css a des conditions
+Elle: Le css a des conditions oui
+Elle: Donc c'est un langage
+Toi: On en a déjà parlé
+Elle: Et j'avais raison
+Toi: Tu avais un argument
+Elle: Un argument c'est presque raison
+
+Elle: Pourquoi on utilise git exactement?
+Toi: Pour garder l'historique de ton code
+Elle: L'historique?
+Toi: Chaque fois que tu fais un commit, tu sauvegardes une photo de ton code
+Toi: Et tu peux revenir à n'importe quelle photo
+Elle: Comme les sauvegardes dans un jeu
+Toi: Comme les sauvegardes dans un jeu oui
+Elle: Et les branches c'est quoi
+Toi: Les branches c'est comme des sauvegardes parallèles
+Toi: Tu essaies un truc sans casser ta partie principale
+Elle: Comme quand j'ai ouvert une nouvelle sauvegarde de la ferme par erreur
+Toi: Exactement comme ça
+Elle: Et le force push c'est quand tu supprimes toutes les sauvegardes
+Toi: En gros oui
+Elle: C'est pour ça que c'est effrayant 🥀
+
+Toi: C'est quoi le dom?
+Elle: Le dom c'est la structure de la page
+Elle: Comme un arbre
+Toi: Un arbre binaire?
+Elle: Pas binaire
+Elle: Un arbre où chaque élément peut avoir plein d'enfants
+Elle: Le html c'est la racine
+Elle: Après il y a le body
+Elle: Et dans le body il y a les divs
+Toi: Et le js modifie l'arbre
+Elle: Le js modifie l'arbre oui
+Elle: Il peut ajouter des branches, en couper, changer les feuilles
+Toi: Et le css?
+Elle: Le css il décore l'arbre
+Toi: Comme un sapin de Noël
+Elle: Comme un sapin de Noël oui
+Elle: Avec des guirlandes roses
+
+Elle: C'est quoi une variable d'environnement?
+Toi: C'est une valeur que tu mets en dehors de ton code
+Elle: Pourquoi en dehors?
+Toi: Pour les trucs secrets comme les mots de passe de la base
+Toi: Comme ça ils sont pas sur github
+Elle: Ah
+Elle: Donc si je mets le mot de passe dans mon code et que je pousse
+Toi: Tout le monde peut le voir
+Elle: J'ai fait ça
+Toi: Quand?
+Elle: L'année dernière
+Elle: Pour le projet de groupe
+Toi: Il faut changer le mot de passe
+Elle: La base existe plus
+Elle: Elle est morte avec le projet
+Toi: Ok alors c'est pas grave
+Elle: Ouf
+
+Toi: Tu peux m'expliquer z-index une fois pour toutes?
+Elle: Le z-index c'est l'ordre des couches
+Elle: Comme des feuilles de papier empilées
+Elle: Plus le chiffre est grand, plus la feuille est au-dessus
+Toi: Mais pourquoi parfois ça marche pas
+Elle: Parce que chaque parent crée sa propre pile
+Toi: Sa propre pile?
+Elle: Si ton élément est dans une boîte, il peut pas sortir de la boîte
+Elle: Même avec 9999
+Toi: Donc mon menu était coincé dans sa boîte
+Elle: Ton menu était coincé dans sa boîte oui
+Elle: Il criait 9999 mais personne l'entendait
+Toi: C'est triste
+Elle: C'est la tragédie du z-index
+
+Elle: C'est quoi la différence entre une base sql et une base nosql?
+Toi: Sql c'est des tableaux avec des colonnes fixes
+Toi: Nosql c'est plus libre, souvent des documents
+Elle: Des documents?
+Toi: Comme des fiches où chaque fiche peut avoir des infos différentes
+Elle: Comme ma peluchopédie
+Toi: Comme ta peluchopédie
+Toi: Monsieur Tofu a 3 pages, les autres 3 lignes
+Elle: Donc ma peluchopédie est une base nosql
+Toi: En quelque sorte
+Elle: Je fais du nosql depuis des mois sans le savoir 🔥
+
+Toi: Tu sais ce que j'aime bien quand tu m'expliques
+Elle: Quoi?
+Toi: Tu trouves toujours une image bizarre
+Elle: Des images bizarres?
+Toi: Les peluches sur l'étagère, les omelettes, le sapin de Noël
+Elle: C'est comme ça que je comprends moi
+Elle: Avec des choses de la vraie vie
+Toi: Ça marche bien pour moi aussi
+Elle: Tu devrais faire pareil
+Toi: J'ai fait le restaurant pour l'API
+Elle: C'était une bonne image
+Toi: Tu m'as contaminé
+Elle: Je contamine tout le monde
+
+Elle: Tu peux m'expliquer les tests unitaires?
+Toi: Un test unitaire vérifie qu'une petite partie du code marche
+Toi: Une fonction par exemple
+Elle: Comme le test du mec du logo
+Toi: Celui qui vérifiait que 1 + 1 = 2?
+Elle: Oui
+Toi: C'était un test unitaire
+Toi: Juste un test inutile
+Elle: Un vrai test il vérifie quoi
+Toi: Il vérifie ta vraie fonction
+Toi: Genre ta fonction de note, que 10 affiche bien 10
+Elle: Le bug du zéro coupé
+Toi: Avec un test tu l'aurais trouvé avant
+Elle: Ok je vais écrire des tests
+Elle: Des vrais
+Elle: Pas des tests de mec du logo
+
+Toi: Tu sais ce que c'est la complexité d'un algo?
+Elle: La complexité c'est le temps que met un algo selon la taille des données
+Toi: Bravo
+Elle: On l'a vu en cours
+Elle: Genre chercher un livre dans une liste de 15000 un par un c'est lent
+Toi: Et comment on fait plus vite
+Elle: Si la liste est triée tu coupes en deux à chaque fois
+Toi: La recherche dichotomique
+Elle: Comme quand tu cherches un mot dans le dictionnaire
+Elle: Tu ouvres au milieu et tu sais si c'est avant ou après
+Toi: Exactement
+Elle: Je l'ai fait avec mes mangas sur l'étagère
+Toi: Ils sont triés?
+Elle: Par ordre alphabétique
+Elle: C'est la seule chose rangée dans ma chambre

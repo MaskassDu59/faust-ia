@@ -1,0 +1,203 @@
+Elle: Ma prof de web m'a demandé un truc
+Toi: Quoi?
+Elle: Elle veut que je parle aux nouveaux L1
+Toi: Parler de quoi?
+Elle: De ma première année
+Elle: Pour les rassurer
+Toi: Tu vas faire un discours?
+Elle: Un petit discours oui
+Elle: Devant l'amphi de 400
+Toi: L'amphi de 400
+Elle: L'amphi où le prof m'a dit "bonjour mademoiselle"
+Toi: Tu vas être de l'autre côté cette fois
+Elle: Je vais être en bas
+Elle: Devant toutes les têtes qui se tournent 🥀
+
+Toi: Tu vas leur dire quoi?
+Elle: Je vais leur dire de dormir
+Toi: C'est un bon conseil
+Elle: C'est le meilleur conseil que j'ai
+Elle: J'ai mis un an à le comprendre
+Toi: Et quoi d'autre?
+Elle: De poser des questions même bêtes
+Elle: De faire des projets perso
+Elle: Et de pas avoir peur des maths
+Toi: Toi tu as eu peur des maths
+Elle: J'ai eu très peur des maths
+Elle: C'est pour ça que je peux en parler
+Toi: Et les peluches?
+Elle: Les peluches je vais pas en parler
+Elle: Enfin peut-être un peu
+
+Elle: Tu peux écouter mon discours?
+Toi: En appel?
+Elle: En appel
+Elle: Je te le lis
+Toi: Vas-y
+Elle: "Bonjour, je m'appelle Faustine, et il y a trois ans j'étais assise à votre place"
+Toi: C'est un bon début
+Elle: "Je savais pas centrer un div et j'avais peur de tout"
+Toi: Ptdr
+Elle: C'est trop?
+Toi: C'est parfait
+Toi: Ils vont rire et se sentir moins seuls
+Elle: C'est le but
+Elle: Qu'ils se sentent moins seuls
+
+Toi: Alors ce discours?
+Elle: Ce discours il s'est bien passé
+Elle: J'ai tremblé au début
+Elle: Et après ça allait
+Toi: Ils ont ri?
+Elle: Ils ont ri à la blague du div
+Elle: Et une fille au premier rang a pleuré
+Toi: Pleuré?
+Elle: Elle est venue me voir à la fin
+Elle: Elle m'a dit qu'elle avait peur de pas être à sa place
+Toi: Comme toi à l'époque
+Elle: Exactement comme moi
+Elle: Je lui ai donné mon numéro
+Elle: Si elle a besoin d'aide en css 🔥
+
+Elle: La fille du premier rang m'a écrit
+Toi: Déjà?
+Elle: Déjà oui
+Elle: Elle a un bug sur son formulaire
+Toi: Un formulaire?
+Elle: Un formulaire qui envoie rien
+Toi: Il manque les name?
+Elle: Il manque les name
+Toi: C'est le même bug
+Elle: C'est exactement le même bug
+Elle: Celui qui nous a fait rencontrer
+Toi: L'histoire se répète
+Elle: L'histoire se répète
+Elle: Je lui ai répondu en 5 minutes
+Elle: Comme toi
+Toi: Et tu as dit que c'était simple?
+Elle: J'ai pas dit que c'était simple
+Elle: J'ai dit "ça arrive à tout le monde"
+
+Toi: Tu deviens une mentor
+Elle: Je deviens une mentor?
+Toi: Tu aides les L1 maintenant
+Elle: J'aide une L1
+Toi: Ça commence comme ça
+Elle: Comme Karim avec toi
+Toi: Comme Karim avec moi
+Elle: Et comme toi avec moi
+Toi: La chaîne des mentors
+Elle: La chaîne des mentors
+Elle: Un jour elle aidera quelqu'un aussi
+Toi: Avec le bug des name
+Elle: Le bug des name est éternel
+
+Elle: La fille du premier rang s'appelle Lou
+Toi: Lou?
+Elle: Lou oui
+Elle: Elle aime les animes et le dessin
+Toi: C'est une mini-toi
+Elle: C'est une mini-moi un peu
+Elle: Elle a même une peluche sur son sac
+Toi: Quelle peluche?
+Elle: Un petit lapin
+Toi: Comme ton Lapin d'enfance
+Elle: Comme mon Lapin
+Elle: Je crois que c'est un signe
+Toi: Le destin des peluches
+Elle: Le destin des peluches frappe encore
+
+Toi: Lou t'a encore écrit?
+Elle: Lou m'écrit tous les deux jours
+Elle: Pour des questions de css surtout
+Toi: Tu as le temps avec ton master?
+Elle: Je prends le temps
+Elle: Ça me fait plaisir
+Elle: Et ça m'aide aussi
+Toi: Comment ça t'aide?
+Elle: Quand j'explique, je comprends mieux
+Toi: C'est ce qu'on dit
+Elle: Expliquer le box model à quelqu'un d'autre
+Elle: C'est le réviser sans s'en rendre compte
+Toi: Tu révises en aidant
+Elle: Je révise en aidant oui 🔥
+
+Elle: Lou m'a demandé comment j'avais rencontré mes amis
+Toi: Et tu as dit quoi?
+Elle: J'ai dit qu'on s'était rencontrés grâce à un bug
+Elle: Et à un ami qui m'a répondu gentiment
+Toi: C'est moi l'ami
+Elle: C'est toi l'ami oui
+Elle: Elle a dit "j'espère que j'aurai un ami comme ça"
+Toi: Elle en aura un
+Elle: Elle en a déjà un
+Toi: Toi?
+Elle: Moi
+Elle: Je suis son ami du bug des name
+
+Toi: Tu sais ce qui est drôle?
+Elle: Quoi?
+Toi: Il y a trois ans tu demandais de l'aide
+Toi: Maintenant c'est toi qu'on vient voir
+Elle: C'est vrai
+Elle: Ça fait bizarre
+Toi: Tu as mérité ta place
+Elle: J'ai mérité ma place
+Elle: Avec beaucoup de points-virgules oubliés
+Toi: Et d'accolades
+Elle: Et d'accolades
+Elle: Et un await qui m'a traumatisée pour la vie
+Toi: Le await
+Elle: Le await est le début de tout 🥀
+
+Elle: Lou a eu 16 à son premier TP de web
+Toi: Bravo à elle
+Elle: Elle m'a envoyé un message
+Elle: Avec écrit "merci prof"
+Toi: Tu es sa prof maintenant
+Elle: Je suis sa prof de css officieuse
+Toi: Tu vas lui transmettre le bouton légendaire?
+Elle: Je vais lui apprendre à faire son propre bouton
+Elle: Chacun doit avoir son bouton
+Toi: C'est un rite de passage
+Elle: C'est le rite du bouton
+Elle: Toutes les développeuses front doivent le passer
+
+Toi: Lou a fait son bouton de thème?
+Elle: Lou a fait son bouton de thème oui
+Elle: Ce week-end
+Toi: Et il marche?
+Elle: Il marche
+Elle: Mais quand on recharge la page ça revient en clair
+Toi: Le localStorage
+Elle: Le localStorage
+Elle: Exactement le même problème que moi il y a trois ans
+Toi: Et tu lui as expliqué?
+Elle: Je lui ai expliqué
+Elle: Avec une image
+Toi: Une image de quoi?
+Elle: Le localStorage c'est un petit tiroir dans le navigateur
+Elle: Où on range ses préférences
+Toi: C'est une bonne image
+Elle: Elle a compris tout de suite
+Elle: Et elle a dit "tu expliques mieux que les profs"
+Toi: C'est un grand compliment
+Elle: C'est le plus grand compliment de ma carrière de prof officieuse 🔥
+
+Elle: Tu sais ce qui me fait rire?
+Toi: Quoi?
+Elle: Lou m'a demandé si je connaissais un bon resto pas cher près de la fac
+Toi: Le resto de nouilles
+Elle: Je lui ai conseillé le resto de nouilles
+Elle: Et je lui ai dit de prendre les nouilles que tu prends toujours
+Toi: Pas les nouilles au curry
+Elle: Surtout pas les nouilles au curry
+Elle: J'ai transmis ta sagesse aussi
+Toi: Je suis dans la chaîne des mentors
+Elle: Tu es au début de la chaîne
+Elle: Le premier maillon
+Toi: Avant moi il y a le bug des name
+Elle: Le bug des name est le maillon zéro
+Toi: Comme un tableau qui commence à zéro
+Elle: Comme un tableau qui commence à zéro oui
+Elle: Tu vois je parle comme une développeuse maintenant

@@ -1,0 +1,202 @@
+Elle: Je refais mon site perso
+Toi: Encore?
+Elle: Encore oui
+Elle: Mais cette fois c'est vraiment la dernière fois
+Toi: Tu as dit ça 7 fois
+Elle: Cette fois j'ai une raison
+Toi: Laquelle?
+Elle: Pendant le stage j'ai appris à organiser mon css
+Elle: Mon site actuel c'est le chaos
+Toi: Il marche pourtant
+Elle: Il marche mais il est moche à l'intérieur
+Toi: Personne regarde l'intérieur
+Elle: Moi je regarde l'intérieur
+Elle: C'est comme une chambre en bazar derrière une porte fermée
+
+Toi: Tu gardes quoi de l'ancien?
+Elle: De l'ancien je garde le bouton du thème
+Toi: Le bouton légendaire
+Elle: Le bouton légendaire reste
+Elle: Et la page secrète
+Toi: Que tout le monde a trouvée
+Elle: Que tout le monde a trouvée oui
+Elle: Mais elle reste secrète dans mon cœur
+Toi: Et le reste?
+Elle: Le reste je refais tout
+Elle: Avec des composants, comme à l'agence
+
+Toi: Tu fais quoi comme pages?
+Elle: Comme pages je fais l'accueil, les projets, le parcours et le contact
+Toi: Le parcours c'est nouveau
+Elle: Le parcours c'est nouveau oui
+Elle: Avec ma L1, ma L2, la médiathèque et le stage
+Toi: Ça commence à faire un vrai parcours
+Elle: Ça commence à faire un vrai parcours
+Elle: Il y a deux ans j'avais rien à mettre
+Toi: Tu avais tes peluches
+Elle: J'avais mes peluches et un bouton
+Elle: C'était un parcours très court 🔥
+
+Elle: Tu peux me dire ce que tu penses de la maquette?
+Toi: Envoie
+Elle: Voilà
+Toi: C'est beaucoup plus pro
+Elle: Beaucoup plus pro?
+Toi: Les couleurs sont plus douces
+Elle: J'ai utilisé les règles de Julie
+Elle: Une couleur principale, une secondaire, une pour les détails
+Toi: Et c'est quoi la principale?
+Elle: La principale c'est un rose très doux
+Toi: Évidemment rose
+Elle: Un rose professionnel
+Toi: Le rose professionnel existe?
+Elle: Je viens de l'inventer
+
+Toi: Tu mets quels projets?
+Elle: Je mets le site de la médiathèque
+Elle: Le site d'anime
+Elle: Le formulaire du fleuriste
+Elle: Et le site de recettes
+Toi: Le site de recettes?
+Elle: Notre site de recettes oui
+Toi: Il y a les sushis bûches dessus
+Elle: C'est de l'authenticité
+Toi: Un recruteur va voir les sushis bûches
+Elle: Un recruteur va voir que je fais des projets par passion
+Toi: Et des sushis tordus
+Elle: Et des sushis tordus par passion
+
+Elle: J'ai écrit un texte de présentation
+Toi: Fais voir
+Elle: "Développeuse front en devenir, je crée des interfaces simples, belles et accessibles"
+Toi: C'est bien
+Elle: C'est trop sérieux?
+Toi: C'est juste ce qu'il faut
+Elle: J'avais une première version
+Toi: C'était quoi?
+Elle: "Développeuse front et collectionneuse de peluches, je centre des divs depuis deux ans"
+Toi: Ptdr
+Toi: Celle-là elle est drôle
+Elle: Je la mets dans la page secrète
+Toi: C'est le meilleur endroit
+
+Toi: Tu fais le site responsive cette fois?
+Elle: Je fais le site responsive dès le début
+Elle: Mobile first
+Toi: Comme ta prof disait
+Elle: Comme ma prof disait oui
+Elle: J'ai testé sur mon téléphone, sur celui de Noah et sur celui de ma mère
+Toi: Le téléphone de ta mère?
+Elle: Avec le texte en très grand
+Elle: Elle lit tout en taille maximum
+Toi: Et ça marchait?
+Elle: Ça marchait
+Elle: Mais chaque mot prenait une ligne
+Toi: C'est quand même lisible
+Elle: C'est un poème involontaire
+
+Elle: J'ai ajouté l'accessibilité
+Toi: Comment ça?
+Elle: Des textes alternatifs sur toutes les images
+Elle: Des contrastes suffisants
+Elle: Et on peut naviguer au clavier
+Toi: C'est important ça
+Elle: C'est très important
+Elle: Julie m'a montré comment un lecteur d'écran lit un site
+Elle: Mon ancien site c'était une catastrophe
+Toi: Pourquoi?
+Elle: Il lisait "image image image bouton bouton"
+Toi: Aïe
+Elle: Maintenant il dit "photo de Monsieur Tofu, peluche de chat blanc"
+Toi: Même le lecteur d'écran connaît Monsieur Tofu
+Elle: Tout le monde doit connaître Monsieur Tofu
+
+Toi: Tu as mis combien de temps?
+Elle: J'ai mis 3 semaines
+Toi: 3 semaines seulement?
+Elle: Parce que j'étais organisée
+Elle: Un composant à la fois
+Toi: Comme à l'agence
+Elle: Comme à l'agence
+Elle: Avant je faisais tout en même temps
+Elle: Et je finissais rien
+Toi: Et maintenant?
+Elle: Maintenant je finis
+Elle: Toi tu finis toujours, moi je commence à finir 🔥
+
+Elle: Le site est en ligne
+Toi: Le nouveau?
+Elle: Le nouveau oui
+Elle: Version 8
+Toi: La vraie dernière?
+Elle: La vraie dernière
+Toi: Tu es sûre?
+Elle: Je suis sûre
+Elle: Pour au moins un an
+Toi: C'est une promesse?
+Elle: C'est une promesse de développeuse
+Toi: Ça vaut pas grand-chose
+Elle: Ça vaut autant qu'une estimation de délai
+
+Toi: J'ai regardé ton site
+Elle: Et?
+Toi: Il est vraiment magnifique
+Elle: Vraiment?
+Toi: Vraiment
+Toi: Il est rapide, il est beau, il marche sur mon téléphone
+Elle: Il marche sur ton petit téléphone?
+Toi: Il marche sur mon petit téléphone
+Elle: Victoire
+Elle: Le petit téléphone était mon ennemi
+Toi: Et le bouton du thème est encore plus fluide
+Elle: J'ai ajouté une animation
+Elle: Le soleil se transforme en lune
+Toi: C'est très beau
+Elle: J'ai passé 2 jours sur le soleil
+Toi: Évidemment
+
+Elle: Julie a vu mon site
+Toi: Et?
+Elle: Elle a dit que c'était du travail de pro
+Toi: C'est un grand compliment
+Elle: C'est le plus grand compliment de ma vie de développeuse
+Elle: Et elle a trouvé la page secrète
+Toi: Évidemment
+Elle: Elle a lu la phrase sur les divs
+Elle: Elle a ri
+Elle: Et elle l'a envoyée à Marc
+Toi: Le patron a vu ta page secrète?
+Elle: Le patron a vu ma page secrète
+Elle: Il a répondu "on la reprend l'été prochain"
+Toi: Ils veulent te reprendre?
+Elle: Ils veulent me reprendre 🔥
+
+Toi: Tu sais quoi
+Elle: Quoi?
+Toi: Ton site c'est un peu l'histoire de tes deux ans
+Elle: Comment ça?
+Toi: Le bouton du début, la page des peluches, les projets, le stage
+Elle: C'est vrai
+Elle: C'est comme un album photo
+Toi: Un album en code
+Elle: Un album en code oui
+Elle: Avec toutes mes erreurs cachées dans les anciennes versions
+Toi: Les 7 versions d'avant
+Elle: Les 7 versions sont mes brouillons
+Elle: La 8 c'est le livre
+
+Elle: Tu devrais refaire ton portfolio aussi
+Toi: Mon portfolio?
+Elle: Tu as tellement de projets maintenant
+Elle: L'alternance, le site de l'asso, la médiathèque, le site d'anime
+Toi: C'est vrai
+Elle: Et le calendrier infini
+Toi: Il est pas à moi le calendrier
+Elle: Tu peux le décrire sans montrer le code
+Toi: Tu vas m'aider pour le design?
+Elle: Je vais t'aider pour le design oui
+Elle: Mais pas tout blanc
+Toi: Pas tout blanc
+Elle: Je te ferai un noir professionnel
+Toi: Le noir professionnel existe?
+Elle: Je viens de l'inventer aussi
