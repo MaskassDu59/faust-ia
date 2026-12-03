@@ -13,6 +13,9 @@ Référence : on fait les mêmes mesures sur les vraies répliques "Elle:" de la
 VALIDATION (écrites "normalement", jamais vues à l'entraînement). Ça dit combien
 de recopie est "normale" vu les tics de langage et les phrases courantes.
 
+Modèle : le dernier entraînement (best.pt le plus récent dans checkpoints/),
+         ou un dossier précis avec --ckpt_dir checkpoints/essai3
+
 Lancement : python check_recitation.py                     (messages de tests/messages.txt)
             python check_recitation.py --depuis_val        (messages "Toi:" de la validation)
             python check_recitation.py --help
@@ -44,8 +47,9 @@ def lire_arguments():
     """Lit et vérifie les arguments de la ligne de commande."""
     parser = argparse.ArgumentParser(description="Mesure la récitation des données par le modèle.")
     # --- modèle et génération (mêmes valeurs par défaut que chat.py)
-    parser.add_argument("--ckpt_dir", type=str, default="checkpoints/essai2",
-                        help="dossier contenant best.pt et meta.pkl")
+    parser.add_argument("--ckpt_dir", type=str, default=None,
+                        help="dossier contenant best.pt et meta.pkl "
+                             "(par défaut : le dernier entraînement dans checkpoints/)")
     parser.add_argument("--temperature", type=float, default=0.8)
     parser.add_argument("--top_k", type=int, default=20, help="0 = désactivé")
     parser.add_argument("--top_p", type=float, default=0, help="0 = désactivé")

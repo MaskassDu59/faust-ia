@@ -12,6 +12,9 @@ Modes :
   python chat.py --message "Salut ça va ?" --comparer  même message, plusieurs réglages
   python chat.py --brut                                texte libre (sans arrêt à la ligne)
 
+Modèle : sans --ckpt_dir, on prend le DERNIER entraînement (le best.pt le plus
+         récent dans checkpoints/). Sinon : python chat.py --ckpt_dir checkpoints/essai3
+
 Réglages : --temperature 0.8 --top_k 20 --top_p 0.9 --seed 1337 --marge 100
            (python chat.py --help pour la liste complète)
 
@@ -19,7 +22,8 @@ Ce fichier peut aussi être IMPORTÉ (ex. par check_recitation.py) : l'import ne
 lance pas le chat, seul "python chat.py" le fait (voir main() tout en bas).
 Utilisation depuis un autre script :
     import chat
-    chat.charger_modele("checkpoints/essai2")
+    chat.charger_modele()                       # dernier entraînement
+    chat.charger_modele("checkpoints/essai3")   # ou un dossier précis
     contexte = chat.construire_contexte([], "Salut", limite=156)
     reponse = chat.generer_reponse(contexte, temperature=0.8, top_k=20, top_p=None)
 """
@@ -82,10 +86,38 @@ block_size = None         # longueur max du contexte du modèle
 n_params = None           # nombre de paramètres
 
 
-def charger_modele(ckpt_dir):
-    """Charge <ckpt_dir>/best.pt et meta.pkl sur CPU et remplit les variables globales."""
+def dernier_checkpoint():
+    """
+    Dossier du best.pt le plus récent dans checkpoints/ (checkpoints/ lui-même
+    ou un sous-dossier : essai2, essai3, colab_gros...).
+    train.py réécrit best.pt à chaque amélioration : le plus récent est donc
+    celui du dernier entraînement lancé.
+    """
+    racine = os.path.join(ROOT, "checkpoints")
+    candidats = []
+    # os.walk parcourt racine et tous ses sous-dossiers :
+    # pour chacun, il donne (chemin du dossier, sous-dossiers, fichiers)
+    for dossier, _, fichiers in os.walk(racine):
+        if "best.pt" in fichiers:
+            candidats.append(dossier)
+    if not candidats:
+        raise SystemExit("Aucun best.pt dans checkpoints/ : lance d'abord train.py "
+                         "(ou indique un dossier avec --ckpt_dir).")
+    # getmtime = date de dernière modification ; max garde le plus récent
+    return max(candidats, key=lambda d: os.path.getmtime(os.path.join(d, "best.pt")))
+
+
+def charger_modele(ckpt_dir=None):
+    """
+    Charge <ckpt_dir>/best.pt et meta.pkl sur CPU et remplit les variables globales.
+    ckpt_dir=None : prend automatiquement le dernier entraînement.
+    """
     # "global" : on modifie les variables du module, pas des copies locales
     global model, checkpoint, chemin_checkpoint, meta, stoi, itos, block_size, n_params
+
+    if ckpt_dir is None:
+        ckpt_dir = dernier_checkpoint()
+        print(f"Modèle : dernier entraînement trouvé -> {os.path.relpath(ckpt_dir, ROOT)}")
 
     # Même règle que train.py : chemin relatif -> par rapport au dossier du projet
     dossier = os.path.join(ROOT, ckpt_dir)
@@ -392,8 +424,9 @@ def executer_commande(ligne, reglages, historique):
 def main():
     """Lit les arguments, charge le modèle et lance le mode demandé."""
     parser = argparse.ArgumentParser(description="Discuter avec le mini-GPT.")
-    parser.add_argument("--ckpt_dir", type=str, default="checkpoints/essai2",
-                        help="dossier contenant best.pt et meta.pkl")
+    parser.add_argument("--ckpt_dir", type=str, default=None,
+                        help="dossier contenant best.pt et meta.pkl "
+                             "(par défaut : le dernier entraînement dans checkpoints/)")
     parser.add_argument("--seed", type=int, default=1337,
                         help="graine aléatoire (même graine = même texte)")
     parser.add_argument("--temperature", type=float, default=0.8,
