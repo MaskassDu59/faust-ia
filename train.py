@@ -6,6 +6,7 @@ train.py — Boucle d'entraînement.
   - affiche un exemple de génération à chaque évaluation
   - trace les courbes de loss dans <out_dir>/loss.png
   - copie le vocabulaire (data/meta.pkl) dans <out_dir>/meta.pkl
+  - écrit le bilan de l'entraînement dans <out_dir>/resume.json
 
 Lancement : python prepare.py   (une fois, pour créer les .bin)
             python train.py                       (valeurs par défaut)
@@ -14,10 +15,13 @@ Lancement : python prepare.py   (une fois, pour créer les .bin)
 """
 
 import argparse
+import datetime
+import json
 import math
 import os
 import pickle
 import shutil
+import time
 
 import matplotlib
 matplotlib.use("Agg")  # pas de fenêtre : on écrit directement le PNG (marche aussi sur Colab / serveur)
@@ -59,7 +63,7 @@ parser.add_argument("--eval_interval", type=int, default=100,
 parser.add_argument("--eval_iters", type=int, default=50,
                     help="nombre de lots moyennés pour estimer la loss")
 parser.add_argument("--out_dir", type=str, default="checkpoints",
-                    help="dossier où écrire best.pt, loss.png et meta.pkl")
+                    help="dossier où écrire best.pt, loss.png, meta.pkl et resume.json")
 args = parser.parse_args()
 
 # On recopie dans des variables simples : le reste du code ne change pas.
@@ -99,6 +103,7 @@ DATA_DIR = os.path.join(ROOT, "data")
 CKPT_DIR = os.path.join(ROOT, args.out_dir)
 CKPT_PATH = os.path.join(CKPT_DIR, "best.pt")
 PLOT_PATH = os.path.join(CKPT_DIR, "loss.png")
+RESUME_PATH = os.path.join(CKPT_DIR, "resume.json")
 os.makedirs(CKPT_DIR, exist_ok=True)
 
 # Copie du vocabulaire à côté du checkpoint : le dossier devient autonome,
@@ -206,6 +211,47 @@ def save_plot(steps, train_losses, val_losses, best_step, best_val):
     plt.close(fig)  # libère la mémoire (sinon les figures s'accumulent)
 
 
+def save_resume(termine):
+    """
+    Écrit le bilan de l'entraînement dans resume.json.
+    Appelée à chaque évaluation (termine=False) puis à la fin (termine=True) :
+    si Colab coupe la session en plein milieu, le fichier contient
+    tout ce qui a été mesuré jusqu'à la dernière évaluation.
+    """
+    resume = {
+        "termine": termine,                    # False = entraînement interrompu (ou en cours)
+        "debut": debut_date,                   # date/heure de lancement
+        "duree_s": round(time.time() - debut, 1),  # durée totale (ou jusqu'ici) en secondes
+        "reglages": vars(args),                # tous les arguments argparse -> dictionnaire
+        "seed": seed,
+        "modele": {
+            "n_params": n_params,
+            "device": device,
+            # nom du GPU (ex. "Tesla T4" sur Colab), None si on est sur CPU
+            "gpu": torch.cuda.get_device_name(0) if device == "cuda" else None,
+        },
+        "donnees": {
+            "train_caracteres": len(train_data),
+            "val_caracteres": len(val_data),
+            "vocab_size": vocab_size,
+        },
+        "meilleur": {"val_loss": best_val_loss, "step": best_step},
+        # une entrée par évaluation : zip parcourt les 4 listes en parallèle
+        "evaluations": [
+            {"step": st, "train_loss": tr, "val_loss": va, "temps_s": te}
+            for st, tr, va, te in zip(historique["step"], historique["train"],
+                                      historique["val"], historique["temps"])
+        ],
+    }
+    # Écriture "atomique" : on écrit d'abord un fichier temporaire, puis on le
+    # renomme. Si la session coupe PENDANT l'écriture, l'ancien resume.json
+    # reste intact au lieu d'être à moitié écrit (donc illisible).
+    tmp = RESUME_PATH + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(resume, f, indent=2, ensure_ascii=False)  # ensure_ascii=False : garde les accents
+    os.replace(tmp, RESUME_PATH)
+
+
 # ---------------------------------------------------------------------------
 # Modèle et optimiseur
 # ---------------------------------------------------------------------------
@@ -232,7 +278,12 @@ optimizer = torch.optim.AdamW(model.parameters(), lr=learning_rate)
 # ---------------------------------------------------------------------------
 best_val_loss = float("inf")   # +infini : la première évaluation sera forcément "meilleure"
 best_step = 0
-historique = {"step": [], "train": [], "val": []}
+historique = {"step": [], "train": [], "val": [], "temps": []}
+
+# Chronomètre : time.time() = secondes écoulées depuis 1970 ;
+# la différence entre deux appels donne une durée.
+debut = time.time()
+debut_date = datetime.datetime.now().isoformat(timespec="seconds")  # ex. "2026-12-03T14:05:12"
 
 for step in range(max_iters + 1):
 
@@ -242,6 +293,7 @@ for step in range(max_iters + 1):
         historique["step"].append(step)
         historique["train"].append(losses["train"])
         historique["val"].append(losses["val"])
+        historique["temps"].append(round(time.time() - debut, 1))  # secondes depuis le début
 
         message = f"étape {step:4d} | loss train {losses['train']:.4f} | loss val {losses['val']:.4f}"
 
@@ -267,6 +319,8 @@ for step in range(max_iters + 1):
         # Courbes mises à jour à chaque évaluation (utile si on interrompt avec Ctrl+C)
         save_plot(historique["step"], historique["train"], historique["val"],
                   best_step, best_val_loss)
+        # Bilan mis à jour à chaque évaluation (rien de perdu si Colab coupe)
+        save_resume(termine=False)
 
     if step == max_iters:
         break
@@ -282,7 +336,12 @@ for step in range(max_iters + 1):
     # 5. on ajuste les paramètres dans le sens qui fait baisser la loss
     optimizer.step()
 
+# Bilan final : même contenu, mais termine=True et la durée totale
+save_resume(termine=True)
+
 print(f"Meilleure loss val : {best_val_loss:.4f} (étape {best_step})")
+print(f"Durée totale       : {time.time() - debut:.1f} s")
 print(f"Modèle sauvegardé  : {os.path.relpath(CKPT_PATH, ROOT)}")
 print(f"Courbes de loss    : {os.path.relpath(PLOT_PATH, ROOT)}")
+print(f"Bilan              : {os.path.relpath(RESUME_PATH, ROOT)}")
 print(f"Pour discuter      : python chat.py --out_dir {args.out_dir}")
