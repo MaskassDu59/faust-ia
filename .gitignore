@@ -22,3 +22,7 @@ data/meta.pkl
 
 # Résultats des scripts de test (check_recitation.py...)
 resultats/
+
+# Corpus de pré-entraînement (trop lourd pour GitHub, gardé sur Drive)
+data/pretrain/
+*.zip
