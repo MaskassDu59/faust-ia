@@ -5,6 +5,7 @@ train.py — Boucle d'entraînement.
   - sauvegarde le meilleur modèle (loss val la plus basse) dans <out_dir>/best.pt
   - affiche un exemple de génération à chaque évaluation
   - trace les courbes de loss dans <out_dir>/loss.png
+  - lit train.bin, val.bin et meta.pkl dans --data_dir
   - copie le vocabulaire (meta.pkl) dans <out_dir>/meta.pkl
   - écrit le bilan de l'entraînement dans <out_dir>/resume.json
   - sauvegarde l'état complet (poids + optimiseur + étape) dans <out_dir>/ckpt.pt
@@ -125,15 +126,12 @@ PLOT_PATH = os.path.join(CKPT_DIR, "loss.png")
 RESUME_PATH = os.path.join(CKPT_DIR, "resume.json")
 os.makedirs(CKPT_DIR, exist_ok=True)
 
-# meta.pkl : prepare.py écrit UNE table commune dans data/. Pour
-# --data_dir data/pretrain, on ne la trouve donc pas dans le dossier lui-même :
-# on regarde alors dans le dossier parent.
+# train.bin, val.bin et meta.pkl sont tous lus dans --data_dir.
+# prepare.py écrit la même table commune dans data/ et data/pretrain/.
 META_PATH = os.path.join(DATA_DIR, "meta.pkl")
-if not os.path.exists(META_PATH):
-    META_PATH = os.path.join(os.path.dirname(os.path.normpath(DATA_DIR)), "meta.pkl")
-if not os.path.exists(META_PATH):
-    raise SystemExit(f"meta.pkl introuvable dans {DATA_DIR} ni dans son dossier parent : "
-                     "lance d'abord prepare.py")
+for nom in ("train.bin", "val.bin", "meta.pkl"):
+    if not os.path.exists(os.path.join(DATA_DIR, nom)):
+        raise SystemExit(f"{nom} introuvable dans {DATA_DIR} : lance d'abord prepare.py")
 
 # Copie du vocabulaire à côté du checkpoint : le dossier devient autonome,
 # chat.py n'a besoin que de lui (même si data/ change ou n'existe pas).

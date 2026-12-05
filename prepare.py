@@ -8,7 +8,7 @@ Par défaut (pré-entraînement + Faustine, UNE SEULE table de caractères) :
                -> data/train.bin, data/val.bin
   4. corpus   : découpage train / val par PHRASES (99 / 1)
                -> data/pretrain/train.bin, data/pretrain/val.bin
-  5. une seule table commune -> data/meta.pkl
+  5. une seule table commune -> data/meta.pkl ET data/pretrain/meta.pkl (identiques)
 
 Pourquoi une table commune ? Le modèle pré-entraîné sur le corpus associe un
 numéro à chaque caractère (ex. 'a' -> 29). Pour qu'il puisse ensuite apprendre
@@ -224,20 +224,47 @@ if corpus is not None:
 
 # meta.pkl garde le vocabulaire : train.py en a besoin pour vocab_size,
 # et chat.py pour encoder ce qu'on tape et décoder ce que le modèle répond.
-# UN SEUL fichier, dans <dest>/ : train.py le trouve aussi quand on lui donne
-# --data_dir data/pretrain (il regarde dans le dossier parent).
+# train.py lit meta.pkl dans le dossier --data_dir : la table commune doit donc
+# être à la fois dans data/ ET dans data/pretrain/, à l'identique.
 meta = {
     "vocab_size": vocab_size,
     "stoi": stoi,
     "itos": itos,
 }
-with open(os.path.join(DEST, "meta.pkl"), "wb") as f:
-    pickle.dump(meta, f)
+# pickle.dumps (avec un s) transforme le dictionnaire en octets SANS écrire de
+# fichier. On écrit ensuite ces MÊMES octets dans chaque dossier : les deux
+# fichiers sont forcément identiques.
+meta_octets = pickle.dumps(meta)
+dossiers_meta = [DEST] if corpus is None else [DEST, DEST_PRETRAIN]
+for dossier in dossiers_meta:
+    with open(os.path.join(dossier, "meta.pkl"), "wb") as f:
+        f.write(meta_octets)
 ecrits.append("meta.pkl")
+if corpus is not None:
+    ecrits.append("pretrain/meta.pkl")
 
-# Un ancien data/pretrain/meta.pkl (ou un meta.pkl en mode --faustine_seule)
-# pourrait contredire la table commune : on prévient.
-if os.path.exists(os.path.join(DEST_PRETRAIN, "meta.pkl")):
-    print("ATTENTION : un meta.pkl existe dans pretrain/ ; train.py le préférerait à la table commune.")
+# Vérification : on relit les fichiers écrits et on les compare octet par octet
+for dossier in dossiers_meta:
+    with open(os.path.join(dossier, "meta.pkl"), "rb") as f:
+        assert f.read() == meta_octets, f"{dossier}/meta.pkl ne correspond pas"
+
+# En mode --faustine_seule, un ancien pretrain/meta.pkl utilise une autre table
+# que le nouveau data/meta.pkl : les deux dossiers ne sont plus compatibles.
+ancien_meta_pretrain = os.path.join(DEST_PRETRAIN, "meta.pkl")
+if corpus is None and os.path.exists(ancien_meta_pretrain):
+    with open(ancien_meta_pretrain, "rb") as f:
+        if f.read() != meta_octets:
+            print("ATTENTION : pretrain/meta.pkl (table commune) diffère du nouveau meta.pkl "
+                  "(Faustine seule) : un modèle pré-entraîné ne pourra pas être fine-tuné sur ces données.")
 
 print("Fichiers écrits dans " + DEST + " : " + ", ".join(ecrits))
+
+# ---------------------------------------------------------------------------
+# 7. Bilan
+# ---------------------------------------------------------------------------
+print()
+print(f"Conversations de Faustine en validation : {len(val_convs)} (sur {n_conv})")
+print(f"Taille du vocabulaire {'de Faustine' if corpus is None else 'commun'} : "
+      f"{vocab_size} caractères")
+if corpus is not None:
+    print("meta.pkl identique dans data/ et data/pretrain/ : oui")
