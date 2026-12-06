@@ -32,13 +32,11 @@ import pickle
 import shutil
 import time
 
-import matplotlib
-matplotlib.use("Agg")  # pas de fenêtre : on écrit directement le PNG (marche aussi sur Colab / serveur)
-import matplotlib.pyplot as plt
 import numpy as np
 import torch
 
 from model import BigramLanguageModel
+from plot_loss import tracer_courbes
 
 # ---------------------------------------------------------------------------
 # Hyperparamètres (tous regroupés ici)
@@ -219,24 +217,8 @@ def sample(max_new_tokens):
 
 
 def save_plot(steps, train_losses, val_losses, best_step, best_val):
-    """Trace les courbes de loss train / val et les enregistre en PNG."""
-    fig, ax = plt.subplots(figsize=(8, 5))
-    ax.plot(steps, train_losses, marker="o", label="train")
-    ax.plot(steps, val_losses, marker="o", label="val")
-    # Repère : la loss d'un modèle qui devine au hasard
-    ax.axhline(math.log(vocab_size), color="gray", linestyle="--", linewidth=1,
-               label=f"hasard : ln({vocab_size}) = {math.log(vocab_size):.2f}")
-    # Le point sauvegardé dans best.pt
-    ax.scatter([best_step], [best_val], color="red", zorder=5, s=80,
-               label=f"meilleur (étape {best_step}) : {best_val:.4f}")
-    ax.set_xlabel("étape")
-    ax.set_ylabel("loss (cross-entropy)")
-    ax.set_title("Courbes de loss")
-    ax.grid(alpha=0.3)
-    ax.legend()
-    fig.tight_layout()
-    fig.savefig(PLOT_PATH, dpi=100)
-    plt.close(fig)  # libère la mémoire (sinon les figures s'accumulent)
+    """Trace les courbes de loss train / val dans loss.png (le tracé est dans plot_loss.py)."""
+    tracer_courbes(steps, train_losses, val_losses, best_step, best_val, vocab_size, PLOT_PATH)
 
 
 def save_resume(termine):
