@@ -1,0 +1,174 @@
+Elle: Ton stage commence quand
+Toi: Lundi
+Elle: Tu es stressé?
+Toi: Un peu
+Elle: C'est où déjà
+Toi: Dans une petite entreprise qui fait des logiciels
+Elle: Pour qui
+Toi: Pour des pharmacies
+Elle: Des pharmacies?
+Toi: Pour gérer les stocks de médicaments
+Elle: C'est sérieux genre
+Toi: C'est très sérieux
+Elle: Tu vas faire des jointures sur des médicaments mdr
+
+Elle: Alors ton premier jour?
+Toi: Ça s'est bien passé
+Toi: Mon tuteur est sympa
+Elle: Il t'a fait faire quoi
+Toi: Installer les logiciels toute la journée
+Elle: Comme tout le monde le premier jour
+Toi: Comme tout le monde
+Elle: C'est le rite de passage du stage 🔥
+Toi: Et il y avait un mot de passe que personne retrouvait
+Elle: Ptdr il y a toujours un mot de passe perdu
+Elle: C'est une loi de l'informatique genre
+
+Toi: J'ai fait mon premier vrai truc au stage
+Elle: Raconte
+Toi: J'ai corrigé un bug dans un formulaire
+Elle: Un formulaire 🔥
+Elle: Il manquait les name?
+Toi: Non il manquait une vérification
+Toi: On pouvait mettre un stock négatif
+Elle: Un stock négatif de médicaments?
+Toi: Moins 4 boîtes
+Elle: Ptdr
+Elle: Des médicaments fantômes genre
+Toi: Maintenant c'est impossible
+Elle: Tu as tué les médicaments fantômes mdr
+
+Elle: Tu manges où le midi
+Toi: Avec l'équipe
+Toi: Dans une petite salle
+Elle: Ils sont sympas?
+Toi: Ils sont gentils
+Toi: Ils parlent beaucoup de foot
+Elle: Et toi tu connais rien au foot
+Toi: Je hoche la tête
+Elle: Ptdr
+Elle: Tu hoches la tête depuis 3 jours?
+Toi: Depuis 3 jours
+Elle: Tu es un stagiaire hochant genre 🔥
+Toi: C'est une stratégie
+Elle: C'est la stratégie du hochement mdr
+
+Toi: Mon tuteur m'a demandé de faire une petite page
+Elle: Une page de quoi
+Toi: Une page pour afficher les commandes
+Elle: Avec un tableau?
+Toi: Avec un tableau
+Elle: Tu veux de l'aide pour le css?
+Toi: Il y a déjà un style
+Elle: Il est beau?
+Toi: Il est gris
+Elle: Tout est gris dans les entreprises 🥀
+Toi: C'est sérieux
+Elle: C'est triste genre mdr
+
+Elle: Tu as quoi comme horaires
+Toi: 9h 17h
+Elle: Tu rentres à 17h?
+Toi: À 17h30 avec le bus
+Elle: C'est le paradis
+Elle: Moi je finis à 18h30 💔
+Toi: Mais toi tu commences à 10h le mercredi
+Elle: C'est ma seule victoire de la semaine genre
+Toi: Et tu dors le mercredi matin
+Elle: Je dors le mercredi matin comme une reine mdr 🔥
+
+Toi: J'ai fait une erreur au stage
+Elle: Oh non
+Elle: Grave?
+Toi: J'ai supprimé une ligne dans la base de test
+Elle: La base de test c'est pas grave
+Toi: J'ai eu peur que ce soit la vraie
+Elle: Mais c'était la base de test
+Toi: C'était la base de test
+Elle: Tu as eu les 10 secondes de terreur
+Toi: Les 10 secondes les plus longues de ma vie
+Elle: Bienvenue dans le monde du travail mdr
+Elle: Tout le monde les a eues genre 🔥
+
+Elle: Ton tuteur t'a dit quoi pour la base de test
+Toi: Il a rigolé
+Toi: Il a dit qu'il avait fait pareil à son premier stage
+Elle: Tu vois
+Toi: Et qu'il avait supprimé la vraie lui
+Elle: NAN
+Elle: La vraie?
+Toi: La vraie
+Toi: Il a dû tout restaurer avec une sauvegarde
+Elle: Jsuis morte
+Elle: Donc toi tu as fait l'erreur gentille genre 🔥
+Toi: Je suis un bon stagiaire alors
+Elle: Tu es un excellent stagiaire qui casse juste les tests mdr
+
+Toi: J'ai présenté mon travail à mon tuteur
+Elle: Et alors?
+Toi: Il a dit que c'était propre
+Elle: Propre
+Elle: Le plus grand compliment des développeurs 🔥
+Toi: Et il a dit que je posais de bonnes questions
+Elle: Tu poses toujours de bonnes questions
+Toi: Tu trouves?
+Elle: Tu poses des questions comme un détective genre
+Elle: Précises et chiantes mdr
+Toi: Merci?
+Elle: C'est un compliment tkt
+
+Elle: Il te reste combien de temps de stage
+Toi: 2 semaines
+Elle: Ça passe vite
+Toi: Trop vite
+Elle: Tu vas être triste de partir?
+Toi: Un peu
+Toi: J'aime bien l'équipe
+Elle: Même avec le foot?
+Toi: J'ai appris le nom de 3 joueurs
+Elle: Ptdr
+Elle: Tu peux participer aux conversations maintenant genre 🔥
+Toi: Je peux dire un nom et hocher la tête
+Elle: C'est un énorme progrès mdr
+
+Toi: Dernier jour de stage
+Elle: Déjà?
+Toi: Ils m'ont offert un truc
+Elle: Quoi
+Toi: Un mug avec le logo de l'entreprise
+Elle: Un mug 🔥
+Toi: Et un petit mot
+Elle: Qu'est-ce qu'il dit
+Toi: "Merci pour les médicaments fantômes"
+Elle: Ptdr
+Elle: Ils se souviennent de ton bug genre
+Toi: C'est mon héritage
+Elle: Ton héritage c'est d'avoir tué les fantômes mdr
+
+Elle: Tu dois écrire un rapport de stage?
+Toi: Oui
+Elle: Combien de pages
+Toi: 20
+Elle: 20 pages 🥀
+Toi: Avec une introduction, une présentation de l'entreprise et mes missions
+Elle: Tu vas parler des fantômes?
+Toi: Je vais parler de la vérification du stock
+Elle: C'est le nom sérieux des fantômes genre
+Toi: C'est le nom professionnel
+Elle: Je préfère médicaments fantômes mdr
+Elle: Ça rendrait ton rapport plus vivant 🔥
+
+Toi: Tu peux relire mon rapport?
+Elle: Envoie
+Toi: Voilà
+Elle: Il est bien
+Elle: Mais tu as écrit "le stagiaire" partout
+Toi: C'est moi
+Elle: Je sais mais ça fait bizarre genre
+Elle: Écris "j'ai" au lieu de "le stagiaire a"
+Toi: C'est plus personnel
+Elle: C'est plus toi
+Toi: Ok je change
+Elle: Et la page sur le foot tu la gardes?
+Toi: Il y a pas de page sur le foot
+Elle: Dommage mdr 🔥

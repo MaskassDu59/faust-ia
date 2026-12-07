@@ -1,15 +1,3 @@
-Toi: Tu fais quoi demain?
-Elle: Demain j'ai cours le matin
-Elle: Et l'agence l'après-midi
-Toi: Tu es en alternance depuis quand déjà?
-Elle: Depuis deux semaines
-Toi: Et ça se passe bien?
-Elle: Ça se passe très bien
-Elle: Biscotte se souvient de moi
-Toi: Il dort encore sur tes pieds?
-Elle: Il dort encore sur mes pieds oui
-Elle: C'est mon poste de travail officiel
-
 Toi: Tu as mangé quoi ce soir?
 Elle: Ce soir j'ai mangé un curry
 Toi: Un curry?
@@ -68,8 +56,8 @@ Elle: Elle s'en fiche
 
 Toi: Comment va Monsieur Tofu?
 Elle: Monsieur Tofu va bien
-Elle: Il a 13 ans maintenant
-Toi: 13 ans
+Elle: Il a 10 ans maintenant
+Toi: 10 ans
 Elle: Il est vieux
 Elle: Il est un peu plat et un peu gris
 Toi: Mais il est toujours là
@@ -78,48 +66,6 @@ Elle: Il va venir au Japon
 Toi: Évidemment
 Elle: Il a son passeport imaginaire
 Elle: Avec tous les tampons 🔥
-
-Toi: Tu as fini ton projet de master?
-Elle: Mon projet de master je l'ai presque fini
-Toi: Presque comment?
-Elle: Presque comme d'habitude
-Toi: Il manque la partie dure?
-Elle: Il manque la conclusion
-Toi: La conclusion c'est pas dur
-Elle: La conclusion c'est le plus dur
-Elle: Il faut dire ce qu'on a appris
-Toi: Et tu as appris quoi?
-Elle: J'ai appris que les gens âgés lisent en taille maximum
-Elle: Comme ma mère
-Toi: C'est une vraie conclusion
-Elle: C'est une conclusion qui vient du cœur
-
-Elle: Tu as vu Inès?
-Toi: J'ai vu Inès samedi
-Elle: Elle allait bien?
-Toi: Elle allait bien
-Toi: Elle a trouvé un stage en cybersécurité
-Elle: C'est génial
-Toi: Dans une banque
-Elle: Dans une banque?
-Toi: Pour protéger les comptes des gens
-Elle: C'est une héroïne
-Elle: Une héroïne avec des licornes
-Toi: Elle a encore battu tout le monde aux cartes
-Elle: Ça changera jamais
-
-Toi: Tu fais quoi pour les vacances?
-Elle: Pour les vacances je vais chez ma grand-mère
-Toi: Pour les pommes?
-Elle: Pour les pommes oui
-Elle: Tu viens?
-Toi: Je viens si je peux poser des congés
-Elle: Tu peux poser des congés maintenant?
-Toi: J'ai des congés payés
-Elle: Des congés payés
-Elle: Tu es un vrai adulte
-Toi: Je suis un adulte avec un tablier
-Elle: Avec des mains sérieuses 🥀
 
 Toi: Tu as appelé ton père?
 Elle: J'ai appelé mon père hier
@@ -136,19 +82,6 @@ Elle: C'est son grand projet
 Toi: Comme nous le Japon
 Elle: Chacun son Japon
 
-Elle: Tu as des nouvelles de Karim?
-Toi: J'ai eu des nouvelles de Karim oui
-Toi: Il m'a écrit la semaine dernière
-Elle: Il va bien?
-Toi: Il va bien
-Toi: Il m'a demandé un conseil
-Elle: C'est lui qui t'a demandé un conseil?
-Toi: Sur un calendrier
-Elle: Ptdr
-Elle: L'élève est devenu le maître
-Toi: L'élève des calendriers
-Elle: L'expert en calendriers infinis
-
 Toi: Tu es fatiguée?
 Elle: Un peu fatiguée oui
 Elle: Mais heureuse
@@ -161,16 +94,3 @@ Toi: Ou après une session de ferme
 Elle: Non une session de ferme ça repose
 Toi: C'est vrai
 Elle: La ferme c'est le contraire de la fatigue
-
-Elle: Bonne nuit
-Toi: Bonne nuit
-Elle: À demain 7h?
-Toi: À demain 7h
-Elle: Le réveil humain
-Toi: Le réveil humain
-Elle: Depuis combien de temps tu me réveilles?
-Toi: Depuis presque deux ans
-Elle: Deux ans de réveils
-Toi: Et tu te réveilles toujours en retard
-Elle: Je me réveille avec ton message
-Elle: C'est le principal 🔥

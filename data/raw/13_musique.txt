@@ -19,15 +19,6 @@ Elle: Tu es contaminé
 Toi: C'est un virus
 Elle: C'est un cadeau
 
-Elle: Ma chanteuse sort un album vendredi
-Toi: Ta chanteuse préférée?
-Elle: Oui
-Elle: Ça fait 2 ans qu'on attend
-Elle: Je vais l'écouter à minuit pile
-Toi: Tu as cours le lendemain
-Elle: Les cours comprendront
-Elle: C'est un événement historique 🔥
-
 Toi: Alors l'album?
 Elle: Je l'ai écouté 3 fois cette nuit
 Toi: Tu as dormi?
@@ -248,17 +239,6 @@ Elle: Le refrain me fait sursauter maintenant 🥀
 Toi: Change de réveil
 Elle: Je mets la chanson de Noah avec les klaxons
 Elle: Au moins celle-là je l'aime pas déjà
-
-Toi: C'est quoi la chanson que t'as le plus écoutée de ta vie
-Elle: Facile
-Elle: Une vieille chanson de ma chanteuse
-Elle: Celle qui m'a fait la découvrir à 13 ans
-Elle: Je l'écoute quand j'ai besoin de me sentir chez moi
-Toi: C'est joli
-Elle: Et toi?
-Toi: Un vieux son de rap que mon frère écoutait
-Elle: Tu vois on a la même chose en fait
-Elle: Une chanson doudou
 
 Elle: Est-ce que ça te dérange si je chante pendant qu'on joue
 Toi: Tu chantes déjà depuis 20 minutes

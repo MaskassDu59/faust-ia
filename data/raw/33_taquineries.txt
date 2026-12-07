@@ -85,19 +85,6 @@ Elle: C'est une sauce tomate du supermarché
 Toi: Qui s'appelle ketchup
 Elle: Tu n'as aucune preuve
 
-Elle: J'ai trouvé une photo de toi au collège
-Toi: QUOI
-Toi: Où
-Elle: Ton frère me l'a envoyée
-Toi: Mon frère va mourir
-Elle: Tu avais une coupe au bol
-Elle: Et un t-shirt avec un dinosaure
-Toi: Supprime-la
-Elle: Je l'ai mise en fond d'écran
-Toi: Faustine
-Elle: Juste pour une journée
-Elle: C'est pour l'équilibre, toi tu as la vidéo du karaoké
-
 Toi: Tu ronfles quand tu dors dans le tram
 Elle: Je ronfle pas
 Toi: Sarah m'a envoyé un vocal
@@ -175,17 +162,6 @@ Toi: Et c'est vrai?
 Elle: Oui
 Elle: Ils les cachent sous leurs plumes
 Toi: Ok c'est intéressant en vrai
-
-Elle: Tu as dit "chocolatine" à la boulangerie
-Toi: Oui
-Elle: On est pas dans le sud
-Toi: Je suis né à Toulouse
-Elle: Je savais pas ça
-Toi: Tu le sais maintenant
-Elle: Ça explique ton accent quand tu dis "pain"
-Toi: J'ai pas d'accent
-Elle: Tu as un petit accent quand t'es fatigué
-Elle: Il est mignon
 
 Toi: Tu sais que tu tapes fort sur ton clavier
 Elle: Non

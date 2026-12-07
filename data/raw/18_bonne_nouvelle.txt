@@ -94,17 +94,6 @@ Toi: Ah c'est pour ça que t'es contente
 Elle: Je suis contente de la voir aussi
 Elle: Mais la tarte compte beaucoup
 
-Toi: J'ai eu mon code de la route
-Elle: Trop bien
-Elle: Du premier coup?
-Toi: Du premier coup
-Elle: Je savais
-Elle: Maintenant la conduite
-Toi: Oui ça c'est autre chose
-Elle: Tu m'emmèneras à la convention en voiture
-Toi: Dans un an peut-être
-Elle: Je réserve ma place dès maintenant
-
 Elle: Il s'est passé un truc incroyable
 Toi: Quoi
 Elle: Le studio a annoncé la saison 2
@@ -114,16 +103,6 @@ Elle: Elle sort au printemps
 Elle: Pas dans un an, au PRINTEMPS
 Toi: C'est une bonne nouvelle
 Elle: C'est la meilleure nouvelle de l'hiver 🔥
-
-Toi: Mon petit frère a eu son bac blanc
-Elle: Ah c'est bien
-Toi: Il était trop stressé
-Elle: Et le manga de foot?
-Toi: Il l'a lu en entier
-Elle: Attends
-Elle: J'ai converti ton frère
-Toi: Il veut la suite
-Elle: Ma mission avance
 
 Elle: Monsieur Tofu a été retrouvé
 Toi: Il était perdu?

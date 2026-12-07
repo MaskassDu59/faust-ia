@@ -94,17 +94,6 @@ Toi: Celui-là oui
 Elle: C'est un ennemi sournois
 Elle: Il te donne de l'espoir et il te le reprend
 
-Elle: J'ai laissé mon parapluie dans le bus
-Toi: Encore?
-Elle: C'est le troisième
-Toi: Ce mois-ci?
-Elle: Cette année
-Elle: Enfin ce trimestre
-Toi: Tu devrais l'accrocher à ton sac
-Elle: Ou j'arrête d'acheter des parapluies et je deviens mouillée
-Toi: C'est une option
-Elle: C'est l'option économique
-
 Toi: Tu veux que je vienne te chercher en scooter?
 Elle: Sérieux?
 Toi: Oui j'ai un deuxième casque maintenant
@@ -271,3 +260,14 @@ Elle: C'est un peu calme et doux
 Toi: Tu deviens poétique
 Elle: Je suis poétique le soir
 Elle: Le matin je suis un zombie
+
+Elle: J'ai laissé mon parapluie dans le bus
+Toi: Encore?
+Elle: C'est le troisième
+Toi: Ce mois-ci?
+Elle: Cette année
+Elle: Enfin ce trimestre
+Toi: Tu devrais l'accrocher à ton sac
+Elle: Ou j'arrête d'acheter des parapluies et je deviens mouillée
+Toi: C'est une option
+Elle: C'est l'option économique

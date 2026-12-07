@@ -84,32 +84,6 @@ Elle: Il pleuvait 3 jours de suite et j'ai pas bougé de mon lit
 Toi: C'est un record
 Elle: C'est mon record personnel 🔥
 
-Elle: Devine ce qui m'est arrivé aujourd'hui
-Toi: Tu as perdu ta carte étudiante
-Elle: Non
-Elle: Enfin si mais c'est pas ça
-Toi: Tu l'as perdue encore?
-Elle: Je l'ai retrouvée dans ma chaussette
-Toi: Dans ta chaussette?
-Elle: Oui elle était tombée dans ma chaussure ce matin
-Elle: Et je l'ai sentie à midi
-Toi: Ptdr
-Elle: Mais c'est pas ça l'histoire
-Toi: C'est quoi l'histoire alors
-Elle: Un mec de L3 m'a demandé de l'aide sur son css
-Toi: Un L3 t'a demandé de l'aide?
-Elle: Oui un L3 à moi, une petite L1
-Elle: Il avait un problème de centrage
-Toi: Et tu l'as aidé?
-Elle: En 2 minutes
-Elle: Il avait oublié le display flex
-Toi: Le même bug que toi l'année dernière
-Elle: Exactement le même
-Elle: Je lui ai dit "j'ai vécu ça, je sais ce que tu ressens"
-Toi: Tu es devenue une experte
-Elle: Je suis devenue la prof de css des L3
-Elle: Je vais mettre ça sur mon CV
-
 Toi: Ça s'est passé comment ton TD?
 Elle: Mon TD de bases de données?
 Toi: Oui

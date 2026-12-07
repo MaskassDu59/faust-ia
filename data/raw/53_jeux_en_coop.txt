@@ -1,31 +1,3 @@
-Toi: On commence une nouvelle ferme?
-Elle: Une nouvelle ferme?
-Elle: Et notre ancienne ferme?
-Toi: L'ancienne on a tout fait
-Toi: Le musée, la mine, le diamant
-Elle: Mais il y a le pont
-Elle: Et Tomate
-Elle: Et Partiel
-Elle: Et Lundi
-Toi: On peut garder l'ancienne et commencer une nouvelle en plus
-Elle: Deux fermes?
-Toi: Deux fermes
-Elle: Ok mais on visite l'ancienne de temps en temps
-Elle: Pour dire bonjour aux vaches 🔥
-
-Elle: On appelle comment la nouvelle ferme?
-Toi: Je sais pas
-Toi: Ferme 2?
-Elle: Ferme 2 c'est triste
-Elle: Il faut un nom avec une âme
-Toi: Encore un nom avec une âme
-Elle: Toujours un nom avec une âme
-Toi: Alors propose
-Elle: La Ferme du Point-Virgule
-Toi: Ptdr
-Toi: C'est parfait
-Elle: C'est notre histoire
-
 Toi: Cette fois on fait quoi différemment?
 Elle: Cette fois on s'organise
 Toi: Toi tu veux t'organiser?
@@ -143,20 +115,6 @@ Toi: Et en coop tu cries jamais?
 Elle: En coop je crie de joie
 Elle: C'est différent
 
-Toi: On a trouvé un diamant dans la nouvelle ferme
-Elle: On a trouvé un diamant?
-Toi: Moi j'ai trouvé un diamant
-Elle: Sans moi?
-Toi: Tu dormais
-Elle: Tu es allé dans la mine sans moi?
-Toi: Juste un petit tour
-Elle: On avait dit la mine ensemble
-Toi: Pardon
-Elle: Bon c'est pas grave
-Elle: Mais le diamant va dans la chambre des peluches
-Toi: Comme dans l'ancienne ferme
-Elle: C'est la tradition 💔
-
 Elle: Je crois que j'ai cassé notre ferme
 Toi: Qu'est-ce que tu as fait?
 Elle: J'ai voulu déplacer la maison
@@ -190,36 +148,6 @@ Elle: Comme je voulais oui
 Elle: C'est un signe
 Toi: Un signe de quoi
 Elle: Que les bonnes idées arrivent à plusieurs personnes en même temps
-
-Elle: On fait une session de ferme ce soir?
-Toi: Ce soir je peux pas
-Toi: J'ai un truc pour l'alternance
-Elle: Ok
-Elle: Alors je m'occupe de tes cultures
-Toi: Merci
-Elle: Et je caresse tes poules
-Toi: J'ai pas de poules dans cette ferme
-Elle: Maintenant tu en as
-Elle: Je t'en ai acheté deux ce matin
-Toi: Elles s'appellent comment?
-Elle: Alternance et Stage
-Toi: Ptdr
-Elle: Elles te représentent
-
-Toi: Ça fait combien de temps qu'on joue ensemble?
-Elle: Au jeu de ferme?
-Toi: Oui
-Elle: Ça fait presque deux ans
-Toi: Deux ans déjà
-Elle: Deux ans de navets
-Elle: De vaches
-Elle: Et d'un pont qui mène nulle part
-Toi: Le pont est toujours là?
-Elle: Le pont est éternel
-Elle: Je l'ai dit
-Toi: Tu sais que c'est un peu notre truc à nous la ferme
-Elle: C'est notre truc à nous oui
-Elle: Même quand on est occupés, la ferme est toujours là 🔥
 
 Elle: Tu crois qu'on jouera encore à la ferme dans 10 ans?
 Toi: Dans 10 ans?

@@ -1,58 +1,3 @@
-Elle: C'est dimanche
-Toi: C'est dimanche oui
-Elle: Session de ferme?
-Toi: Session de ferme
-Elle: 21h comme d'habitude?
-Toi: 21h comme d'habitude
-Elle: Je prépare le chocolat chaud
-Toi: Et moi le café
-Elle: Le dimanche soir c'est chocolat chaud
-Toi: Le dimanche soir je t'appartiens
-Elle: Exactement
-Elle: Tu te souviens de la règle 🔥
-
-Toi: Les poules vont bien?
-Elle: Les poules vont bien
-Elle: Alternance et Stage ont pondu
-Toi: Mes poules ont pondu?
-Elle: Tes poules ont pondu
-Elle: J'ai récupéré les œufs pour toi
-Toi: Merci
-Elle: Je les ai vendus
-Toi: Faustine
-Elle: Le communisme agricole
-Toi: Encore
-Elle: Toujours
-Elle: Avec l'argent j'ai acheté des graines de fraises
-Toi: Bon ça va alors
-
-Elle: Tu sais combien de sessions on a fait?
-Toi: Non
-Elle: J'ai compté
-Elle: Environ 150
-Toi: 150?
-Elle: 150 sessions du dimanche soir et des autres soirs
-Toi: Ça fait beaucoup de navets
-Elle: Ça fait énormément de navets
-Elle: Et deux fermes
-Elle: Et un pont qui mène nulle part
-Toi: Le pont est toujours là?
-Elle: Le pont est éternel
-Elle: Je l'ai dit dès le début
-
-Toi: Tu veux aller voir l'ancienne ferme?
-Elle: L'ancienne ferme?
-Toi: La première
-Elle: Oh oui
-Elle: Pour dire bonjour aux vaches
-Toi: Tomate, Partiel et Lundi
-Elle: Tu te souviens de leurs noms?
-Toi: Je me souviens de tout
-Elle: Tu te souviens de tout pour la ferme
-Elle: Mais pas de ta blague du point-virgule
-Toi: C'était la blague
-Elle: C'était la blague oui 💔
-
 Elle: Tomate est toujours là
 Toi: Elle a l'air contente
 Elle: Elle a l'air vieille et contente
@@ -77,20 +22,6 @@ Elle: Tout marche avec un nom mignon
 Toi: Pas tout
 Elle: Presque tout
 
-Elle: Tu crois qu'on jouera encore dans un an?
-Toi: Dans un an?
-Elle: Avec ton CDI et mon master
-Toi: On aura moins de temps
-Elle: On aura moins de temps oui
-Toi: Mais le dimanche soir on garde
-Elle: On garde le dimanche soir
-Elle: C'est sacré
-Toi: C'est sacré
-Elle: Même si on joue 20 minutes
-Toi: Tu dis 20 minutes
-Elle: Et on joue 2h
-Toi: Voilà
-
 Toi: Il est 23h
 Elle: Déjà?
 Toi: Le réveil à l'envers
@@ -108,33 +39,6 @@ Elle: À dimanche prochain
 Toi: À demain 7h d'abord
 Elle: À demain 7h d'abord oui
 
-Elle: Pourquoi on aime autant ce jeu?
-Toi: Parce qu'il y a pas de pression
-Elle: C'est ce que je disais il y a deux ans
-Toi: Et c'est toujours vrai
-Elle: Et parce qu'on y joue ensemble
-Toi: Ça aussi
-Elle: Tout seul c'est un jeu
-Elle: À deux c'est un endroit
-Toi: Un endroit?
-Elle: Un endroit où on se retrouve
-Elle: Même quand on est loin
-Toi: Comme un café
-Elle: Comme notre café du soir avec des vaches 🔥
-
-Toi: Tu as fini tes devoirs avant la session?
-Elle: J'ai fini mes devoirs avant la session oui
-Toi: Toi?
-Elle: Moi oui
-Elle: C'est la Faustine du master
-Toi: Elle est sérieuse
-Elle: Elle est sérieuse et elle dort 7h
-Toi: Et elle procrastine plus?
-Elle: Elle procrastine un peu
-Elle: Mais seulement le samedi
-Toi: Le samedi c'est autorisé
-Elle: Le samedi c'est le jour officiel de la procrastination
-
 Elle: Tu sais ce que j'ai compris ce soir?
 Toi: Quoi?
 Elle: Qu'on a grandi
@@ -149,21 +53,6 @@ Elle: Qui regarde la session depuis le lit
 Toi: Comme toujours
 Elle: Comme toujours
 Elle: C'est notre spectateur le plus fidèle
-
-Toi: Merci pour ces deux ans de sessions
-Elle: Merci à toi
-Elle: Tu as jamais raté un dimanche
-Toi: J'en ai raté deux
-Elle: Pour ta cheville et pour ton déménagement
-Toi: Tu te souviens?
-Elle: Je me souviens de tout aussi
-Elle: Pour toi
-Toi: Pour moi?
-Elle: Je me souviens de tout ce qui te concerne
-Elle: Comme toi pour la ferme
-Toi: C'est mignon
-Elle: Je sais
-Elle: Ne le dis à personne 🔥
 
 Toi: On commence quoi dans la ferme cette semaine?
 Elle: Cette semaine on commence la serre

@@ -141,23 +141,6 @@ Toi: Comme toi quand tu es pressée
 Elle: Comme moi quand je suis pressée oui
 Elle: C'est-à-dire tout le temps
 
-Toi: Ils veulent quoi pour la page événements?
-Elle: Pour la page événements ils veulent un calendrier
-Toi: Un calendrier?
-Elle: Un calendrier avec les lectures, les ateliers et les expos
-Toi: J'ai déjà fait un calendrier au stage
-Elle: Le calendrier infini?
-Toi: Le calendrier infini oui
-Elle: Tu peux le réutiliser?
-Toi: Pas le code, il appartient à l'entreprise
-Toi: Mais je sais comment faire maintenant
-Elle: Donc ce sera plus rapide
-Toi: Ce sera 3 jours au lieu de 9
-Elle: Avec du rose?
-Toi: Ils ont dit pas de rose
-Elle: Une toute petite touche
-Toi: Faustine
-
 Elle: J'anime une lecture à la médiathèque samedi
 Toi: Encore les dinosaures?
 Elle: Pas les dinosaures
@@ -230,15 +213,3 @@ Elle: Les 100 autres...
 Toi: Une peluche
 Elle: Deux peluches
 Toi: Je m'en doutais
-
-Toi: Tu te rends compte qu'on a fait un vrai site pour une vraie structure
-Elle: Je me rends compte oui
-Elle: Je peux le mettre sur mon CV
-Toi: Moi aussi
-Elle: Avec ton alternance et ce site, ton CV va être énorme
-Toi: Et le tien avec la médiathèque et le site d'anime
-Elle: On devient des vrais développeurs
-Toi: On était déjà des vrais développeurs
-Elle: Tu dis ça souvent
-Toi: Parce que c'est vrai
-Elle: Ok je commence à te croire 🔥

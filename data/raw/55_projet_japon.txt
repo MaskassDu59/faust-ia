@@ -107,47 +107,6 @@ Toi: Bravo
 Elle: Le renard m'a regardée avec des yeux tristes
 Elle: Mais les ramens étaient plus forts 🔥
 
-Toi: J'ai aussi commencé à mettre de côté
-Elle: Pour le Japon?
-Toi: Pour le Japon oui
-Elle: Tu viens vraiment?
-Toi: Je viens vraiment
-Elle: Nan mais attends
-Elle: Je suis trop contente
-Toi: Avec l'alternance je peux mettre 100 euros par mois
-Elle: 100 par mois?
-Toi: 100 par mois
-Elle: Tu vas arriver avant moi
-Toi: Je t'attendrai
-Elle: On part ensemble ou on part pas
-
-Elle: On part quand finalement?
-Toi: Je pensais l'été d'après ta L3
-Elle: L'été d'après ma L3?
-Toi: Comme ça on aura le temps d'économiser
-Elle: C'est dans presque deux ans
-Toi: C'est raisonnable
-Elle: C'est raisonnable mais c'est long
-Toi: Ça te laisse le temps d'apprendre le japonais
-Elle: Ça me laisse le temps de devenir bilingue
-Toi: Tu vas devenir bilingue en deux ans?
-Elle: Je vais devenir capable de commander des ramens
-Elle: C'est mon niveau bilingue
-
-Toi: Tu veux dormir où là-bas?
-Elle: Je veux dormir dans un ryokan au moins une nuit
-Toi: C'est quoi un ryokan?
-Elle: Une auberge traditionnelle
-Elle: Avec des tatamis et des bains chauds
-Toi: Ça a l'air cher
-Elle: Une nuit seulement
-Elle: Les autres nuits dans des auberges de jeunesse
-Toi: Avec des lits superposés
-Elle: Avec des lits superposés oui
-Elle: Je prends le lit du haut
-Toi: Pourquoi
-Elle: Pour avoir l'impression d'être dans un manga
-
 Elle: J'ai trouvé un café avec des chats au Japon
 Toi: Évidemment
 Elle: On peut boire un thé entouré de chats
@@ -233,16 +192,3 @@ Toi: C'est malin
 Elle: C'est stratégique
 Elle: J'ai vu ça dans une vidéo
 Elle: Les vrais voyageurs font ça
-
-Elle: Tu imagines nous deux au Japon
-Toi: Avec Sarah et Inès
-Elle: Avec Sarah et Inès oui
-Elle: Mais tu imagines
-Elle: Il y a deux ans on se connaissait même pas
-Toi: C'est vrai
-Elle: Et maintenant on prépare un voyage à l'autre bout du monde
-Toi: La vie va vite
-Elle: La vie va vite oui
-Elle: Mais dans le bon sens
-Toi: Dans le bon sens
-Elle: Le compte Ramens et le compte de la vie avancent ensemble 🔥

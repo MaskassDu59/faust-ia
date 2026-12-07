@@ -1,0 +1,141 @@
+Elle: Mon site d'anime a un bug
+Toi: Le site de notes?
+Elle: Celui-là
+Elle: Les notes s'affichent mal
+Toi: Comment
+Elle: Un anime a 47 sur 10 🥀
+Toi: Ptdr
+Elle: C'est mon anime préféré
+Toi: Il mérite 47?
+Elle: Il mérite 47 mais c'est pas logique mdr
+
+Toi: Tu calcules comment la moyenne
+Elle: J'additionne les notes
+Elle: Et je divise par le nombre
+Toi: Montre le code
+Elle: Voilà
+Toi: Tes notes sont des textes
+Elle: Des textes?
+Toi: Elles viennent du formulaire
+Toi: Donc "4" plus "7" ça fait "47"
+Elle: Nan mais attends
+Elle: Le js colle les chiffres au lieu de les additionner 💔
+
+Toi: Il faut convertir en nombre
+Elle: Avec quoi
+Toi: Number ou parseInt
+Elle: Je mets Number
+Toi: Et maintenant?
+Elle: 5,5 sur 10
+Toi: C'est mieux
+Elle: C'est mieux mais mon anime préféré mérite plus que 5,5 genre
+Toi: C'est la moyenne de qui
+Elle: De moi et Noah
+Toi: Noah a mis combien
+Elle: Il a mis 4 🥀
+
+Elle: Noah a mis 4 à mon anime préféré
+Toi: Pourquoi
+Elle: Il dit qu'il y a trop de dialogues
+Toi: C'est son avis
+Elle: C'est un avis faux mdr
+Toi: Tu peux pas supprimer sa note
+Elle: Je peux
+Toi: Ce serait tricher
+Elle: Ce serait de la justice genre
+Toi: Laisse sa note
+Elle: Ok mais je fais une colonne "Noah a tort" 🔥
+
+Toi: Il y a d'autres bugs?
+Elle: Les images chargent lentement
+Toi: Elles font quelle taille
+Elle: Je sais pas
+Elle: Je les ai prises en haute qualité
+Toi: Combien de Mo
+Elle: 8 Mo chacune
+Toi: C'est énorme
+Elle: C'est énorme?
+Toi: Pour une petite vignette oui
+Elle: Mes vignettes sont des posters géants mdr
+
+Toi: Il faut les compresser
+Elle: Comment
+Toi: Tu réduis la taille
+Toi: Et tu changes le format
+Elle: Le format?
+Toi: Le webp c'est plus léger
+Elle: Je fais comment
+Toi: Il y a des outils en ligne
+Elle: Je l'ai fait
+Elle: 200 Ko au lieu de 8 Mo 🔥
+Toi: 40 fois plus léger
+Elle: Mon site respire enfin genre
+
+Elle: J'ai encore un bug bizarre
+Toi: Lequel
+Elle: Quand je trie par note
+Elle: 10 est avant 2
+Toi: Le tri alphabétique
+Elle: Le quoi
+Toi: Le tri par défaut trie comme du texte
+Toi: Donc "10" commence par 1
+Elle: Nan mais attends le js trie les notes comme des mots
+Toi: Comme des mots
+Elle: Le js a une logique de dictionnaire mdr
+
+Toi: Il faut donner une fonction de comparaison
+Elle: Une fonction de quoi
+Toi: Tu dis au tri comment comparer
+Toi: Tu fais a moins b
+Elle: Et ça marche
+Elle: 10 est en premier maintenant 🔥
+Toi: Le tri par nombre
+Elle: Les nombres sont rangés comme des nombres
+Elle: C'est un miracle genre
+
+Toi: Tu sais ce qui est commun à tes bugs
+Elle: Quoi
+Toi: Le js confond texte et nombre
+Elle: C'est vrai
+Elle: Les 47, le tri
+Toi: Ça s'appelle le typage
+Elle: Le js a pas de typage?
+Toi: Il en a un faible
+Elle: Le js est gentil mais confus mdr
+Toi: C'est pour ça que certains utilisent TypeScript
+Elle: Un js qui sait compter?
+Toi: Un js plus strict
+Elle: Un js qui ressemble à Sarah genre 🔥
+
+Elle: J'ai ajouté une fonctionnalité
+Toi: Laquelle
+Elle: Un filtre par genre
+Toi: Action, romance?
+Elle: Action, romance, tranches de vie
+Elle: Et "chat qui dort"
+Toi: Ptdr
+Toi: C'est un genre?
+Elle: C'est mon genre préféré
+Elle: Il y a 3 animes dedans 🔥
+
+Toi: Ton site est fini?
+Elle: Il est fini
+Elle: Version 4
+Toi: Seulement 4
+Elle: Je m'améliore
+Toi: Et les 47 sur 10?
+Elle: Disparus
+Elle: Mais j'ai gardé une capture d'écran mdr
+Toi: Pour te souvenir
+Elle: Pour me souvenir du jour où mon anime préféré valait 47 🔥
+
+Elle: Noah a vu la colonne "Noah a tort"
+Toi: Et?
+Elle: Il a fait une colonne "Faustine a tort" sur son site
+Toi: Il a un site?
+Elle: Un site de notes de jeux vidéo
+Elle: Il m'a copiée genre
+Toi: C'est un compliment
+Elle: C'est un compliment caché dans une vengeance mdr
+Toi: C'est très Noah
+Elle: C'est la façon de Noah de dire "tu m'inspires" 🔥

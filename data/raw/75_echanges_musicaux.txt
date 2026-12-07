@@ -11,36 +11,6 @@ Elle: Tu fais mon éducation musicale
 Toi: Doucement
 Elle: Doucement comme moi avec toi 🔥
 
-Elle: J'ai écouté ta playlist
-Toi: Et?
-Elle: Il y en a 5 que j'aime
-Toi: 5?
-Elle: 5 sur 15
-Toi: C'est plus que moi avec la tienne
-Elle: J'ai gagné le concours d'ouverture d'esprit
-Toi: Lesquelles?
-Elle: La 3, la 7, la 9, la 12 et la dernière
-Toi: La dernière c'est mon son préféré
-Elle: Le son de ton frère?
-Toi: Le son doudou
-Elle: Il est beau
-Elle: Je comprends pourquoi c'est ton doudou
-
-Toi: Tu écoutes quoi en ce moment?
-Elle: En ce moment j'écoute ma chanteuse
-Elle: Son nouvel album
-Toi: Encore un album?
-Elle: Elle en sort un tous les deux ans
-Elle: C'est mon calendrier
-Toi: Ton calendrier musical
-Elle: Mon calendrier musical oui
-Elle: Je compte ma vie en albums
-Toi: Et c'est quel album de ta vie là?
-Elle: C'est l'album des grandes nouvelles
-Elle: Le master, le stage, le Japon
-Toi: C'est un bon album
-Elle: C'est le meilleur pour l'instant
-
 Elle: Ma chanteuse fait un concert en duo
 Toi: Avec qui?
 Elle: Avec un rappeur
@@ -86,22 +56,6 @@ Toi: Et tu as des paillettes sur les joues
 Elle: Et toi tu en as sur le nez
 Elle: Je t'en ai mis pendant le premier refrain
 
-Elle: Tu sais jouer d'un instrument toi?
-Toi: Un peu de guitare
-Elle: De la guitare?
-Elle: Tu m'as jamais dit
-Toi: Mon frère m'a appris 3 accords
-Elle: 3 accords?
-Toi: Avec 3 accords on peut jouer plein de chansons
-Elle: C'est vrai?
-Toi: C'est vrai
-Elle: Joue-moi une chanson
-Toi: En appel?
-Elle: En appel
-Toi: Ok
-Toi: Mais ne te moque pas
-Elle: Je promets rien
-
 Elle: Tu joues bien en vrai
 Toi: Avec 3 accords
 Elle: Avec 3 accords c'était joli
@@ -127,21 +81,6 @@ Toi: Avec ton voisin pianiste
 Elle: Ton voisin qui joue le début d'une chanson
 Toi: On serait trois à jouer des débuts
 Elle: Le groupe des débuts de chansons
-
-Elle: Tu écoutes de la musique quand tu codes?
-Toi: J'écoute du rap calme
-Elle: Du rap calme?
-Toi: Des instrumentales
-Toi: Sans paroles
-Elle: Comme moi avec les musiques de jeux
-Toi: C'est pareil
-Elle: Les paroles distraient
-Toi: Les paroles c'est pour les trajets
-Elle: Et pour la douche
-Toi: Et pour la douche
-Elle: Tu avoues enfin que tu chantes sous la douche
-Toi: Je l'ai avoué il y a deux ans
-Elle: Je voulais l'entendre encore
 
 Toi: Ta chanteuse a liké ton commentaire encore?
 Elle: Non

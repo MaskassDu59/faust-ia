@@ -196,18 +196,6 @@ Toi: Les cactus meurent aussi
 Elle: Pas chez Sarah
 Elle: Chez Sarah même les cactus sont organisés
 
-Toi: Tu peux me conseiller un manga pour mon frère
-Elle: Il a quel âge
-Toi: 16 ans
-Elle: Il aime quoi
-Toi: Le foot
-Elle: Ok il y a un manga de foot génial
-Elle: Avec des joueurs qui sont tous un peu égoïstes
-Elle: Et des matchs qui ressemblent à des combats
-Toi: Ça va lui plaire
-Elle: Si ça lui plaît, j'ai gagné un nouveau lecteur
-Elle: Ma mission est de convertir ta famille entière
-
 Elle: Tu connais une bonne appli pour s'organiser
 Toi: Pour quoi
 Elle: Pour pas oublier mes devoirs

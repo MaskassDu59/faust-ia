@@ -1,0 +1,154 @@
+Elle: Nouveau projet de groupe 🥀
+Toi: Avec qui cette fois
+Elle: Avec Sarah et Inès
+Toi: C'est une bonne équipe
+Elle: C'est la meilleure équipe
+Elle: Pas de mec du logo cette fois genre
+Toi: Le projet c'est quoi
+Elle: Un site pour réserver des salles de la fac
+Toi: Avec un calendrier?
+Elle: Avec un calendrier oui
+Elle: Jsuis déjà terrifiée mdr
+
+Toi: Vous vous êtes réparti les tâches?
+Elle: Sarah a fait un tableau évidemment
+Toi: Évidemment
+Elle: Sarah fait la base de données
+Elle: Inès fait le back
+Elle: Et moi le front 🔥
+Toi: Le calendrier c'est qui
+Elle: Le calendrier c'est moi 💔
+Toi: Bon courage
+Elle: J'ai besoin de tout le courage du monde genre
+
+Elle: Tu sais faire un calendrier toi?
+Toi: Un peu
+Elle: Comment on fait
+Toi: Tu fais une grille de 7 colonnes
+Toi: Une par jour de la semaine
+Elle: Et les lignes?
+Toi: Une par semaine
+Elle: Avec grid?
+Toi: Avec grid c'est parfait
+Elle: Nan mais attends ça a l'air faisable
+Toi: Le dur c'est de savoir quel jour commence le mois
+Elle: Ah oui le premier jour
+Elle: Le mois commence pas toujours un lundi 🥀
+Toi: Il y a des fonctions pour ça en js
+Elle: Tu me sauves genre
+
+Toi: Ton calendrier avance?
+Elle: Il affiche les jours
+Elle: Mais février a 31 jours 💔
+Toi: Ptdr
+Elle: J'ai mis 31 pour tous les mois
+Toi: Il faut calculer le nombre de jours
+Elle: Je sais maintenant
+Elle: Février m'a trahie
+Toi: Février trahit tout le monde
+Elle: Février est le mois le plus traître genre mdr
+
+Elle: Inès a fini le back
+Toi: Déjà?
+Elle: En 2 jours
+Toi: Elle est rapide
+Elle: Elle est rapide en tout
+Elle: Les cartes, le code, la vie 🔥
+Toi: Et Sarah?
+Elle: Sarah a fait la base de données
+Elle: Avec un schéma en couleurs
+Toi: Évidemment en couleurs
+Elle: Avec une légende mdr
+Elle: Le schéma le plus beau de toute la fac genre
+
+Toi: Il vous reste combien de temps
+Elle: Une semaine
+Toi: Et toi tu en es où
+Elle: J'ai le calendrier qui marche
+Elle: Il manque juste la partie réservation
+Toi: C'est le plus important
+Elle: Je sais 🥀
+Elle: Mais le calendrier est beau
+Toi: Il est rose?
+Elle: Il est bleu
+Elle: Sarah a dit que le bleu fait plus sérieux
+Toi: Elle a gagné
+Elle: Elle gagne toujours genre mdr
+
+Elle: On a fait une réunion à la bu
+Toi: Et ça s'est passé comment
+Elle: Trop bien
+Elle: On a tout connecté
+Elle: Le front, le back et la base
+Toi: Et ça marche?
+Elle: Ça marche du premier coup 🔥
+Toi: Du premier coup?
+Elle: Inès a pleuré de joie
+Elle: Enfin presque
+Elle: Elle a dit "ok"
+Toi: Le ok d'Inès c'est des larmes de joie
+Elle: Exactement mdr
+
+Toi: Vous présentez quand?
+Elle: Vendredi
+Toi: Qui présente
+Elle: Tout le monde
+Elle: Chacune sa partie
+Toi: Pas de mec qui veut faire la présentation à 6 semaines
+Elle: Ptdr non
+Elle: Cette fois tout le monde a travaillé genre 🔥
+Toi: Ça change
+Elle: Ça change tout
+Elle: Je suis même pas stressée mdr
+
+Elle: La présentation est finie
+Toi: Alors?
+Elle: Le prof a adoré
+Elle: Il a réservé une salle en direct pour tester
+Toi: Et ça a marché?
+Elle: Ça a marché
+Elle: Et le calendrier s'est mis à jour tout seul 🔥
+Toi: Bravo
+Elle: Jsuis tellement fière de notre équipe genre
+Toi: Et février avait le bon nombre de jours?
+Elle: Février avait 28 jours
+Elle: J'ai vérifié 10 fois mdr
+
+Toi: Vous avez eu combien?
+Elle: 17 🔥
+Toi: 17?
+Elle: Toute l'équipe
+Elle: Et cette fois c'est mérité par tout le monde
+Toi: C'est la meilleure note
+Elle: C'est la meilleure note de groupe de ma vie genre
+Toi: Vous fêtez ça?
+Elle: Nouilles ce soir
+Elle: Avec Sarah et Inès
+Elle: Tu viens?
+Toi: Je viens
+Elle: C'est validé mdr
+
+Elle: Tu sais ce que j'ai appris avec ce projet
+Toi: Quoi
+Elle: Qu'un projet de groupe ça peut être bien
+Toi: Avec les bonnes personnes
+Elle: Avec les bonnes personnes oui
+Elle: Avant je pensais que c'était toujours l'enfer 💔
+Toi: À cause du mec du logo
+Elle: À cause du mec du logo genre
+Elle: Maintenant je sais que c'est possible 🔥
+Toi: Et le calendrier?
+Elle: Et je sais faire des calendriers mdr
+Elle: Je suis une experte en février
+
+Toi: Tu sais quoi
+Elle: Quoi
+Toi: Ton calendrier est mieux que le mien
+Elle: Ton calendrier du garage?
+Toi: Le mien affiche que des chiffres
+Elle: Le mien a des couleurs et des animations
+Toi: Tu peux m'aider?
+Elle: Je peux t'aider oui 🔥
+Elle: Mais tu me dois un curry
+Toi: Encore un curry
+Elle: Les curry c'est ma monnaie maintenant mdr

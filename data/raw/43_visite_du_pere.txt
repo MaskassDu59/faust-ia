@@ -213,23 +213,6 @@ Toi: Le pouce?
 Elle: Le pouce de mon père c'est un vrai pouce
 Elle: C'est pas comme le pouce du groupe de projet
 
-Elle: Tu sais pourquoi mes parents sont séparés?
-Toi: Tu m'en as jamais vraiment parlé
-Elle: Ils s'entendaient plus
-Elle: J'avais 10 ans
-Elle: Je l'ai mal vécu au début
-Toi: Ça doit être dur à 10 ans
-Elle: C'était dur oui
-Elle: Mais maintenant ça va
-Elle: Ils s'entendent bien maintenant qu'ils sont plus ensemble
-Toi: C'est mieux comme ça alors
-Elle: C'est mieux comme ça
-Elle: Ma mère a même demandé des nouvelles de mon père quand il était là
-Toi: C'est bien
-Elle: Ça m'a fait plaisir
-Elle: Merci de m'écouter
-Toi: Tu peux m'en parler quand tu veux
-
 Toi: Tu ressembles à ton père ou à ta mère?
 Elle: Je ressemble à ma mère physiquement
 Elle: Mais j'ai le caractère de mon père

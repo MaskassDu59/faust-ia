@@ -1,0 +1,138 @@
+Toi: J'ai besoin de toi
+Elle: Pour quoi
+Toi: Le css de mon projet de BTS
+Elle: Toi tu as besoin de moi en css
+Toi: Oui
+Elle: Nan mais attends c'est un renversement historique
+Toi: Ne te moque pas
+Elle: Je me moque pas
+Elle: Je savoure mdr 🔥
+
+Elle: C'est quoi le problème
+Toi: Mon tableau déborde de l'écran
+Elle: Sur téléphone?
+Toi: Sur téléphone
+Elle: Classique
+Toi: Tu dis classique maintenant?
+Elle: Je te le rends
+Elle: Tu me l'as dit pendant des mois genre
+Toi: C'est mérité
+Elle: C'est la vengeance du classique mdr
+
+Elle: Montre ton code
+Toi: Voilà
+Elle: Ton tableau a 8 colonnes
+Toi: Il faut toutes les infos
+Elle: 8 colonnes sur un téléphone c'est impossible
+Toi: Je fais quoi
+Elle: Tu mets un overflow
+Elle: Pour pouvoir glisser sur le côté
+Toi: Ça marche?
+Elle: Ça marche et c'est propre 🔥
+
+Toi: Ça marche
+Elle: Je sais
+Toi: Merci
+Elle: Il y a autre chose?
+Toi: Mes boutons sont moches
+Elle: Montre
+Toi: Voilà
+Elle: Ils sont gris
+Elle: Avec des bords carrés
+Elle: Et un texte en Times New Roman 💔
+Toi: C'est la police par défaut
+Elle: C'est la police de la tristesse
+
+Elle: Je vais t'arranger tes boutons
+Toi: Pas en rose
+Elle: Pas en rose
+Toi: Promis?
+Elle: Promis
+Elle: Bleu doux
+Elle: Comme ton site
+Toi: La pluie douce
+Elle: La pluie douce en bouton genre
+Toi: Avec des bords arrondis?
+Elle: Avec des bords arrondis et une ombre légère 🔥
+
+Toi: Mes boutons sont beaux maintenant
+Elle: Je sais
+Elle: Change aussi la police
+Toi: Pour laquelle
+Elle: Une police sans serif
+Elle: Simple et lisible
+Toi: Pourquoi c'est mieux
+Elle: Sur écran c'est plus facile à lire
+Elle: Et ça a l'air moderne genre
+Toi: Tu sais plein de trucs
+Elle: Je sais plein de trucs inutiles qui sont utiles mdr
+
+Toi: Mon prof va voir que c'est pas moi
+Elle: Pourquoi
+Toi: C'est trop beau
+Elle: Ptdr
+Elle: Tu diras que tu as eu une consultante
+Toi: Une consultante?
+Elle: Une consultante en design
+Elle: Payée en nouilles 🔥
+Toi: C'est honnête
+Elle: C'est très honnête
+
+Elle: Il y a un truc que je comprends pas
+Toi: Quoi
+Elle: Ton back est parfait
+Elle: Ton front est triste
+Toi: Je m'intéresse plus au back
+Elle: Mais le front c'est ce que les gens voient
+Toi: C'est vrai
+Elle: Ton code est un gâteau délicieux dans une boîte en carton mdr
+Toi: C'est une image bizarre
+Elle: C'est une image vraie 💔
+
+Toi: Tu peux m'apprendre les bases
+Elle: Du design?
+Toi: Les trucs simples
+Elle: Règle 1, pas plus de 3 couleurs
+Elle: Règle 2, de l'espace entre les éléments
+Elle: Règle 3, une seule police
+Toi: C'est tout?
+Elle: Avec ces 3 règles ton site devient joli genre
+Toi: Et toi tu respectes les 3 règles?
+Elle: J'ai 6 roses mdr
+Toi: Donc non
+Elle: Je connais les règles, je les respecte pas 🔥
+
+Toi: Mon prof a vu le projet
+Elle: Alors?
+Toi: Il a dit que l'interface était soignée
+Elle: Soignée 🔥
+Toi: C'est la première fois qu'il dit ça
+Elle: Grâce à la consultante
+Toi: Je lui ai parlé de toi
+Elle: Nan mais attends tu lui as dit?
+Toi: J'ai dit qu'une amie en licence m'avait conseillé
+Elle: Jsuis une consultante officielle
+
+Elle: Je peux te demander un truc en échange
+Toi: Vas-y
+Elle: Tu m'expliques les sessions en php
+Toi: Pour ton projet?
+Elle: Pour comprendre comment marchent les connexions
+Toi: C'est simple
+Elle: Tu dis toujours que c'est simple genre
+Toi: Et c'est toujours simple
+Elle: C'est simple pour toi 💔
+Toi: Je t'explique avec des peluches
+Elle: Avec des peluches ça va aller mdr
+
+Toi: Une session c'est comme un bracelet de festival
+Elle: Un bracelet?
+Toi: Tu montres ton billet à l'entrée
+Toi: On te donne un bracelet
+Toi: Après tu montres juste le bracelet
+Elle: Nan mais attends
+Elle: Donc le serveur me reconnaît grâce au bracelet
+Toi: Voilà
+Elle: C'est mieux que des peluches 🔥
+Toi: Pour une fois
+Elle: Pour une fois les peluches perdent genre

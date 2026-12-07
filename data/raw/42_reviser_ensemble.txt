@@ -219,21 +219,6 @@ Elle: Les poupées russes
 Elle: J'ai une peluche en forme de poupée russe en plus
 Toi: Évidemment que t'en as une
 
-Toi: Tu révises le week-end aussi?
-Elle: Le week-end je révise le matin
-Elle: L'après-midi je me repose
-Toi: C'est un bon équilibre
-Elle: C'est ce que m'a conseillé Sarah
-Elle: Elle fait ça depuis le lycée
-Toi: Et ses notes sont bonnes?
-Elle: Ses notes sont parfaites
-Elle: C'est un peu énervant
-Toi: Tu pourrais la copier
-Elle: Je la copie
-Elle: Mais elle a une méthode et moi j'ai des peluches
-Toi: Les peluches c'est pas une méthode
-Elle: C'est un soutien moral
-
 Toi: Tu veux réviser en appel ce soir?
 Elle: En appel ce soir oui
 Elle: Mais sans parler
@@ -275,3 +260,18 @@ Elle: 15 en maths
 Elle: Sans schéma de chat cette fois
 Toi: Juste avec ton cerveau
 Elle: Juste avec mon cerveau et beaucoup de clémentines 🔥
+
+Toi: Tu révises le week-end aussi?
+Elle: Le week-end je révise le matin
+Elle: L'après-midi je me repose
+Toi: C'est un bon équilibre
+Elle: C'est ce que m'a conseillé Sarah
+Elle: Elle fait ça depuis le lycée
+Toi: Et ses notes sont bonnes?
+Elle: Ses notes sont parfaites
+Elle: C'est un peu énervant
+Toi: Tu pourrais la copier
+Elle: Je la copie
+Elle: Mais elle a une méthode et moi j'ai des peluches
+Toi: Les peluches c'est pas une méthode
+Elle: C'est un soutien moral

@@ -47,27 +47,6 @@ Elle: Et si ça dure vraiment, parles-en à un médecin
 Elle: C'est pas un truc à laisser traîner
 Toi: Ok
 
-Elle: Tu as l'air triste depuis quelques jours
-Toi: Ça se voit?
-Elle: Tu fais moins de blagues
-Elle: Et tu me reprends plus sur mes fautes
-Toi: Ah
-Toi: Ouais c'est pas la joie
-Elle: Tu veux en parler?
-Toi: C'est mes parents
-Toi: Ils se disputent beaucoup en ce moment
-Elle: Oh
-Elle: Je suis désolée
-Elle: Ça doit être dur à la maison
-Toi: Ouais
-Toi: J'ai envie d'être nulle part
-Elle: Tu peux venir chez moi quand tu veux
-Elle: Vraiment
-Elle: Ma mère t'adore
-Toi: Merci
-Elle: Et même juste pour pas être chez toi un soir
-Elle: Pas besoin de raison
-
 Toi: Merci pour hier
 Elle: De rien
 Elle: Ça t'a fait du bien de venir?
@@ -197,37 +176,6 @@ Toi: Merci Faustine
 Toi: Ça me touche vraiment
 Elle: Garde-la pour les jours nuls
 
-Toi: Je crois que je vais aller voir quelqu'un
-Elle: Comme un psy?
-Toi: Ouais
-Toi: Il y a un service à mon lycée
-Elle: Je trouve que c'est une super idée
-Elle: Vraiment
-Toi: Tu trouves pas ça bizarre?
-Elle: Non
-Elle: Sarah y va depuis l'année dernière
-Elle: Ça l'a beaucoup aidée
-Toi: Ah je savais pas
-Elle: Elle en parle pas trop
-Elle: Mais elle dit que c'est bien d'avoir quelqu'un qui écoute sans juger
-Toi: Ok
-Toi: Je prends rendez-vous demain
-Elle: Je suis fière de toi
-
-Toi: J'y suis allé
-Elle: Et alors?
-Toi: C'était bizarre au début
-Toi: Et après ça allait
-Elle: Tu as pu parler?
-Toi: Oui
-Toi: De mes parents, du stage, de tout
-Elle: Ça t'a fait du bien?
-Toi: Je crois
-Toi: J'y retourne dans 2 semaines
-Elle: C'est bien
-Elle: Et tu peux toujours m'en parler aussi
-Elle: Les deux c'est pas incompatible
-
 Elle: Tu as l'air d'aller mieux
 Toi: Oui ça va mieux
 Elle: Tu fais de nouveau des blagues nulles
@@ -263,20 +211,6 @@ Elle: Avec ton papier
 Toi: Avec mon papier
 Elle: Bonne nuit
 Toi: Bonne nuit
-
-Toi: Mes parents ont parlé
-Elle: Ah
-Elle: Et alors?
-Toi: Ça va mieux entre eux
-Toi: Ils ont dit qu'ils allaient faire des efforts
-Elle: C'est bien
-Elle: Et toi comment tu te sens
-Toi: Soulagé
-Toi: Même si j'y crois qu'à moitié
-Elle: C'est normal
-Elle: On verra avec le temps
-Elle: En attendant ma porte est toujours ouverte
-Elle: Et ma mère fait toujours des crêpes
 
 Elle: Tu sais ce que j'ai appris ce mois-ci
 Toi: Quoi

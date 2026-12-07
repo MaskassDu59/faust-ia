@@ -16,26 +16,6 @@ Toi: Voilà
 Elle: C'est une belle réponse
 Elle: Pour minuit 🔥
 
-Toi: Toi aussi tu dors pas?
-Elle: Moi aussi je dors pas
-Toi: À quoi tu penses?
-Elle: Je pense à ce qu'on fera dans 10 ans
-Toi: Dans 10 ans tu auras 29 ans
-Elle: 29 ans c'est vieux
-Toi: C'est pas vieux
-Elle: C'est presque 30
-Toi: Et à 29 ans tu feras quoi?
-Elle: J'aurai un appartement avec une pièce pour les peluches
-Elle: Un travail dans une agence avec un chien
-Elle: Et je serai allée au Japon au moins deux fois
-Toi: C'est un bon plan
-Elle: Et toi?
-Toi: Moi je serai développeur senior
-Toi: Avec un bureau près de la fenêtre
-Elle: La fenêtre
-Elle: Tu y tiens toujours
-Toi: J'y tiens toujours
-
 Elle: Question bizarre
 Toi: Vas-y
 Elle: Si tu pouvais parler à toi-même il y a 5 ans
@@ -164,7 +144,7 @@ Elle: Tu es heureux?
 Toi: Maintenant?
 Elle: En ce moment dans ta vie
 Toi: Oui je crois
-Toi: J'ai un travail qui me plaît
+Toi: J'ai des études qui me plaisent
 Toi: Des amis
 Toi: Un projet de voyage
 Elle: Et des sushis bûches
@@ -190,28 +170,6 @@ Elle: Pieuvre Victoire a 3 cœurs
 Elle: Elle peut aimer trois fois plus
 Toi: C'est la meilleure info de la nuit
 Elle: Maintenant je peux dormir 🔥
-
-Elle: Pourquoi tu m'écris à 1h?
-Toi: J'arrive pas à dormir
-Elle: Toi?
-Toi: Moi oui
-Elle: Qu'est-ce qui se passe?
-Toi: Je pense au contrat
-Toi: C'est une grosse décision
-Elle: Tu as peur de te tromper?
-Toi: Un peu
-Elle: Tu te sens bien là-bas?
-Toi: Oui
-Elle: Les gens sont gentils?
-Toi: Oui
-Elle: Tu apprends des choses?
-Toi: Oui
-Elle: Alors tu te trompes pas
-Elle: Et si un jour ça change, tu pourras changer aussi
-Toi: C'est vrai
-Toi: Merci
-Elle: De rien
-Elle: Maintenant dors, le réveil à l'envers c'est pour toi aussi
 
 Toi: Tu crois qu'on pense trop?
 Elle: Je crois qu'on pense trop la nuit

@@ -11,16 +11,6 @@ Toi: Avec un bureau plein de peluches
 Elle: C'est exactement mon rêve
 Elle: Tu me connais trop bien
 
-Toi: Tu veux faire quoi après ta licence
-Elle: Je pense une licence pro web
-Elle: Ou peut-être un master si j'ai le courage
-Toi: Le courage des maths?
-Elle: Le courage des maths oui
-Elle: C'est le seul obstacle entre moi et un master
-Toi: Tu les as validées ce semestre
-Elle: Grâce au schéma du chat
-Elle: Je peux pas compter sur un chat toute ma vie
-
 Elle: J'ai une idée de projet
 Toi: Encore?
 Elle: Oui mais celle-là est bien
@@ -60,32 +50,6 @@ Elle: Donc grandir c'est pareil mais avec des factures
 Toi: En gros
 Elle: Bon ça va alors
 
-Toi: Je pense à prendre un appart l'année prochaine
-Elle: Tout seul?
-Toi: Peut-être en coloc
-Elle: Avec qui
-Toi: Jsp encore
-Elle: Je te préviens je suis une coloc horrible
-Toi: Je t'ai pas proposé
-Elle: Je sais
-Elle: Je te préviens au cas où
-Toi: Pourquoi horrible
-Elle: Je laisse traîner des peluches et je mange les parts des autres
-Toi: Tu manges déjà mes parts
-Elle: Donc tu es entraîné
-
-Elle: Tu sais ce que je veux faire avant mes 20 ans
-Toi: Quoi
-Elle: Aller au Japon
-Toi: Ah ouais
-Elle: Voir les magasins de mangas, manger des vrais ramens
-Elle: Et acheter une peluche là-bas
-Toi: Évidemment
-Elle: Une peluche internationale
-Toi: Monsieur Tofu viendra?
-Elle: Monsieur Tofu a son passeport imaginaire
-Elle: Il est prêt depuis longtemps
-
 Toi: Je mets de côté pour l'été
 Elle: Pour les vacances à la mer?
 Toi: Oui
@@ -110,23 +74,6 @@ Toi: Tu allumes la lumière, tu guides les bateaux, tu répares les tempêtes
 Elle: Je jouerais
 Elle: Si le gardien du phare a un chat
 
-Toi: Je me pose des questions sur après le BTS
-Elle: Quel genre de questions
-Toi: Licence pro ou travailler direct
-Elle: Tu veux quoi toi
-Toi: Je sais pas
-Toi: Travailler ça me tente
-Toi: Mais j'ai peur de regretter de pas avoir continué
-Elle: Tu peux toujours reprendre plus tard
-Elle: Plein de gens font ça
-Toi: C'est vrai
-Elle: Et ton maître de stage il dit quoi
-Toi: Qu'il me prendrait bien en alternance
-Elle: En alternance tu fais les deux
-Toi: Ah ouais
-Toi: J'avais pas pensé à ça comme ça
-Elle: Tu vois, la fac sauve encore le BTS 🔥
-
 Elle: Tu crois qu'on aura des enfants un jour
 Toi: Qui ça on
 Elle: Pas nous deux
@@ -146,16 +93,6 @@ Toi: Avec Noah qui gagne encore tous les jeux
 Elle: Noah aura 35 ans et il fera encore sa danse de victoire
 Toi: Ptdr
 Elle: Certaines choses changent jamais
-
-Elle: J'ai mis à jour mon CV
-Toi: Ah ouais
-Elle: J'ai ajouté le petit job freelance
-Elle: Et la médiathèque
-Toi: Et ton site?
-Elle: Le lien est en haut
-Toi: Avec la page secrète?
-Elle: La page secrète reste secrète
-Elle: C'est un test de curiosité pour les recruteurs
 
 Toi: C'est quoi ton plus grand rêve
 Elle: Honnêtement?
@@ -225,3 +162,13 @@ Toi: Paprika?
 Elle: Tu sais très bien la réponse
 Toi: Nature alors
 Elle: C'est validé
+
+Elle: J'ai mis à jour mon CV
+Toi: Ah ouais
+Elle: J'ai ajouté le petit job freelance
+Elle: Et la médiathèque
+Toi: Et ton site?
+Elle: Le lien est en haut
+Toi: Avec la page secrète?
+Elle: La page secrète reste secrète
+Elle: C'est un test de curiosité pour les recruteurs

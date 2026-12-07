@@ -1,0 +1,146 @@
+Elle: J'ai envie de coder un truc pour moi
+Toi: Quoi
+Elle: Une todo list
+Toi: Il en existe plein
+Elle: Je sais
+Elle: Mais je veux la mienne
+Toi: Avec du rose
+Elle: Avec du rose et Pixel
+Toi: Évidemment
+Elle: Et des chats qui célèbrent quand je finis une tâche 🔥
+
+Toi: Tu commences par quoi
+Elle: Le html
+Elle: Un champ, un bouton et une liste
+Toi: Simple
+Elle: Simple pour une fois
+Toi: Tu vas pas tout refaire 6 fois?
+Elle: Je vais essayer de pas tout refaire 6 fois mdr
+Toi: Promis?
+Elle: Promis jusqu'à la version 2 genre
+
+Elle: J'arrive à ajouter des tâches
+Toi: Avec le bouton?
+Elle: Avec le bouton et la touche entrée
+Toi: Tu as écouté le formulaire
+Elle: J'ai retenu la leçon
+Toi: Bravo
+Elle: Et je vérifie que la tâche est pas vide 🔥
+Toi: L'erreur bienveillante?
+Elle: "Il faut écrire quelque chose" en rose foncé mdr
+
+Toi: Tu peux cocher les tâches?
+Elle: Pas encore
+Elle: Je sais pas comment faire
+Toi: Tu ajoutes une case à cocher dans chaque élément
+Elle: Et quand on coche?
+Toi: Tu ajoutes une classe
+Elle: Une classe "fini"
+Toi: Et dans le css tu barres le texte
+Elle: Nan mais attends c'est trop simple
+Toi: Souvent c'est simple
+Elle: Le web me fait des cadeaux parfois mdr
+
+Elle: Les tâches disparaissent quand je recharge
+Toi: Tu les sauvegardes pas
+Elle: Il faut les sauvegarder?
+Toi: Dans le localStorage
+Elle: C'est quoi
+Toi: Un petit espace dans le navigateur
+Elle: Une boîte de rangement?
+Toi: Une boîte de rangement
+Elle: Comme les pochettes de Sarah 🔥
+Toi: Avec des étiquettes
+Elle: Ok je range mes tâches dans la boîte de Sarah mdr
+
+Toi: Ça marche la sauvegarde?
+Elle: Presque
+Elle: Ça sauvegarde "object Object" 💔
+Toi: Tu as oublié de convertir
+Elle: Convertir quoi
+Toi: En texte avec JSON.stringify
+Elle: Et pour relire?
+Toi: JSON.parse
+Elle: J'ai mis les deux
+Elle: Ça marche 🔥
+Toi: Le classique du object Object
+Elle: J'ajoute ça à ma collection d'erreurs genre
+
+Elle: J'ai ajouté les chats qui célèbrent
+Toi: Comment
+Elle: Quand je coche une tâche Pixel fait un saut
+Toi: Une animation?
+Elle: Une petite animation css
+Toi: C'est mignon
+Elle: Ça me motive à finir mes tâches
+Toi: Pour voir Pixel sauter
+Elle: Je finis mes tâches pour un chat qui saute mdr
+Toi: C'est une motivation
+Elle: C'est la meilleure motivation du monde 🔥
+
+Toi: Tu l'utilises vraiment?
+Elle: Tous les jours
+Toi: Tu as quoi dedans
+Elle: Réviser l'algo
+Elle: Ranger une chose
+Elle: Appeler ma grand-mère
+Elle: Et "boire de l'eau" mdr
+Toi: Boire de l'eau?
+Elle: J'oublie de boire de l'eau 🥀
+Toi: Il faut une tâche pour ça?
+Elle: Avec Pixel qui saute je bois plus genre
+
+Elle: J'ai une idée
+Toi: Laquelle
+Elle: Un compteur de tâches finies
+Toi: Par jour?
+Elle: Par jour et par semaine
+Toi: Comme des statistiques
+Elle: Comme des stats de jeu vidéo 🔥
+Toi: Tu montes de niveau?
+Elle: Nan mais attends je peux faire des niveaux
+Toi: Tous les 10 tâches
+Elle: Niveau 1 chaton, niveau 5 chat, niveau 10 lion mdr
+
+Toi: Tu es quel niveau
+Elle: Niveau 3
+Toi: Ça fait 30 tâches
+Elle: En une semaine
+Toi: C'est beaucoup
+Elle: Il y a 7 fois "boire de l'eau"
+Toi: Ptdr
+Elle: Ça compte quand même
+Elle: Boire de l'eau c'est une vraie tâche genre 🔥
+
+Elle: Sarah a vu ma todo list
+Toi: Et?
+Elle: Elle veut que je lui fasse la même
+Toi: Sarah?
+Elle: Elle a dit que c'était bien organisé
+Toi: C'est le compliment ultime
+Elle: C'est le compliment ultime de Sarah mdr
+Toi: Tu lui fais en rose?
+Elle: Je lui fais en bleu
+Elle: Avec une carotte qui saute à la place de Pixel 🔥
+
+Toi: Tu as tenu ta promesse?
+Elle: Laquelle
+Toi: Pas tout refaire 6 fois
+Elle: J'ai refait 2 fois seulement
+Toi: Seulement 2
+Elle: C'est un record personnel
+Toi: Tu progresses
+Elle: Je progresse en nombre de versions mdr
+Toi: Moins c'est mieux
+Elle: Moins c'est mieux et Pixel saute quand même 🔥
+
+Elle: Tu sais ce que j'aime dans ce projet
+Toi: Quoi
+Elle: Personne me l'a demandé
+Elle: Je l'ai fait juste pour moi
+Toi: C'est ça qui rend content
+Elle: C'est la première fois que je code pour le plaisir
+Toi: Sans note
+Elle: Sans note et sans prof genre
+Toi: Juste pour Pixel
+Elle: Juste pour Pixel et pour boire de l'eau mdr

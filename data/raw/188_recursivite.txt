@@ -1,0 +1,132 @@
+Elle: La récursivité
+Toi: Ah
+Elle: Une fonction qui s'appelle elle-même 🥀
+Toi: C'est ça
+Elle: Pk elle s'appelle elle-même
+Elle: Elle a pas d'amis?
+Toi: Ptdr
+Toi: Elle découpe un problème en plus petit
+Elle: Et elle se rappelle pour le petit problème
+Toi: Voilà
+
+Toi: Tu connais les poupées russes?
+Elle: Celles qui s'emboîtent
+Toi: Pour trouver la plus petite tu ouvres une poupée
+Toi: Puis la suivante
+Toi: Jusqu'à la plus petite
+Elle: Et la plus petite c'est la fin
+Toi: C'est le cas de base
+Elle: Nan mais attends la récursivité c'est des poupées russes 🔥
+Toi: Exactement
+Elle: Le prof aurait dû apporter des poupées
+
+Elle: J'ai écrit une fonction factorielle
+Toi: Elle marche?
+Elle: Elle plante
+Toi: Quelle erreur
+Elle: Maximum call stack exceeded 💔
+Toi: Tu as oublié le cas de base
+Elle: La plus petite poupée?
+Toi: Ta fonction ouvre des poupées à l'infini
+Elle: Ma fonction cherche une poupée qui existe pas mdr
+Toi: Il faut lui dire quand s'arrêter
+
+Elle: J'ai ajouté le cas de base
+Toi: Si n égal 1 tu renvoies 1
+Elle: C'est ce que j'ai fait
+Elle: Et ça marche 🔥
+Toi: Factorielle de 5?
+Elle: 120
+Toi: Bravo
+Elle: 5 poupées qui se multiplient
+Toi: C'est pas tout à fait ça
+Elle: Dans ma tête c'est ça genre
+
+Toi: Tu sais où on utilise la récursivité
+Elle: Pour les factorielles
+Toi: Et pour les arbres
+Elle: Les arbres à chats?
+Toi: Pour parcourir un arbre
+Toi: Tu visites un nœud puis ses enfants
+Elle: Et les enfants de ses enfants
+Toi: Voilà
+Elle: Les arbres sont des poupées russes avec des branches 🔥
+Toi: C'est une image bizarre
+Elle: C'est une image parfaite
+
+Elle: Le prof a montré les dossiers
+Toi: Les dossiers de l'ordi?
+Elle: Pour compter tous les fichiers dans un dossier
+Elle: Avec les sous-dossiers
+Toi: C'est récursif
+Elle: Mon bureau d'ordi avant le rangement
+Elle: Ça aurait fait exploser la fonction mdr
+Toi: 214 fichiers c'est rien pour une fonction
+Elle: Mais mes dossiers "vraiment final" auraient tout cassé
+
+Toi: Tu connais la blague de la récursivité?
+Elle: Non
+Toi: Pour comprendre la récursivité
+Toi: Il faut d'abord comprendre la récursivité
+Elle: Quoi
+Elle: Attends
+Elle: Ah 💔
+Toi: Ptdr
+Elle: Ta blague est elle-même récursive
+Elle: C'est la blague la plus nulle et la plus intelligente genre
+
+Elle: Il y a Fibonacci aussi
+Toi: La suite
+Elle: 1, 1, 2, 3, 5, 8
+Toi: Chaque nombre c'est la somme des deux précédents
+Elle: Et en récursif c'est super lent
+Toi: Pourquoi
+Elle: Il recalcule tout plein de fois
+Toi: Tu as compris toute seule?
+Elle: J'ai mis 100 et mon ordi a chauffé 🥀
+Toi: Ptdr
+Elle: Mon ordi calcule encore je crois
+
+Toi: Il faut garder les résultats en mémoire
+Elle: Comme un carnet?
+Toi: Comme un carnet
+Toi: Si tu as déjà calculé tu regardes dans le carnet
+Elle: Au lieu de recalculer
+Toi: Ça s'appelle la mémoïsation
+Elle: Un mot compliqué pour "noter dans un carnet"
+Toi: C'est ça
+Elle: Je vais utiliser le carnet rose de Sarah 🔥
+
+Elle: Fibonacci de 100 avec le carnet
+Toi: Alors?
+Elle: Instantané
+Toi: Tu vois
+Elle: Avant mon ordi chauffait
+Elle: Maintenant il rigole
+Toi: La différence est énorme
+Elle: Le carnet a sauvé mon ordi
+Toi: Comme les commits
+Elle: La mémoire sauve tout dans l'informatique genre
+
+Toi: Tu aimes la récursivité maintenant
+Elle: Je la respecte
+Toi: Tu la respectes?
+Elle: Elle est belle quand elle marche
+Elle: Et terrifiante quand elle oublie le cas de base 💔
+Toi: Comme tout
+Elle: Comme tout dans la vie
+Elle: Il faut toujours savoir quand s'arrêter mdr
+Toi: C'est philosophique
+Elle: La récursivité m'apprend la vie 🔥
+
+Elle: J'ai dessiné un truc
+Toi: Quoi
+Elle: Un chat qui regarde un écran
+Elle: Sur l'écran il y a le même chat qui regarde un écran
+Toi: À l'infini?
+Elle: J'ai arrêté au 5e chat
+Toi: Le cas de base
+Elle: Le cas de base du dessin
+Elle: Sinon j'aurais dessiné toute ma vie genre
+Toi: Un chat récursif
+Elle: Mon chef d'œuvre récursif 🔥

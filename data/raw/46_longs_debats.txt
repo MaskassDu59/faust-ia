@@ -101,22 +101,6 @@ Elle: Alors elle pourrait écrire un manga sur moi
 Toi: Le manga des points-virgules
 Elle: Une tragédie en 12 tomes
 
-Toi: Tu préfères les personnages forts ou les personnages faibles qui deviennent forts?
-Elle: Les personnages faibles qui deviennent forts
-Elle: Évidemment
-Toi: Pourquoi évidemment
-Elle: Parce qu'on se reconnaît en eux
-Elle: Personne commence fort dans la vie
-Toi: C'est vrai
-Elle: Moi je savais même pas centrer un div
-Elle: Et maintenant j'aide des L3
-Toi: Tu es un personnage d'entraînement
-Elle: Je suis en plein arc d'entraînement oui
-Toi: Et c'est quoi ton pouvoir final
-Elle: Mon pouvoir final c'est le css parfait
-Toi: Personne a jamais atteint ce pouvoir
-Elle: Je serai la première
-
 Elle: Tu crois que c'est mieux de travailler seul ou en équipe?
 Toi: Ça dépend du projet
 Elle: Réponds vraiment
@@ -230,21 +214,6 @@ Toi: C'est profond ça
 Elle: C'est ce que j'ai appris avec le carré rose
 Toi: Le carré rose qu'on a jamais fini
 Elle: Voilà, j'ai rien appris avec lui
-
-Elle: Tu crois que dans 20 ans on regardera encore des animes?
-Toi: Moi oui
-Elle: Même à 40 ans?
-Toi: Même à 40 ans
-Toi: Pourquoi pas
-Elle: Mon père dit que c'est pour les jeunes
-Toi: Ton père regarde des dessins animés avec un lion
-Elle: C'est vrai
-Elle: Il pleure devant
-Toi: Donc on regarde ce qu'on veut à tout âge
-Elle: Exactement
-Elle: À 80 ans je regarderai des animes avec Monsieur Tofu
-Toi: Monsieur Tofu aura 70 ans
-Elle: Il sera très vieux et très doux
 
 Toi: On a eu une vraie discussion là
 Elle: Une vraie discussion oui

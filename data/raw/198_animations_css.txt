@@ -1,0 +1,135 @@
+Elle: J'ai découvert les keyframes
+Toi: Les animations css?
+Elle: On peut faire bouger n'importe quoi 🔥
+Toi: Tu fais bouger quoi
+Elle: Pixel
+Toi: Il saute déjà
+Elle: Maintenant il fait des roulades
+Toi: Des roulades?
+Elle: Il tourne sur lui-même genre
+Toi: Pixel devient gymnaste
+Elle: Pixel s'entraîne pour les jeux olympiques des chats mdr
+
+Toi: Comment ça marche
+Elle: Tu décris des étapes
+Elle: À 0% il est là
+Elle: À 50% il est en l'air
+Elle: À 100% il retombe
+Toi: Comme des images d'un dessin animé
+Elle: Nan mais attends c'est exactement ça
+Elle: Je fais du dessin animé avec du css 🔥
+Toi: Ton rêve
+Elle: Mes deux passions dans un seul fichier
+
+Elle: Pixel tourne trop vite
+Toi: Change la durée
+Elle: J'avais mis 0,1 seconde
+Toi: C'est très rapide
+Elle: Il tourne comme une toupie 💔
+Toi: Ptdr
+Elle: On voit plus que du flou
+Toi: Mets 1 seconde
+Elle: Maintenant il fait une roulade élégante genre
+
+Toi: Tu peux changer la courbe aussi
+Elle: La courbe?
+Toi: L'animation peut accélérer ou ralentir
+Elle: Comme un vrai mouvement?
+Toi: Un chat qui saute ralentit en haut
+Elle: Et accélère en retombant
+Toi: Voilà
+Elle: Le css connaît la physique des chats mdr
+
+Elle: J'ai fait tomber des feuilles
+Toi: Pour le site de la forêt?
+Elle: Pour le site inspiré du film
+Elle: 20 feuilles qui tombent
+Toi: Toutes pareilles?
+Elle: Avec des vitesses différentes
+Elle: Et des tailles différentes 🔥
+Toi: Ça doit être beau
+Elle: C'est trop beau
+Elle: On dirait l'automne dans mon navigateur genre
+
+Toi: Ton ordi tient?
+Elle: Il chauffe un peu
+Toi: 20 animations c'est beaucoup
+Elle: J'avais mis 200 feuilles au début 🥀
+Toi: 200?
+Elle: Mon ordi a soufflé comme un aspirateur
+Toi: Ptdr
+Elle: J'ai réduit à 20
+Elle: Il respire maintenant mdr
+
+Toi: Utilise transform pour animer
+Elle: Pk
+Toi: C'est plus léger pour le navigateur
+Elle: Plutôt que changer la position?
+Toi: Transform c'est optimisé
+Elle: Nan mais attends il y a des façons rapides et lentes de bouger
+Toi: Oui
+Elle: Même le css a des chemins plus courts 🔥
+Toi: Comme les raccourcis clavier
+Elle: Tout a des raccourcis dans l'informatique genre
+
+Elle: J'ai ajouté un chat qui marche
+Toi: Sur le site de la forêt?
+Elle: En bas de l'écran
+Elle: Il traverse de gauche à droite
+Toi: Et après?
+Elle: Il revient de droite à gauche
+Elle: Pour toujours mdr
+Toi: Il se promène
+Elle: Il fait sa promenade éternelle 🔥
+
+Toi: Tu peux le faire s'arrêter au milieu
+Elle: Pour quoi faire
+Toi: Pour qu'il regarde l'écran
+Elle: Nan mais attends c'est une idée géniale
+Elle: Il s'arrête, il regarde l'utilisateur
+Elle: Et il repart genre
+Toi: Comme Brioche
+Elle: Comme Brioche qui me juge avant de faire tomber un verre mdr
+
+Elle: Le chat s'arrête et regarde
+Toi: C'est réussi?
+Elle: C'est trop réussi
+Elle: Ma mère a eu peur 🥀
+Toi: Peur?
+Elle: Elle a dit "il me regarde"
+Toi: Ptdr
+Elle: Mon chat css est trop réaliste
+Toi: C'est un compliment
+Elle: C'est le plus grand compliment pour un chat en code 🔥
+
+Toi: Il y a un truc important
+Elle: Quoi
+Toi: Certaines personnes supportent pas les animations
+Elle: Comment ça
+Toi: Ça peut donner mal à la tête
+Elle: Je savais pas 💔
+Toi: Il y a une media query pour réduire les animations
+Elle: Pour les gens qui l'ont demandé dans leur système?
+Toi: Voilà
+Elle: Je l'ajoute
+Elle: Pour eux les feuilles tombent pas genre
+
+Elle: J'ai ajouté la media query
+Toi: Bravo
+Elle: Les feuilles restent immobiles
+Elle: Et le chat dort au lieu de marcher
+Toi: Un chat qui dort
+Elle: La version calme c'est un chat qui dort
+Toi: C'est parfait
+Elle: C'est le chat de la boulangerie en css mdr 🔥
+
+Toi: Ton site est fini?
+Elle: Presque
+Elle: Il manque de la musique
+Toi: Pas de musique automatique
+Elle: Pk
+Toi: Personne aime la musique qui démarre toute seule
+Elle: C'est vrai
+Elle: Moi aussi je déteste ça genre
+Toi: Un bouton pour la lancer
+Elle: Un bouton avec un chat qui joue du piano 🔥

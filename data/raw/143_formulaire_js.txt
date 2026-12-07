@@ -1,0 +1,139 @@
+Elle: Je dois faire un formulaire de contact
+Toi: En js?
+Elle: En html et js
+Elle: Avec vérification des champs
+Toi: Vérifier l'email par exemple
+Elle: Vérifier l'email et que les champs sont pas vides
+Toi: Ça va
+Elle: Ça va pour toi mdr
+Elle: Moi je sais pas par où commencer 🥀
+
+Toi: Commence par le html
+Elle: Les champs?
+Toi: Nom, email et message
+Elle: Et un bouton envoyer
+Toi: Et un bouton envoyer
+Elle: Le bouton je sais faire
+Elle: C'est mon spécialité genre
+Toi: Ma spécialité
+Elle: Ma spécialité oui
+Elle: Je suis fatiguée mais pas pour les boutons 🔥
+
+Elle: J'ai fait le html
+Toi: Montre
+Elle: Il y a les 3 champs et le bouton
+Toi: Tu as mis des labels?
+Elle: Des quoi
+Toi: Les petits textes au-dessus des champs
+Elle: J'ai mis des placeholders
+Toi: Ce sont pas des labels
+Elle: Nan mais attends c'est pas pareil?
+Toi: Le placeholder disparaît quand on écrit
+Elle: Ah donc on oublie ce qu'on remplit
+Elle: C'est pour ça que je me perds dans les formulaires
+
+Toi: Maintenant le js
+Elle: J'écoute le bouton?
+Toi: Tu écoutes l'envoi du formulaire
+Elle: Pas le clic?
+Toi: L'envoi c'est mieux
+Toi: Ça marche aussi avec la touche entrée
+Elle: Ah c'est malin
+Elle: Le formulaire écoute tout genre
+Toi: Et tu bloques l'envoi si un champ est vide
+Elle: Avec preventDefault
+Toi: Avec preventDefault
+Elle: Je connais ce mot 🔥
+
+Elle: Comment je vérifie l'email
+Toi: Tu regardes s'il y a un arobase
+Elle: C'est tout?
+Toi: Et un point après
+Elle: Juste ça?
+Toi: Pour un exercice oui
+Elle: Et pour un vrai site?
+Toi: Le html peut vérifier tout seul avec type email
+Elle: Nan mais attends le html fait le travail à ma place
+Toi: Une partie
+Elle: Le html est mon meilleur ami genre
+
+Toi: Ça marche?
+Elle: Ça marche à moitié
+Toi: Qu'est-ce qui marche pas
+Elle: Le message d'erreur s'affiche
+Elle: Même quand tout est rempli 💔
+Toi: Tu vérifies comment
+Elle: Si le nom égal vide
+Toi: Tu as mis un seul égal?
+Elle: Euh
+Elle: Oui
+Toi: Un seul égal c'est une affectation
+Elle: Je remplis le nom avec du vide au lieu de vérifier
+
+Elle: J'ai mis trois égal
+Toi: Et?
+Elle: Ça marche 🔥
+Toi: Le classique du égal
+Elle: Le classique du égal genre
+Elle: Comme le point-virgule
+Elle: Comme le off by one
+Toi: Tu as une collection d'erreurs classiques
+Elle: Ma collection d'erreurs est plus grande que ma collection de peluches mdr
+
+Toi: Tu affiches les erreurs comment
+Elle: En rouge sous le champ
+Toi: En rouge?
+Elle: En rose foncé
+Toi: Ptdr
+Elle: Le rouge c'est agressif
+Elle: Le rose foncé dit "attention" gentiment
+Toi: C'est une erreur bienveillante
+Elle: C'est une erreur qui fait un câlin 🔥
+
+Elle: J'ai ajouté un message de succès
+Toi: Il dit quoi
+Elle: "Merci, votre message est parti"
+Toi: C'est bien
+Elle: Et un petit chat qui fait coucou
+Toi: Évidemment
+Elle: Pixel fait coucou
+Toi: Pixel travaille beaucoup
+Elle: Pixel est mon employé le plus fidèle mdr
+Toi: Tu le paies?
+Elle: Je le paie en clins d'œil genre
+
+Toi: Tu as testé sur téléphone?
+Elle: Pas encore
+Toi: Teste
+Elle: Attends
+Elle: Le clavier cache le bouton 🥀
+Toi: Il faut descendre
+Elle: Les gens vont pas savoir qu'il faut descendre
+Toi: Mets le bouton plus près des champs
+Elle: Ou réduis la taille du message
+Toi: Les deux
+Elle: C'est validé
+Elle: Le formulaire est adapté aux pouces 🔥
+
+Elle: Le prof a regardé mon formulaire
+Toi: Alors?
+Elle: Il a aimé les erreurs roses
+Toi: Vraiment?
+Elle: Il a dit que c'était original
+Elle: Et accessible grâce aux labels
+Toi: Les labels t'ont sauvée
+Elle: Tes labels m'ont sauvée mdr
+Toi: Et Pixel?
+Elle: Il a rigolé à Pixel 🔥
+
+Toi: Tu as eu combien
+Elle: 17
+Toi: 17?
+Elle: Ma meilleure note en web
+Toi: Bravo
+Elle: Grâce aux trois égal
+Elle: Et à l'erreur qui fait un câlin
+Toi: Le concept de l'erreur bienveillante
+Elle: Je devrais faire une conférence sur l'erreur bienveillante genre
+Toi: Tu ferais rire tout le monde
+Elle: Et je parlerais trop vite

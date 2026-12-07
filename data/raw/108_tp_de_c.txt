@@ -1,0 +1,162 @@
+Elle: Les pointeurs reviennent
+Toi: En C?
+Elle: En C oui
+Elle: Le prof a dit que c'était la base de tout 🥀
+Toi: C'est un peu vrai
+Elle: Je sais
+Elle: Mais une adresse mémoire c'est trop abstrait pour moi mdr
+Toi: Imagine une boîte aux lettres
+Elle: Une boîte aux lettres
+Toi: La variable c'est la lettre
+Toi: Le pointeur c'est l'adresse écrite sur l'enveloppe
+Elle: Ah
+Elle: Donc le pointeur dit où est la lettre
+Toi: Voilà
+Elle: C'est beaucoup plus clair que le prof
+
+Toi: Ça avance ton TP?
+Elle: Ça avance
+Elle: Mais j'ai encore eu un segfault
+Toi: Le retour
+Elle: Le retour du segfault 💔
+Toi: Tu as utilisé un pointeur pas initialisé?
+Elle: Comment tu sais
+Toi: C'est souvent ça
+Elle: J'ai déclaré un pointeur et je l'ai utilisé direct mdr
+Toi: Il pointe vers n'importe où
+Elle: Il pointe vers le néant
+Elle: Comme moi le lundi matin mdr
+Toi: Mets-le à NULL au début
+Elle: C'est fait
+Elle: Et maintenant je vérifie avant de l'utiliser
+
+Elle: Pk il faut libérer la mémoire en C
+Toi: Parce que sinon elle reste réservée
+Elle: Même quand j'en ai plus besoin?
+Toi: Même quand tu en as plus besoin
+Elle: C'est comme les tupperwares de ma mère mdr
+Toi: Comment ça
+Elle: Elle les prête et personne les rend 🥀
+Toi: Ptdr
+Toi: C'est une fuite mémoire
+Elle: Ma mère a une fuite de tupperwares
+Elle: Je vais lui expliquer free()
+
+Toi: Tu as eu combien à ton TP de C?
+Elle: 14
+Toi: Bravo
+Elle: Merci
+Elle: Le prof a mis un commentaire
+Toi: Lequel
+Elle: "Bonne gestion de la mémoire"
+Toi: Grâce aux tupperwares
+Elle: Grâce aux tupperwares de ma mère 🔥
+Elle: Je devrais la citer dans mes remerciements
+
+Elle: Nan mais attends
+Elle: En C une chaîne de caractères c'est un tableau
+Toi: Oui
+Elle: Et il y a un caractère invisible à la fin mdr
+Toi: Le caractère nul
+Elle: Pk personne me l'a dit avant
+Toi: Le prof l'a dit
+Elle: Le prof l'a dit en 10 secondes
+Elle: J'ai oublié le caractère nul et mon programme a affiché des trucs bizarres
+Toi: Quels trucs
+Elle: Mon prénom suivi de caractères chinois et de symboles 💔
+Toi: Ptdr
+Elle: Mon prénom s'est transformé en sortilège
+
+Toi: Tu préfères le C ou le js?
+Elle: Le js
+Toi: Pourquoi
+Elle: Le js est gentil
+Elle: Il te laisse faire des bêtises sans crier
+Toi: Et le C?
+Elle: Le C te crie dessus à chaque erreur mdr
+Elle: Segfault segfault segfault 🥀
+Toi: Mais le C t'apprend comment marche l'ordinateur
+Elle: C'est vrai
+Elle: Le C c'est le prof sévère qu'on remercie plus tard mdr
+
+Elle: J'ai écrit ma première liste chaînée
+Toi: Et elle marche?
+Elle: Elle marche 🔥
+Elle: Chaque élément pointe vers le suivant
+Toi: Comme un train
+Elle: Comme un train oui
+Elle: Avec des wagons qui se tiennent la main
+Toi: Les wagons se tiennent pas la main
+Elle: Dans ma tête ils se tiennent la main
+Elle: C'est plus mignon pour retenir
+
+Toi: Tu as compris la différence entre la pile et le tas?
+Elle: Un peu
+Elle: La pile c'est rangé et automatique
+Elle: Le tas c'est le bazar qu'on gère soi-même
+Toi: C'est exactement ça
+Elle: Ma chambre c'est le tas
+Elle: Le bureau de Sarah c'est la pile
+Toi: Ptdr
+Elle: Et je dois faire free() sur mes chaussettes 💔
+
+Elle: Le prof nous a montré un programme qui plante exprès
+Toi: Exprès?
+Elle: Pour qu'on trouve l'erreur
+Toi: Et tu as trouvé?
+Elle: J'ai trouvé en premier 🔥
+Toi: Bravo
+Elle: C'était un tableau de 10 cases
+Elle: Et la boucle allait jusqu'à 10 mdr
+Toi: Le off by one
+Elle: Le off by one que tu m'avais expliqué
+Elle: J'ai reconnu mon vieil ennemi
+
+Toi: Tu as un projet en C à rendre?
+Elle: Un mini gestionnaire de bibliothèque mdr
+Toi: Comme mon projet de bibliothèque en php
+Elle: Ah oui tu as fait pareil
+Elle: On fait les mêmes projets dans des langages différents mdr
+Toi: Ça peut t'aider
+Elle: Tu peux me montrer ta structure?
+Toi: Je t'envoie mon schéma
+Elle: Merci
+Elle: Les livres traversent les langages 🔥
+
+Elle: Mon gestionnaire de bibliothèque marche
+Toi: Tout?
+Elle: Ajouter, supprimer et chercher un livre
+Toi: Et il plante pas?
+Elle: Il plante pas
+Elle: J'ai mis des free() partout
+Toi: Pas trop j'espère
+Elle: Comment ça pas trop
+Toi: Si tu libères deux fois la même mémoire ça plante aussi
+Elle: NAN
+Elle: Le C trouve toujours un moyen de me punir 🥀
+
+Toi: Tu sais ce qui est drôle avec le C
+Elle: Quoi
+Toi: On le déteste au début
+Toi: Et après on est fier de l'avoir compris
+Elle: C'est vrai
+Elle: Jsuis fière de mes pointeurs maintenant
+Elle: Même s'ils me font encore peur
+Toi: Ils font peur à tout le monde
+Elle: Même aux pros?
+Toi: Surtout aux pros
+Elle: Ça me rassure
+Elle: On a tous peur des pointeurs ensemble 🔥
+
+Elle: J'ai rêvé de segfault
+Toi: Un cauchemar?
+Elle: J'étais dans une boîte aux lettres géante
+Elle: Et toutes les adresses étaient fausses
+Toi: Tu dois arrêter le C avant de dormir
+Elle: Je dois arrêter le C tout court
+Toi: Le partiel est dans 2 semaines
+Elle: Je sais 💔
+Elle: Bon je continue
+Elle: Mais pas après 22h
+Toi: C'est une bonne règle
+Elle: La règle anti-cauchemar

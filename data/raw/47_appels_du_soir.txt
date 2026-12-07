@@ -189,22 +189,6 @@ Elle: Vert ou bleu
 Toi: Pas rose?
 Elle: Ils ont dit pas rose
 
-Toi: Raconte la réunion avec la médiathèque
-Elle: La réunion elle s'est bien passée
-Elle: Ils m'ont montré leur vieux site
-Elle: Il date de 2010
-Toi: 2010?
-Elle: Avec des animations qui clignotent
-Elle: Et une musique qui se lance toute seule
-Toi: Ptdr
-Elle: Le directeur l'adore
-Elle: Il a dit "gardez la musique"
-Toi: Tu vas garder la musique?
-Elle: Je vais la mettre en option
-Elle: Avec un bouton
-Toi: Le bouton légendaire 2
-Elle: Le retour du bouton
-
 Elle: Tu peux m'appeler demain matin?
 Toi: Demain matin?
 Elle: Pour me réveiller
@@ -234,19 +218,6 @@ Elle: Et moi je vais être payée pour le site 🔥
 Toi: Bravo
 Elle: Mon premier vrai projet payé
 
-Toi: On s'appelle ce soir pour fêter ça?
-Elle: Ce soir on s'appelle oui
-Elle: Avec un chocolat chaud
-Toi: Chacun le sien
-Elle: Chacun le sien
-Elle: On trinque au téléphone
-Toi: On trinque à quoi
-Elle: Au site de la médiathèque
-Elle: À ton alternance
-Elle: Et à la musique de 2010
-Toi: À la musique de 2010
-Elle: Elle a survécu à tout
-
 Elle: Tu sais ce que je préfère dans nos appels
 Toi: Quoi
 Elle: Quand on dit plus rien pendant 5 minutes
@@ -275,3 +246,19 @@ Elle: Bonne nuit
 Toi: Bonne nuit
 Elle: Et à demain pour l'appel de rien
 Toi: À demain
+
+Toi: Raconte la réunion avec la médiathèque
+Elle: La réunion elle s'est bien passée
+Elle: Ils m'ont montré leur vieux site
+Elle: Il date de 2010
+Toi: 2010?
+Elle: Avec des animations qui clignotent
+Elle: Et une musique qui se lance toute seule
+Toi: Ptdr
+Elle: Le directeur l'adore
+Elle: Il a dit "gardez la musique"
+Toi: Tu vas garder la musique?
+Elle: Je vais la mettre en option
+Elle: Avec un bouton
+Toi: Le bouton légendaire 2
+Elle: Le retour du bouton

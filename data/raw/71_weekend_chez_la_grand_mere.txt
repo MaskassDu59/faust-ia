@@ -40,17 +40,6 @@ Elle: La tarte vient de ces arbres
 Toi: C'est comme rencontrer une célébrité
 Elle: Tu rencontres les pommiers légendaires
 
-Toi: Ta grand-mère m'a donné un tablier
-Elle: Elle t'a donné un tablier?
-Toi: Elle veut qu'on fasse la tarte ensemble
-Elle: Avec toi?
-Elle: Elle m'a jamais laissée faire la pâte toute seule
-Toi: Elle a dit que j'avais des mains sérieuses
-Elle: Des mains sérieuses
-Elle: Elle t'a encore donné un nouveau nom
-Toi: Le garçon aux mains sérieuses
-Elle: Tu as plus de noms qu'un personnage de manga
-
 Elle: Tu as réussi la pâte?
 Toi: J'ai réussi la pâte oui
 Toi: Elle a reposé 30 minutes
@@ -64,21 +53,6 @@ Toi: 3 grammes
 Elle: Pas un de plus
 Toi: Pas un de plus
 Elle: Tu fais partie de la famille maintenant 🥀
-
-Toi: Moustache m'a adopté
-Elle: Moustache?
-Toi: Le chat de ta grand-mère
-Elle: Moustache il adopte personne
-Elle: Il est très discret
-Toi: Il dort sur mes genoux depuis une heure
-Elle: Sur tes genoux?
-Toi: Sur mes genoux
-Elle: Moustache m'a jamais fait ça à moi
-Toi: Il a senti que j'étais calme
-Elle: Je suis calme aussi
-Toi: Tu parles beaucoup
-Elle: Je parle calmement
-Elle: C'est injuste
 
 Elle: On va voir les étoiles ce soir?
 Toi: Les étoiles?
@@ -158,22 +132,6 @@ Elle: C'est vrai
 Elle: C'est exactement ça
 Toi: Elle a souri
 Elle: Elle souriait pendant tout le trajet du retour dans ma tête
-
-Elle: Ma grand-mère a appelé ce soir
-Toi: Elle va bien?
-Elle: Elle va bien oui
-Elle: Elle a dit que la maison était trop calme sans nous
-Toi: Comme ta mère quand tu vas à la fac
-Elle: Comme ma mère oui
-Elle: Les mamies et les mamans ont le même problème
-Toi: Il faudra y retourner
-Elle: Elle nous attend pour la récolte des pommes
-Toi: En septembre?
-Elle: En septembre
-Elle: Avec un tablier pour toi et un pour moi
-Toi: Et Moustache?
-Elle: Moustache t'attend
-Elle: Il m'a jamais attendue moi
 
 Toi: Tu sais ce que j'ai compris ce week-end?
 Elle: Quoi?

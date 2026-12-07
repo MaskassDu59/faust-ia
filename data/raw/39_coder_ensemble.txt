@@ -19,19 +19,6 @@ Toi: Ok des demi-points
 Elle: C'est validé
 Elle: Je commence le schéma
 
-Elle: J'ai fait le schéma
-Toi: Envoie
-Elle: Voilà
-Toi: C'est propre
-Toi: Mais pourquoi il y a une colonne peluche dans la table utilisateurs
-Elle: Pour la peluche préférée de chaque utilisateur
-Toi: Faustine
-Elle: C'est important pour connaître les gens
-Toi: Ça a rien à voir avec les animes
-Elle: Tout a rapport avec les peluches
-Toi: On la garde en option alors
-Elle: Une colonne optionnelle mais spirituelle
-
 Toi: Tu as fait la page d'accueil?
 Elle: La page d'accueil je l'ai commencée
 Elle: Il y a le titre et une liste des derniers animes notés
@@ -305,3 +292,16 @@ Toi: Ptdr
 Elle: Notre premier projet terminé ensemble
 Toi: Ça mérite une fête
 Elle: Ça mérite des nouilles 🔥
+
+Elle: J'ai fait le schéma
+Toi: Envoie
+Elle: Voilà
+Toi: C'est propre
+Toi: Mais pourquoi il y a une colonne peluche dans la table utilisateurs
+Elle: Pour la peluche préférée de chaque utilisateur
+Toi: Faustine
+Elle: C'est important pour connaître les gens
+Toi: Ça a rien à voir avec les animes
+Elle: Tout a rapport avec les peluches
+Toi: On la garde en option alors
+Elle: Une colonne optionnelle mais spirituelle

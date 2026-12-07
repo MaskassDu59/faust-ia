@@ -1,0 +1,146 @@
+Elle: J'ai cassé git
+Toi: Cassé comment
+Elle: Il y a écrit conflit partout 🥀
+Toi: Un conflit de merge
+Elle: Je sais pas
+Elle: Il y a des flèches et des signes égal dans mon code
+Toi: C'est un conflit de merge
+Elle: Nan mais attends c'est quoi ces flèches
+Toi: Ça montre les deux versions
+Elle: Mon code a deux personnalités genre
+
+Toi: Tu as modifié la même ligne que quelqu'un?
+Elle: Que Sarah
+Elle: On travaille sur le même projet
+Toi: Et vous avez changé la même ligne
+Elle: Elle a mis bleu
+Elle: J'ai mis rose
+Toi: Ptdr
+Elle: Git doit choisir entre bleu et rose mdr
+Toi: Non c'est toi qui choisis
+Elle: Je choisis rose évidemment 🔥
+
+Toi: Ne choisis pas toute seule
+Elle: Pk
+Toi: C'est le projet de groupe
+Elle: Ah
+Elle: Je dois demander à Sarah
+Toi: Ou faire un compromis
+Elle: Un rose bleuté?
+Toi: Un violet
+Elle: Un violet
+Elle: Le violet c'est le compromis entre Sarah et moi
+Toi: Le violet de la paix
+Elle: Le violet de la paix mdr
+
+Elle: Sarah a accepté le violet
+Toi: Bravo
+Elle: Elle a dit "le violet est un choix raisonnable"
+Toi: C'est le compliment de Sarah
+Elle: C'est son compliment préféré
+Elle: J'ai résolu mon premier conflit 🔥
+Toi: Tu enlèves les flèches?
+Elle: J'enlève les flèches
+Elle: Et je commit genre
+
+Toi: Tu fais des commits souvent?
+Elle: Une fois à la fin
+Toi: À la fin de quoi
+Elle: À la fin du projet
+Toi: C'est trop tard
+Elle: Pk
+Toi: Si tu casses quelque chose tu peux pas revenir en arrière
+Elle: On peut revenir en arrière?
+Toi: Avec les commits oui
+Elle: Nan mais attends git est une machine à remonter le temps
+Toi: En quelque sorte
+Elle: Personne m'a dit que j'avais une machine à remonter le temps 💔
+
+Elle: Je fais des commits tout le temps maintenant
+Toi: Tout le temps?
+Elle: Toutes les 10 minutes
+Toi: C'est peut-être trop
+Elle: J'ai 47 commits aujourd'hui
+Toi: Avec quels messages?
+Elle: "ça marche", "ça marche plus", "ça remarche"
+Toi: Ptdr
+Elle: C'est l'histoire de ma journée genre 🔥
+Toi: Il faut des messages plus clairs
+Elle: Mes messages sont très clairs émotionnellement mdr
+
+Toi: Écris ce que tu as changé
+Elle: Genre?
+Toi: "Ajout du bouton de connexion"
+Elle: C'est triste comme message
+Toi: C'est utile
+Elle: Je peux mettre "ajout du bouton de connexion, il est beau"
+Toi: Sans le il est beau
+Elle: Le il est beau c'est important 🥀
+Toi: Pas pour git
+Elle: Git a pas de cœur
+
+Elle: J'ai fait une bêtise
+Toi: Laquelle
+Elle: J'ai supprimé un fichier
+Elle: Le fichier du menu 💔
+Toi: Tu avais commit avant?
+Elle: Oui
+Elle: J'avais commit il y a 10 minutes
+Toi: Alors tu peux le récupérer
+Elle: Comment
+Toi: Avec git restore
+Elle: Ça a marché
+Elle: La machine à remonter le temps marche genre 🔥
+
+Toi: Tu vois pourquoi il faut commit souvent
+Elle: Je vois
+Elle: Les 47 commits m'ont sauvée
+Toi: Les 47 commits émotionnels
+Elle: Les 47 commits émotionnels mdr
+Elle: Je les respecte maintenant
+Toi: Mais avec des meilleurs messages
+Elle: Avec des messages tristes et utiles
+
+Toi: Tu utilises les branches?
+Elle: Les quoi
+Toi: Les branches
+Toi: Pour travailler sur un truc sans casser le reste
+Elle: Comme une copie du projet?
+Toi: Une sorte de copie
+Elle: Nan mais attends je peux tester des trucs sans risque
+Toi: Voilà
+Elle: Je vais faire une branche rose 🔥
+Toi: Une branche rose
+Elle: Une branche où tout est rose et personne peut m'en empêcher mdr
+
+Elle: Ma branche rose est trop belle
+Toi: Tu vas la fusionner?
+Elle: Sarah dit non
+Toi: Ptdr
+Elle: Elle dit que la branche rose reste une branche
+Toi: Une branche secrète
+Elle: Comme ma page secrète
+Elle: Je collectionne les secrets roses genre 🔥
+Toi: Le violet reste dans le projet officiel
+Elle: Le violet officiel et le rose secret
+
+Toi: Git te fait moins peur?
+Elle: Beaucoup moins
+Elle: Avant je pensais que c'était un monstre
+Toi: Et maintenant?
+Elle: Maintenant c'est une machine à remonter le temps avec des branches
+Toi: C'est une belle description
+Elle: Avec des conflits de couleurs parfois genre
+Toi: C'est le vrai git
+Elle: C'est le vrai git des projets de groupe 🔥
+
+Elle: Tu sais quoi
+Toi: Quoi
+Elle: Le prof a regardé l'historique de notre projet
+Toi: Les 47 commits?
+Elle: Il a lu "ça marche plus" et "ça remarche" 💔
+Toi: Ptdr
+Elle: Il a rigolé
+Elle: Il a dit "au moins c'est honnête"
+Toi: Tu as eu des points?
+Elle: J'ai eu des points pour la régularité mdr

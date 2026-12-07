@@ -1,0 +1,126 @@
+Elle: Je veux faire un petit site météo
+Toi: Avec une vraie météo?
+Elle: Avec une vraie météo
+Toi: Il te faut une API
+Elle: Une quoi
+Toi: Un service qui te donne des données
+Elle: Comme un serveur qui répond
+Toi: Exactement
+Elle: Je demande la météo et il me répond genre
+
+Toi: Il y a des API météo gratuites
+Elle: Gratuites?
+Toi: Avec une limite de demandes
+Elle: Combien
+Toi: Souvent 1000 par jour
+Elle: Je vais pas demander 1000 fois la météo
+Toi: Ça dépend de ton code
+Elle: Si je fais une boucle infinie? 💔
+Toi: Tu dépasses en 2 secondes
+Elle: Je vais faire attention aux boucles mdr
+
+Elle: Comment je demande
+Toi: Avec fetch
+Elle: Fetch?
+Toi: Ça veut dire "aller chercher"
+Elle: Comme un chien qui ramène une balle
+Toi: Un peu
+Elle: Mon code est un chien qui va chercher la météo 🔥
+Toi: Et il revient avec du json
+Elle: Le chien ramène du json dans sa gueule
+
+Toi: Tu as fait le fetch?
+Elle: J'ai fait
+Elle: Mais il affiche "Promise"
+Toi: Tu as oublié d'attendre
+Elle: D'attendre?
+Toi: Le chien met du temps à revenir
+Toi: Il faut l'attendre avec await
+Elle: Nan mais attends je regardais le chien avant qu'il revienne
+Toi: Voilà
+Elle: J'étais impatiente comme d'habitude 🥀
+
+Elle: J'ai mis await
+Toi: Et?
+Elle: J'ai la météo 🔥
+Toi: Bravo
+Elle: Il fait 12 degrés et il pleut
+Toi: C'est vrai?
+Elle: Je regarde par la fenêtre
+Elle: Il pleut
+Elle: L'API dit la vérité mdr
+Toi: C'est rassurant
+
+Toi: Tu affiches comment
+Elle: Avec des images
+Toi: Un soleil, un nuage?
+Elle: Des chats
+Toi: Évidemment
+Elle: Un chat au soleil quand il fait beau
+Elle: Un chat sous un parapluie quand il pleut
+Toi: Le parapluie chat
+Elle: Un chat avec un parapluie chat genre 🔥
+
+Elle: Et quand il neige
+Toi: Un chat dans la neige?
+Elle: Un chat avec une écharpe
+Toi: Comme tes chats qui ont toujours froid
+Elle: Mes chats ont toujours une écharpe en réserve
+Toi: Et l'orage?
+Elle: Un chat sous la couette 💔
+Toi: Comme toi
+Elle: Le chat de l'orage c'est moi en chat
+
+Toi: Tu as caché ta clé d'API?
+Elle: Ma clé?
+Toi: Le code secret qu'ils t'ont donné
+Elle: Je l'ai mise dans le code
+Toi: Si tu mets ton code en ligne tout le monde la voit
+Elle: Nan mais attends c'est comme un mot de passe
+Toi: C'est comme un mot de passe
+Elle: J'allais mettre mon mot de passe sur internet 🥀
+Toi: Il faut un fichier à part
+Elle: Un fichier secret que git ignore genre
+
+Elle: J'ai mis la clé dans un fichier caché
+Toi: Et tu l'as ajouté au gitignore?
+Elle: Le gitignore c'est la liste des choses à ignorer?
+Toi: C'est ça
+Elle: J'ai ajouté le fichier secret
+Elle: Et mes dossiers "vraiment final" mdr
+Toi: Ptdr
+Toi: Les dossiers aussi?
+Elle: Git a pas besoin de voir mes hontes 🔥
+
+Toi: Le site est en ligne?
+Elle: Il est en ligne
+Elle: Avec 5 chats météo
+Toi: Ta mère l'utilise?
+Elle: Elle regarde le chat tous les matins
+Toi: Pour savoir comment s'habiller
+Elle: Elle dit "aujourd'hui c'est un chat parapluie"
+Toi: Une nouvelle unité météo
+Elle: La météo en chats est plus claire que la vraie mdr
+
+Elle: Noah a trouvé un bug
+Toi: Lequel
+Elle: Quand il fait plus de 30 degrés
+Elle: Rien s'affiche
+Toi: Tu as pas prévu la canicule?
+Elle: J'ai pas fait de chat pour la canicule 💔
+Toi: Il faut un chat au frigo
+Elle: Ptdr
+Elle: Comme Monsieur Tofu
+Toi: Le chat climatisé
+Elle: Le chat de canicule est dans le frigo 🔥
+
+Toi: Tu as appris beaucoup avec ce projet
+Elle: Fetch, await, les API
+Elle: Et le gitignore
+Toi: Et cacher les clés
+Elle: Surtout cacher les clés
+Elle: J'ai failli donner mes secrets au monde genre
+Toi: C'est une leçon importante
+Elle: La leçon la plus importante de l'année
+Toi: Avec les chats
+Elle: Tout est plus facile avec des chats 🔥

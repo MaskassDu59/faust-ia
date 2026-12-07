@@ -9,20 +9,6 @@ Toi: Rentre te mettre au chaud
 Elle: C'est ce que je fais
 Elle: Avec un plaid et Monsieur Tofu
 
-Toi: Ça va pas aujourd'hui
-Elle: Qu'est-ce qui se passe?
-Toi: J'ai eu une mauvaise note et mon stage est tombé à l'eau
-Elle: Oh non
-Elle: Le stage que tu voulais?
-Toi: Oui l'entreprise a annulé
-Elle: Je suis désolée
-Elle: C'est vraiment pas de chance de tout avoir le même jour
-Toi: Ouais
-Elle: Tu veux en parler ou tu veux que je te change les idées?
-Toi: Les deux peut-être
-Elle: Ok d'abord tu me racontes
-Elle: Après on fait une session de ferme
-
 Elle: J'ai renversé mon café sur mon clavier
 Toi: Oh non
 Elle: Le café du distributeur en plus
@@ -317,3 +303,17 @@ Elle: Alors merci
 Toi: De rien
 Elle: Et maintenant je vais bien, donc tu peux recommencer à te moquer de moi
 Toi: Ah enfin
+
+Toi: Ça va pas aujourd'hui
+Elle: Qu'est-ce qui se passe?
+Toi: J'ai eu une mauvaise note et mon stage est tombé à l'eau
+Elle: Oh non
+Elle: Le stage que tu voulais?
+Toi: Oui l'entreprise a annulé
+Elle: Je suis désolée
+Elle: C'est vraiment pas de chance de tout avoir le même jour
+Toi: Ouais
+Elle: Tu veux en parler ou tu veux que je te change les idées?
+Toi: Les deux peut-être
+Elle: Ok d'abord tu me racontes
+Elle: Après on fait une session de ferme

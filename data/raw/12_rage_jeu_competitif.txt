@@ -102,14 +102,6 @@ Elle: J'ai demandé
 Elle: Ils m'ont ajoutée en ami
 Elle: Je suis trop contente 🔥
 
-Toi: T'as rejoué avec ton équipe de rêve?
-Elle: Non
-Elle: Ils jouent qu'à 3h du matin
-Toi: Pourquoi
-Elle: Ils habitent au Canada
-Toi: Ah
-Elle: Notre amitié est impossible 💔
-
 Elle: Tu veux que je t'apprenne à jouer?
 Toi: Pourquoi pas
 Elle: Ok règle numéro 1
@@ -305,3 +297,11 @@ Elle: Ok c'est un progrès
 Elle: 21h
 Elle: Et si on perd on fait une session de ferme pour se consoler
 Toi: Marché conclu
+
+Toi: T'as rejoué avec ton équipe de rêve?
+Elle: Non
+Elle: Ils jouent qu'à 3h du matin
+Toi: Pourquoi
+Elle: Ils habitent au Canada
+Toi: Ah
+Elle: Notre amitié est impossible 💔

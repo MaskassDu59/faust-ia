@@ -1,0 +1,134 @@
+Elle: Tu peux m'expliquer les adresses ip
+Toi: Pour quoi
+Elle: On a un cours de réseau
+Elle: Et je comprends rien 🥀
+Toi: C'est mon domaine
+Elle: Je sais
+Elle: C'est pour ça que je te demande genre
+Toi: Une adresse ip c'est comme une adresse postale
+Elle: Pour les ordinateurs?
+Toi: Pour que les données sachent où aller
+
+Elle: Pk il y a 4 nombres
+Toi: C'est 4 octets
+Elle: Et chaque nombre va jusqu'à combien
+Toi: 255
+Elle: Pk 255
+Toi: Parce qu'un octet c'est 8 bits
+Toi: Et 8 bits ça fait 256 valeurs
+Elle: De 0 à 255
+Toi: Voilà
+Elle: Nan mais attends c'est logique en fait 🔥
+
+Toi: Tu connais ton adresse ip?
+Elle: Non
+Toi: Tape ipconfig dans le terminal
+Elle: J'ai tapé
+Elle: Il y a plein de trucs
+Toi: Cherche la ligne IPv4
+Elle: 192 point 168 point 1 point 23
+Toi: C'est ton adresse locale
+Elle: Mon ordi habite au numéro 23 mdr
+
+Toi: Et le 192.168.1 c'est ton réseau
+Elle: Comme le nom de la rue?
+Toi: Comme le nom de la rue
+Elle: Et la box c'est quoi
+Toi: Souvent le numéro 1
+Elle: La box habite au numéro 1
+Elle: C'est la maire de la rue
+Toi: Ptdr
+Toi: C'est la passerelle
+Elle: La maire passerelle 🔥
+
+Elle: Et le masque de sous-réseau
+Toi: Ah le masque
+Elle: Le prof a passé 1h dessus
+Elle: J'ai rien compris 💔
+Toi: Le masque dit quelle partie est la rue
+Toi: Et quelle partie est le numéro
+Elle: Donc 255.255.255.0
+Toi: Les trois premiers c'est la rue
+Toi: Le dernier c'est le numéro
+Elle: Nan mais attends c'est tout?
+Toi: Pour les cas simples oui
+Elle: Le prof aurait pu dire ça en 2 minutes mdr
+
+Toi: Tu peux avoir combien de maisons dans ta rue
+Elle: 256?
+Toi: 254
+Elle: Pk 254
+Toi: Le 0 c'est le nom de la rue
+Toi: Le 255 c'est pour parler à toute la rue
+Elle: Comme un haut-parleur?
+Toi: Comme un haut-parleur
+Elle: Le 255 crie à tout le monde genre 🔥
+
+Elle: J'ai un exercice
+Toi: Envoie
+Elle: Combien de machines avec un masque en 255.255.255.128
+Toi: Le dernier nombre est coupé en deux
+Elle: Donc la rue est plus petite
+Toi: Deux rues de 128
+Elle: Moins les deux spéciales
+Toi: Ça fait combien
+Elle: 126 🔥
+Toi: Bravo
+Elle: Jsuis une experte en rues numériques
+
+Toi: Tu sais pourquoi ta box donne des adresses toute seule
+Elle: Non
+Toi: Le DHCP
+Elle: Le quoi
+Toi: Un service qui distribue les adresses
+Elle: Comme un facteur?
+Toi: Comme une mairie qui donne des numéros aux nouveaux arrivants
+Elle: Ma box est vraiment une maire
+Toi: Une maire très occupée
+Elle: Avec 6 appareils dans ma famille genre
+
+Elle: Et le perroquet il a une adresse?
+Toi: Le répéteur?
+Elle: Mon perroquet
+Toi: Il en a une aussi
+Elle: Il habite dans ma rue?
+Toi: Dans la même rue
+Elle: C'est mon voisin numérique
+Elle: Il habite au numéro 4 je parie 🔥
+Toi: Regarde dans la page de la box
+Elle: Numéro 7
+Elle: J'ai perdu mon pari mdr
+
+Toi: Tu as un partiel de réseau?
+Elle: Un petit contrôle
+Elle: Sur les adresses et les masques
+Toi: Tu vas réussir
+Elle: Avec les rues et les maires oui
+Toi: Tu peux pas écrire "maire" sur la copie
+Elle: Je l'écris dans ma tête
+Toi: Et sur la copie tu écris passerelle
+Elle: Passerelle sur la copie, maire dans le cœur 🔥
+
+Elle: J'ai eu 15 au contrôle de réseau
+Toi: Bravo
+Elle: Grâce à toi
+Toi: Grâce aux rues
+Elle: Grâce aux rues et au haut-parleur du 255
+Toi: Tu as compris vite
+Elle: Tu as expliqué bien
+Elle: Le prof parlait de bits pendant 1h
+Elle: Toi tu parles de maisons mdr
+Toi: Les maisons c'est plus concret
+Elle: Les maisons c'est la vraie pédagogie genre
+
+Toi: Tu veux que je t'explique les ports?
+Elle: Les ports?
+Toi: Si l'adresse ip c'est la maison
+Toi: Le port c'est la porte
+Elle: Il y a plusieurs portes?
+Toi: Des milliers
+Elle: Nan mais attends ma maison a des milliers de portes 💔
+Toi: Une pour le web, une pour les mails
+Elle: Ma maison est un château avec des portes partout
+Toi: C'est un peu ça
+Elle: Je vis dans un château numérique 🔥

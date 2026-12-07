@@ -1,0 +1,151 @@
+Elle: Les jointures
+Toi: En SQL?
+Elle: En SQL oui
+Elle: Je comprends rien aux jointures 🥀
+Toi: Tu veux qu'on regarde ensemble
+Elle: Stp
+Toi: Imagine deux tables
+Toi: Une table étudiants et une table notes
+Elle: Ok
+Toi: La jointure les colle ensemble avec une colonne commune
+Elle: Comme deux puzzles qui s'emboîtent genre
+Toi: Exactement
+
+Elle: Il y a plusieurs jointures en plus
+Toi: Inner, left et right
+Elle: Pk il en faut trois
+Toi: Inner garde seulement ce qui existe des deux côtés
+Elle: Et left?
+Toi: Left garde tout ce qui est à gauche
+Toi: Même s'il y a rien à droite
+Elle: Nan mais attends
+Elle: Donc un étudiant sans note apparaît quand même?
+Toi: Avec left oui
+Elle: Avec des cases vides
+Toi: Avec des NULL
+Elle: Les NULL c'est les fantômes des tables mdr
+
+Toi: Tu as essayé ton exercice?
+Elle: J'ai essayé
+Elle: J'ai eu 400 lignes au lieu de 20
+Toi: Tu as oublié la condition
+Elle: Quelle condition
+Toi: Le ON
+Elle: Ah
+Elle: Sans le ON ça fait quoi
+Toi: Ça mélange chaque ligne avec toutes les autres
+Elle: C'est le chaos total 💔
+Toi: Le produit cartésien
+Elle: Le produit catastrophique genre
+
+Elle: J'ai remis le ON
+Toi: Et?
+Elle: 20 lignes 🔥
+Toi: Bravo
+Elle: Chaque étudiant avec sa note
+Elle: C'est beau
+Toi: C'est propre
+Elle: J'ai envie de faire des jointures partout maintenant mdr
+Toi: Tu vas joindre quoi
+Elle: Mes peluches et leurs noms
+Toi: Il faut deux tables
+Elle: Je vais en créer une pour les peluches et une pour les dates d'adoption
+
+Toi: Tu as vraiment fait la base de tes peluches?
+Elle: Je l'ai vraiment faite
+Elle: 31 lignes
+Toi: Avec quelles colonnes
+Elle: Nom, espèce, couleur et date d'arrivée
+Toi: Et la deuxième table?
+Elle: Les lieux où je les ai trouvées
+Elle: Vitrine, convention, grand-mère, cadeau
+Toi: Et la jointure?
+Elle: Je peux savoir combien de peluches viennent de ma grand-mère genre
+Toi: Combien
+Elle: 7 🔥
+Elle: Ma grand-mère est ma plus grande fournisseuse
+
+Elle: Le prof a donné un exercice avec GROUP BY
+Toi: Pour compter
+Elle: Pour compter par catégorie
+Toi: Comme tes peluches par lieu
+Elle: Nan mais attends c'est ce que j'ai fait hier sans savoir
+Toi: Tu as fait un GROUP BY?
+Elle: J'ai compté à la main mdr
+Toi: Le GROUP BY le fait pour toi
+Elle: Le SQL est plus fort que mes doigts 💔
+
+Toi: Tu veux qu'on fasse un petit quiz SQL
+Elle: Vas-y
+Toi: Comment tu récupères seulement les peluches roses
+Elle: WHERE couleur égale rose
+Toi: Bien
+Toi: Et trier par date?
+Elle: ORDER BY date
+Toi: Et compter les peluches par espèce?
+Elle: GROUP BY espèce avec un COUNT
+Toi: Tu as tout bon
+Elle: Jsuis une reine du SQL 🔥
+Toi: Une reine des peluches en SQL
+Elle: C'est mon vrai titre genre
+
+Elle: J'ai une erreur bizarre
+Toi: Laquelle
+Elle: Colonne ambiguë
+Toi: Tu as deux colonnes avec le même nom
+Elle: Les deux tables ont une colonne id
+Toi: Il faut préciser la table devant
+Elle: Peluche point id
+Toi: Voilà
+Elle: Ça marche
+Elle: Le SQL voulait juste savoir de quel id je parlais mdr
+Toi: Il est précis
+Elle: Il est précis comme Sarah
+
+Toi: Tu as le partiel de BDD quand
+Elle: Dans 10 jours
+Toi: Tu te sens comment
+Elle: Mieux qu'avant
+Elle: Grâce aux peluches
+Toi: Grâce aux peluches?
+Elle: J'ai tout compris en faisant ma base de peluches 🔥
+Toi: C'est une méthode
+Elle: C'est la méthode peluche genre
+Elle: Je devrais faire un tuto
+
+Elle: Le partiel est fini
+Toi: Alors
+Elle: Il y avait une question sur les jointures left
+Toi: Tu as su?
+Elle: J'ai su
+Elle: J'ai pensé aux étudiants sans note
+Elle: Et aux fantômes NULL mdr
+Toi: Les fantômes t'ont aidée
+Elle: Les fantômes sont mes alliés maintenant 🔥
+Toi: Et le reste?
+Elle: Le reste ça allait
+Elle: Sauf une question sur les index
+
+Toi: Les index c'est simple
+Elle: Explique
+Toi: C'est comme le sommaire d'un livre
+Toi: Ça permet de trouver plus vite
+Elle: Ah
+Elle: Comme le sommaire de mes mangas
+Toi: Voilà
+Elle: Pk le prof a pas dit ça
+Toi: Il l'a peut-être dit
+Elle: Il l'a dit avec des mots compliqués genre
+Elle: Toi tu le dis avec des mangas
+
+Elle: J'ai eu 15 en BDD 🔥
+Toi: 15?
+Elle: 15
+Elle: Ma meilleure note du semestre
+Toi: Bravo
+Elle: Je l'ai dit à ma grand-mère
+Toi: Et elle a dit quoi
+Elle: "BRAVO MA CHERIE TU ES TRES FORTE EN BASE"
+Toi: En base?
+Elle: Elle sait pas ce que c'est une base de données mdr
+Elle: Mais elle est fière quand même

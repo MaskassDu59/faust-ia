@@ -1,0 +1,131 @@
+Elle: On commence la programmation objet
+Toi: Les classes?
+Elle: Les classes et les objets
+Elle: Je comprends pas la différence 🥀
+Toi: Une classe c'est un moule
+Elle: Un moule?
+Toi: Un moule à gâteau
+Toi: Et chaque gâteau c'est un objet
+Elle: Nan mais attends c'est logique
+Elle: Un moule, plein de gâteaux genre
+
+Toi: Ou avec tes peluches
+Elle: Vas-y
+Toi: La classe c'est "Peluche"
+Toi: Elle a un nom, une espèce, une couleur
+Elle: Et chaque peluche est un objet
+Toi: Monsieur Tofu est un objet
+Elle: Monsieur Tofu est pas un objet 💔
+Toi: Ptdr
+Toi: Dans le code oui
+Elle: Dans le code seulement
+
+Elle: J'ai créé ma classe Peluche
+Toi: Avec quels attributs
+Elle: Nom, espèce, couleur et douceur
+Toi: Douceur?
+Elle: Un nombre de 1 à 10
+Toi: Monsieur Tofu c'est combien
+Elle: 11 🔥
+Toi: Tu as dit de 1 à 10
+Elle: Monsieur Tofu dépasse les limites genre
+
+Toi: Et des méthodes?
+Elle: C'est quoi
+Toi: Ce que l'objet sait faire
+Elle: Une peluche sait rien faire
+Toi: Elle peut faire un câlin
+Elle: Nan mais attends
+Elle: Une méthode câlin
+Toi: Qui affiche "câlin"
+Elle: J'ai écrit la méthode câlin
+Toi: C'est ta première méthode
+Elle: Ma première méthode est un câlin 🔥
+
+Elle: C'est quoi le constructeur
+Toi: La fonction qui crée l'objet
+Elle: Comme la naissance de la peluche
+Toi: Un peu
+Toi: Tu lui donnes son nom et sa couleur
+Elle: C'est comme quand je les adopte
+Elle: Je leur donne un nom en premier genre
+Toi: C'est exactement ça
+Elle: Le constructeur c'est l'adoption 🔥
+
+Toi: Tu connais l'héritage?
+Elle: L'héritage d'argent?
+Toi: L'héritage de classe
+Toi: Une classe peut hériter d'une autre
+Elle: Comme une famille?
+Toi: Peluche peut avoir des enfants
+Toi: PelucheRenard par exemple
+Elle: Qui a tout ce qu'a Peluche
+Toi: Plus des choses en plus
+Elle: Comme une queue touffue
+
+Elle: J'ai fait PelucheRenard
+Toi: Avec quoi en plus
+Elle: Un attribut "queue touffue"
+Elle: Et une méthode "regarder avec des yeux tristes"
+Toi: Pour la vitrine
+Elle: Pour Cannelle évidemment 🔥
+Toi: Et PelucheChat?
+Elle: Avec une méthode "faire tomber un verre" genre
+Toi: Ptdr
+Elle: C'est réaliste
+
+Toi: Tu as compris l'encapsulation?
+Elle: Le quoi
+Toi: Cacher les données à l'intérieur
+Toi: On peut pas modifier directement
+Elle: Pourquoi on cache
+Toi: Pour protéger
+Toi: Par exemple la douceur peut pas être négative
+Elle: Donc on vérifie avant de changer
+Toi: Avec une méthode
+Elle: Personne peut rendre Monsieur Tofu moins doux 💔
+Toi: C'est le but
+Elle: L'encapsulation protège Monsieur Tofu genre
+
+Elle: Le prof a donné un exercice
+Toi: Lequel
+Elle: Une classe Voiture
+Toi: Classique
+Elle: J'ai demandé si je pouvais faire une classe Chat
+Toi: Et?
+Elle: Il a dit oui 🔥
+Toi: Tu as eu de la chance
+Elle: Il a dit "tant que ça marche"
+Toi: Et ça marche?
+Elle: Mes chats miaulent dans la console mdr
+
+Toi: Ça ressemble à ce que je fais en PHP
+Elle: Tu fais des classes aussi?
+Toi: Pour la biblio
+Toi: Une classe Livre et une classe Emprunt
+Elle: Nan mais attends ton projet est plein d'objets
+Toi: Tous les gros projets
+Elle: Je pensais que les objets c'était compliqué
+Toi: C'est juste ranger le code
+Elle: C'est le rangement de Sarah appliqué au code 🔥
+
+Elle: J'ai fait toute ma collection en objets
+Toi: Les 31?
+Elle: Les 31 peluches
+Elle: Avec leurs classes
+Toi: Combien de classes
+Elle: Peluche, PelucheRenard, PelucheChat, PelucheLapin
+Toi: Et Monsieur Tofu?
+Elle: Il a sa propre classe
+Toi: Une classe pour lui seul?
+Elle: Il est unique, il mérite une classe unique mdr
+
+Toi: Tu sais que tu peux faire un singleton
+Elle: Un quoi
+Toi: Une classe qui peut avoir qu'un seul objet
+Elle: Nan mais attends c'est fait pour Monsieur Tofu
+Toi: Ptdr
+Toi: C'est fait pour des choses uniques
+Elle: Monsieur Tofu est la chose la plus unique 🔥
+Toi: Le singleton de la douceur
+Elle: Le singleton plat et doux

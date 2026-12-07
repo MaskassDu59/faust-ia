@@ -103,22 +103,6 @@ Elle: Il est très souple lui
 Toi: Il est en peluche
 Elle: C'est un avantage injuste
 
-Elle: Ça fait deux semaines que je fais du yoga
-Toi: Deux semaines?
-Elle: Deux semaines tous les soirs
-Toi: Bravo
-Elle: Et je dors mieux
-Elle: Et j'ai moins mal au dos
-Toi: Tu avais mal au dos?
-Elle: À force d'être penchée sur mon ordi
-Toi: Moi aussi j'ai mal au dos
-Elle: Tu as 20 ans, c'est normal
-Toi: Très drôle
-Elle: Fais du yoga avec moi
-Toi: En appel?
-Elle: En appel vidéo
-Elle: Comme ça je peux me moquer de ton chien tête en bas
-
 Toi: J'ai essayé le yoga
 Elle: Et?
 Toi: Je suis pas souple du tout
@@ -160,22 +144,6 @@ Elle: Je regarde les croissants
 Elle: Une fois par semaine j'en achète un
 Toi: Le croissant de la santé
 Elle: Le croissant de la récompense
-
-Toi: Je me suis foulé la cheville
-Elle: Comment?
-Toi: Au foot avec mon frère
-Elle: Tu joues au foot?
-Toi: Une fois par an
-Elle: Et ça finit comme ça
-Toi: Ça finit comme ça cette année
-Elle: Tu as vu un médecin?
-Toi: Oui c'est une petite entorse
-Elle: Tu dois te reposer combien de temps?
-Toi: Une semaine
-Elle: Une semaine sans bouger
-Elle: Tu vas devenir comme moi le week-end
-Toi: Un être allongé
-Elle: Bienvenue dans le club 🥀
 
 Elle: Tu veux que je t'apporte quelque chose?
 Toi: Pour ma cheville?

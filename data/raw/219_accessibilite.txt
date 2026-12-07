@@ -1,0 +1,123 @@
+Toi: Tu as vérifié l'accessibilité de ton site?
+Elle: L'accessibilité?
+Toi: Pour que tout le monde puisse l'utiliser
+Elle: Comment ça tout le monde
+Toi: Les gens qui voient mal
+Toi: Ou qui utilisent un lecteur d'écran
+Elle: Je savais pas qu'il fallait penser à ça 🥀
+Toi: C'est important
+Elle: Tu peux m'apprendre genre
+
+Toi: D'abord les contrastes
+Elle: Les contrastes?
+Toi: Le texte doit bien se voir sur le fond
+Elle: Mon rose clair sur fond blanc
+Toi: C'est difficile à lire
+Elle: Nan mais attends mon rose est illisible?
+Toi: Pour beaucoup de gens oui
+Elle: Mon rose fait souffrir des gens 💔
+Toi: Ptdr
+Elle: C'est pas drôle mdr
+
+Toi: Il y a des outils pour vérifier
+Elle: Des outils?
+Toi: Tu mets tes deux couleurs
+Toi: Et ils te disent si c'est lisible
+Elle: J'ai testé
+Elle: Mon rose clair a une note de 1,8
+Toi: Il faut au moins 4,5
+Elle: Je suis très loin 🥀
+Toi: Prends un rose plus foncé pour le texte
+Elle: Le rose foncé pour le texte et le rose clair pour la déco
+
+Elle: J'ai changé
+Toi: Alors
+Elle: 5,2 🔥
+Toi: Bravo
+Elle: Et c'est encore rose
+Toi: Tu gardes ton style
+Elle: Je garde mon rose et tout le monde peut lire mdr
+Toi: C'est le meilleur des deux
+Elle: C'est le violet de la paix de l'accessibilité genre
+
+Toi: Ensuite les images
+Elle: Quoi les images
+Toi: Il faut un texte alternatif
+Elle: Le alt?
+Toi: Pour que le lecteur d'écran décrive l'image
+Elle: Donc j'écris ce qu'il y a sur l'image
+Toi: Voilà
+Elle: Pour Pixel j'écris quoi
+Toi: Ce qu'il fait
+Elle: "Un chat noir qui cligne des yeux" 🔥
+
+Elle: J'ai mis des alt partout
+Toi: Montre
+Elle: "Monsieur Tofu, une peluche plate et très douce"
+Toi: C'est précis
+Elle: "Biscuit, un renard qui a l'air content"
+Toi: C'est parfait
+Elle: Les aveugles vont connaître mes peluches
+Toi: C'est le but
+Elle: Mes peluches sont accessibles à tous mdr
+
+Toi: Il y a aussi le clavier
+Elle: Le clavier?
+Toi: Certaines personnes naviguent sans souris
+Elle: Avec quoi
+Toi: Avec la touche tabulation
+Elle: J'essaie
+Elle: Je peux pas atteindre la page secrète 💔
+Toi: Parce que c'est un clic sur Pixel
+Elle: Pixel est inaccessible au clavier genre
+
+Toi: Il faut que Pixel soit un bouton
+Elle: Un vrai bouton?
+Toi: Comme ça on peut le sélectionner au clavier
+Elle: Et appuyer sur entrée 5 fois
+Toi: Voilà
+Elle: Le secret est accessible maintenant 🔥
+Toi: Même les secrets doivent être accessibles
+Elle: C'est la phrase la plus bizarre et vraie de l'année
+
+Elle: J'ai testé avec un lecteur d'écran
+Toi: Et?
+Elle: Il lit tout mon site
+Elle: Avec une voix de robot
+Toi: Ça donne quoi
+Elle: "Un chat noir qui cligne des yeux, bouton" genre
+Toi: Ptdr
+Elle: Pixel est devenu un bouton qui cligne mdr
+Toi: C'est réussi alors
+Elle: C'était émouvant d'entendre mon site 🔥
+
+Toi: Ton prof parle d'accessibilité?
+Elle: Un peu
+Elle: Mais pas autant que toi
+Toi: Mon tuteur m'en a parlé au stage
+Elle: Pour la pharmacie?
+Toi: Les clients âgés voient mal
+Elle: Nan mais attends c'est logique
+Elle: Une pharmacie doit être lisible pour tout le monde
+Toi: Surtout pour eux
+Elle: Les sites sont pour tout le monde 💔
+
+Elle: Je vais changer le site de la médiathèque aussi
+Toi: Il a des problèmes?
+Elle: Le même rose clair
+Toi: Tu as fait le même rose partout
+Elle: J'ai fait souffrir toute la ville mdr
+Toi: Ptdr
+Elle: Je répare mes erreurs
+Toi: C'est bien
+Elle: La médiathèque doit être lisible pour les grands-mères genre 🔥
+
+Toi: Ta grand-mère pourrait tester
+Elle: Ma grand-mère?
+Toi: Elle voit bien?
+Elle: Elle met tout en majuscules
+Elle: Donc elle voit mal je pense
+Toi: Elle serait la testeuse parfaite
+Elle: Ma grand-mère testeuse officielle d'accessibilité
+Toi: Elle va dire quoi
+Elle: "C'EST TRES LISIBLE MA CHERIE" 🔥

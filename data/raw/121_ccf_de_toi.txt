@@ -1,0 +1,162 @@
+Toi: J'ai mon CCF dans une semaine
+Elle: Sur quoi déjà
+Toi: Le projet du garage
+Elle: Les voitures et les factures
+Toi: Je dois le présenter devant un jury
+Elle: Tu stresses?
+Toi: Un peu
+Elle: Tu veux t'entraîner avec moi?
+Toi: Tu ferais le jury?
+Elle: Je ferais le jury sévère genre
+Toi: Avec un chapeau?
+Elle: Avec le chapeau de cow-boy mdr 🔥
+
+Elle: Ok je suis le jury
+Elle: Présentez-vous monsieur
+Toi: Ptdr
+Elle: Ne rigolez pas monsieur
+Toi: Bonjour, je présente une application de gestion pour un garage
+Elle: Pourquoi un garage
+Toi: Parce que les garages ont besoin de suivre les réparations
+Elle: Bonne réponse
+Elle: Continuez
+Toi: L'application permet d'ajouter un véhicule, une réparation et une facture
+Elle: Et si le client paie pas?
+Toi: Euh
+Elle: Le jury attend 🥀
+
+Toi: Je savais pas quoi répondre pour le client qui paie pas
+Elle: C'est une vraie question de jury genre
+Toi: Tu as raison
+Toi: Je peux ajouter un statut payé ou pas payé
+Elle: Et une alerte pour les factures en retard
+Toi: C'est une bonne idée
+Elle: Je suis une cliente de garage très exigeante mdr
+Toi: Tu as une voiture?
+Elle: Non mais j'imagine bien
+
+Elle: Montre-moi ta base de données
+Toi: Voilà le schéma
+Elle: Il y a une table client, une table véhicule et une table réparation
+Toi: Et une table facture
+Elle: Pk le véhicule est relié au client
+Toi: Parce qu'un client peut avoir plusieurs voitures
+Elle: Nan mais attends c'est logique
+Elle: Un client riche avec 5 voitures 🔥
+Toi: Ou une famille
+Elle: Ou une famille de clients riches mdr
+
+Toi: Le jury peut me poser des questions sur le code
+Elle: Tu connais ton code?
+Toi: Je l'ai écrit
+Elle: C'est pas pareil genre
+Toi: Comment ça
+Elle: On écrit du code et on l'oublie le lendemain
+Toi: C'est vrai
+Elle: Relis tes fonctions principales
+Elle: Et explique-les à Php
+Toi: À mon dragon?
+Elle: La méthode du canard mais avec un dragon 🔥
+
+Toi: J'ai expliqué tout mon code à Php
+Elle: Et il a compris?
+Toi: Il a rien dit
+Elle: C'est qu'il a compris
+Toi: Et moi j'ai trouvé un bug en expliquant
+Elle: Tu vois
+Elle: La méthode du dragon marche
+Toi: Une fonction qui calculait mal la TVA
+Elle: La TVA c'est quoi déjà
+Toi: Une taxe
+Elle: Ah les taxes
+Elle: Mon cerveau s'éteint quand on parle de taxes mdr
+
+Elle: Tu mets quoi pour le CCF
+Toi: Une chemise
+Elle: Une chemise noire?
+Toi: Une chemise blanche
+Elle: Toi en blanc?
+Toi: Pour le jury
+Elle: Nan mais attends il faut une photo
+Toi: Pourquoi
+Elle: C'est un événement historique genre 🔥
+Toi: C'est juste une chemise
+Elle: C'est la première chemise non noire de ta vie mdr
+
+Toi: Je suis devant la salle
+Elle: Tu passes à quelle heure
+Toi: Dans 10 minutes
+Elle: Respire
+Elle: Tu connais ton projet par cœur
+Toi: Je sais
+Elle: Et si tu as un trou tu passes et tu reviens
+Toi: Ta phrase magique
+Elle: C'était ta phrase à la base genre
+Toi: On l'utilise tous les deux maintenant
+Elle: C'est notre phrase commune 🔥
+Elle: Bonne chance
+
+Toi: C'est fini
+Elle: ALORS
+Toi: Ça s'est bien passé
+Elle: Vraiment?
+Toi: Ils m'ont demandé ce qui se passe si un client paie pas
+Elle: NON
+Elle: Ma question?
+Toi: Ta question exacte
+Elle: Et tu as répondu quoi
+Toi: Le statut payé et l'alerte pour les retards
+Elle: Jsuis morte
+Elle: Le jury a pensé comme moi
+Toi: Tu m'as sauvé
+Elle: Je suis une jury professionnelle mdr 🔥
+
+Elle: Tu as eu ta note?
+Toi: 16
+Elle: 16 🔥
+Toi: Le jury a aimé l'alerte des factures
+Elle: Mon idée
+Toi: Ton idée
+Elle: Je veux des droits d'auteur genre
+Toi: Je te paie en chocolat chaud
+Elle: Le contrat habituel
+Toi: Le contrat habituel
+Elle: C'est validé mdr
+
+Toi: Merci pour l'entraînement
+Elle: De rien
+Elle: C'était drôle de faire le jury
+Toi: Tu étais très sérieuse
+Elle: J'étais sérieuse avec un chapeau imaginaire
+Toi: Le chapeau t'allait bien
+Elle: Il était imaginaire
+Toi: Il t'allait bien quand même
+Elle: Ptdr t'es bizarre 🔥
+Elle: Mais merci
+
+Elle: Tu as encore des CCF?
+Toi: Un en juin
+Elle: Sur quoi
+Toi: Sur le réseau
+Elle: Les masques de sous-réseau
+Toi: Et les switchs
+Elle: Et le câble dans le mauvais port mdr
+Toi: Ça m'arrivera plus
+Elle: Tu dis ça mais c'est ton point-virgule à toi genre
+Toi: Mon point-virgule réseau
+Elle: Je referai le jury en juin
+Elle: Avec des questions encore plus méchantes 🔥
+
+Toi: Tu sais quoi
+Elle: Quoi
+Toi: Tu ferais une bonne prof
+Elle: Moi?
+Toi: Tu poses les bonnes questions
+Toi: Et tu expliques avec des images
+Elle: Avec des peluches et des tartes
+Toi: Ça marche bien
+Elle: Je sais pas si je veux être prof
+Elle: Mais j'aime bien aider genre
+Toi: Ça se voit
+Elle: Merci
+Elle: Ça me touche vraiment 🔥

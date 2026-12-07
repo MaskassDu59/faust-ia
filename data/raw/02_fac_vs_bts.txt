@@ -32,27 +32,6 @@ Toi: Au moins le prof connaît mon prénom
 Elle: Moi le prof il connaît même pas le numéro de la salle
 Elle: Il s'est trompé d'amphi la semaine dernière 🥀
 
-Toi: Tu fais quoi l'année prochaine?
-Elle: L2 normalement
-Elle: Et toi?
-Toi: Deuxième année de BTS et après peut-être une licence pro
-Elle: Donc tu vas finir à la fac
-Elle: Tu vas revenir vers la lumière
-Toi: Je vais revenir avec de l'expérience
-Elle: On t'accueillera avec un amphi de 400 personnes
-Toi: Génial
-
-Elle: J'ai une question sérieuse
-Toi: Vas-y
-Elle: Vous avez des stages en BTS?
-Toi: Ouais deux
-Elle: Ok là je suis jalouse
-Elle: Nous on en a pas avant la L3
-Toi: Je te raconterai
-Elle: Tu me prends dans ton stage en stagiaire de stagiaire
-Toi: Tu feras les cafés
-Elle: Je ferai les cafés ET je corrigerai ton css
-
 Toi: Ton partiel de maths ça s'est passé comment
 Elle: Ne me parle pas de ça
 Toi: À ce point?
@@ -66,14 +45,6 @@ Elle: Vous avez des QCM avec des dessins
 Toi: N'importe quoi
 Elle: Je plaisante
 Elle: Un peu
-
-Elle: Sarah m'a demandé c'est quoi la différence entre la fac et le BTS
-Toi: Et t'as dit quoi
-Elle: Que le BTS c'est la fac mais avec des horaires de lycée
-Toi: C'est pas faux
-Toi: Et la fac c'est le BTS mais où personne vérifie si t'es là
-Elle: C'est pas faux non plus
-Elle: Bon on est d'accord pour une fois
 
 Toi: On a fait du SQL aujourd'hui
 Elle: Nous aussi
@@ -197,28 +168,6 @@ Elle: Genre en février
 Elle: Pour un partiel de décembre
 Toi: Le suspense
 
-Elle: Tu bosses à la bibliothèque toi?
-Toi: Le cdi du lycée parfois
-Elle: Le cdi
-Elle: C'est trop mignon
-Toi: Arrête
-Elle: Moi je vais à la bu
-Elle: Il y a 3 étages et des gens qui révisent depuis 7h du matin
-Elle: C'est un peu effrayant
-Toi: Et toi tu révises?
-Elle: Moi je vais à la bu pour avoir l'air de réviser
-Elle: C'est différent
-
-Toi: Mon prof dit qu'avec un BTS on trouve du travail direct
-Elle: Le mien dit qu'avec une licence on peut faire un master
-Toi: Donc encore des études
-Elle: Oui mais après on gagne plus
-Toi: Après 5 ans
-Elle: C'est un investissement
-Toi: Moi en 5 ans j'aurai déjà de l'expérience
-Elle: Bon ok tu marques un point
-Elle: Ne t'habitue pas
-
 Elle: Il y a un mec de ma promo qui vient en cours en pyjama
 Toi: Sérieux?
 Elle: Un vrai pyjama avec des nuages
@@ -253,14 +202,6 @@ Toi: Et vous faites quoi en TD
 Elle: Des exercices
 Elle: Et on attend que quelqu'un d'autre réponde au tableau
 
-Elle: L'alternance ça existe en BTS?
-Toi: Oui certains le font
-Elle: Donc ils sont payés pour aller en cours
-Toi: Payés pour travailler en entreprise et aller en cours
-Elle: Je suis en train de remettre en question tous mes choix
-Toi: Tu peux faire une licence pro en alternance après
-Elle: Ne me tente pas
-
 Toi: J'ai vu ton planning, t'as un trou de 4h le mardi
 Elle: Oui
 Elle: Le trou de la mort
@@ -290,6 +231,26 @@ Elle: Mais au moins on peut s'aider
 Elle: Ça c'est cool
 Toi: Ouais
 
+Elle: Sarah m'a demandé c'est quoi la différence entre la fac et le BTS
+Toi: Et t'as dit quoi
+Elle: Que le BTS c'est la fac mais avec des horaires de lycée
+Toi: C'est pas faux
+Toi: Et la fac c'est le BTS mais où personne vérifie si t'es là
+Elle: C'est pas faux non plus
+Elle: Bon on est d'accord pour une fois
+
+Elle: Tu bosses à la bibliothèque toi?
+Toi: Le cdi du lycée parfois
+Elle: Le cdi
+Elle: C'est trop mignon
+Toi: Arrête
+Elle: Moi je vais à la bu
+Elle: Il y a 3 étages et des gens qui révisent depuis 7h du matin
+Elle: C'est un peu effrayant
+Toi: Et toi tu révises?
+Elle: Moi je vais à la bu pour avoir l'air de réviser
+Elle: C'est différent
+
 Elle: Le BTS ça a des vacances différentes de la fac?
 Toi: Je crois qu'on a les vacances scolaires
 Elle: Nous on a une semaine à la Toussaint et c'est tout jusqu'à Noël
@@ -298,13 +259,3 @@ Elle: DEUX
 Elle: Ok le BTS c'est vraiment le lycée
 Toi: Le lycée avec des vacances, oui
 Elle: Je suis jalouse et je l'assume
-
-Toi: Je pense que le meilleur c'est de faire les deux
-Elle: Comment ça
-Toi: BTS puis licence pro, comme ça t'as la pratique et la théorie
-Elle: Mmh
-Elle: C'est un peu malin
-Elle: Je déteste quand t'as raison
-Toi: Ça arrive souvent alors
-Elle: Non ça arrive une fois par mois
-Elle: Et t'as utilisé celle de décembre

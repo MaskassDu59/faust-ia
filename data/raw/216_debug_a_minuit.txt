@@ -1,0 +1,129 @@
+Elle: Tu dors?
+Toi: Pas encore
+Elle: J'ai un bug 🥀
+Toi: À 23h30?
+Elle: Je dois rendre le projet demain
+Toi: Ok envoie
+Elle: Merci
+Elle: Tu es mon sauveur de minuit genre
+Toi: C'est quoi le bug
+Elle: Le formulaire envoie rien
+
+Toi: Tu as une erreur dans la console?
+Elle: J'ai pas regardé
+Toi: Regarde toujours la console
+Elle: Je sais
+Elle: Je panique et j'oublie
+Toi: Alors
+Elle: "Cannot read properties of null"
+Toi: Ton script trouve pas un élément
+Elle: Il trouve pas mon bouton 💔
+
+Toi: Ton script est en haut de la page?
+Elle: Dans la tête du html
+Toi: Il se lance avant que le bouton existe
+Elle: Nan mais attends il cherche le bouton trop tôt
+Toi: Il arrive avant la fête
+Elle: Mon script arrive avant les invités genre
+Toi: Mets-le à la fin
+Elle: Ou j'ajoute defer?
+Toi: Ou defer
+Elle: J'ai appris defer la semaine dernière 🔥
+
+Elle: J'ai mis defer
+Toi: Ça marche?
+Elle: Le bouton marche
+Elle: Mais le formulaire envoie toujours rien
+Toi: Deuxième bug
+Elle: Les bugs arrivent en famille
+Toi: Tu as un preventDefault?
+Elle: Oui
+Toi: Et après tu envoies?
+Elle: Après le preventDefault il y a rien 🥀
+
+Toi: Tu as oublié la suite
+Elle: J'avais commenté la suite pour tester
+Toi: Et tu as oublié de décommenter
+Elle: J'ai oublié de décommenter genre
+Toi: Ptdr
+Elle: Le raccourci pour commenter m'a trahie
+Toi: Le raccourci t'a pas trahie
+Elle: Bon c'est moi qui ai trahi le raccourci
+
+Elle: Ça marche
+Toi: Tout?
+Elle: Le formulaire envoie 🔥
+Toi: Bravo
+Elle: Il est minuit
+Toi: Avant le réveil à l'envers
+Elle: Le réveil à l'envers arrive dans 0 minute genre
+Toi: Ptdr
+Elle: Tu vas me l'envoyer maintenant?
+Toi: Je te l'envoie maintenant
+Elle: Pixel aurait pas sauté ce soir 💔
+
+Toi: Tu as tout commit?
+Elle: Pas encore
+Toi: Commit maintenant
+Elle: Avec quel message
+Toi: Ce que tu as changé
+Elle: "Correction du script trop pressé et du commentaire oublié"
+Toi: C'est clair
+Elle: C'est clair et honnête
+Toi: Le prof va aimer
+Elle: Le prof aime mes messages honnêtes 🔥
+
+Elle: Merci d'être resté
+Toi: Normal
+Elle: C'est pas normal à minuit
+Toi: Tu fais pareil pour moi
+Elle: C'est vrai
+Elle: On est des sauveurs de minuit genre
+Toi: Les débuggeurs de nuit
+Elle: Les super-héros du debug nocturne 🔥
+Toi: Avec des capes
+Elle: Avec des capes et des chips nature
+
+Toi: Tu sais ce qui t'a aidée
+Elle: Toi
+Toi: La console
+Elle: La console et toi
+Toi: Sans la console j'aurais rien trouvé
+Elle: Donc la console est le vrai héros
+Toi: La console est le héros
+Elle: Je vais lui faire un dessin genre
+Toi: Un dessin de console?
+Elle: Une console avec une cape
+
+Elle: Le projet est rendu
+Toi: À l'heure?
+Elle: À 8h du matin
+Toi: Tu as dormi?
+Elle: 6h 🔥
+Toi: C'est correct
+Elle: Tu parles comme Inès
+Toi: Ptdr
+Elle: 6h c'est correct en langage Inès genre
+Toi: Et le projet marche
+Elle: Le projet marche et Pixel a sauté ce matin
+
+Toi: Il faut que tu commences plus tôt
+Elle: Je sais
+Toi: Pas la veille à 23h
+Elle: La prochaine fois je commence une semaine avant
+Toi: Promis?
+Elle: Promis jusqu'à la prochaine fois genre 💔
+Toi: C'est pas une vraie promesse
+Elle: C'est une promesse de Faustine
+Elle: Elle marche à moitié
+
+Toi: La prochaine fois je te rappelle
+Elle: Avec un message?
+Toi: Une semaine avant
+Elle: Un réveil de projet
+Toi: Le réveil de projet
+Elle: Un nouveau rituel 🔥
+Toi: Après le réveil humain et le réveil à l'envers
+Elle: Tu es mon réveil pour tout genre
+Toi: Je suis une horloge
+Elle: Tu es l'horloge la plus gentille du monde

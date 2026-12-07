@@ -1,0 +1,163 @@
+Elle: J'ai encore envie de refaire mon site
+Toi: Encore
+Elle: Juste la page d'accueil
+Toi: Tu dis toujours juste
+Elle: Cette fois c'est vraiment juste la page d'accueil mdr
+Toi: Pourquoi
+Elle: Elle fait trop vide
+Elle: Il y a mon prénom et Pixel le chat
+Toi: C'est déjà bien
+Elle: C'est mignon mais ça dit rien sur moi 🥀
+Toi: Ajoute une petite phrase
+Elle: Quelle phrase
+Toi: Ce que tu fais et ce que tu aimes
+Elle: Ok je réfléchis
+
+Elle: J'ai écrit ma phrase
+Toi: Montre
+Elle: "Étudiante en informatique, je fais des sites et je centre des divs"
+Toi: Ptdr
+Elle: C'est trop?
+Toi: C'est parfait
+Toi: C'est honnête et drôle
+Elle: Nan mais attends tu trouves vraiment ça bien?
+Toi: Vraiment
+Elle: C'est validé, je la garde 🔥
+
+Toi: Tu ajoutes quoi d'autre
+Elle: Une section projets
+Toi: Avec quoi dedans
+Elle: Le site de la médiathèque, le jeu du pendu et le site de notes d'anime
+Toi: Le pendu en terminal?
+Elle: Le pendu en terminal oui
+Elle: C'est mon premier projet
+Toi: Il est un peu simple
+Elle: Il est simple mais il est sentimental genre
+Toi: Comme Lapin
+Elle: Comme Lapin oui
+Elle: Les premiers projets sont des doudous
+
+Elle: Je sais pas quelles couleurs mettre
+Toi: Rose
+Elle: Évidemment rose
+Elle: Mais quel rose
+Toi: Tu as 5 roses maintenant
+Elle: J'en ai 6
+Elle: J'ai ajouté le rose bonbon
+Toi: Prends le rose guimauve
+Elle: Pk
+Toi: C'est ton préféré du moment
+Elle: Tu connais mes roses mieux que moi mdr
+Elle: C'est validé, rose guimauve 🔥
+
+Toi: Tu veux que je regarde ton code
+Elle: Tu vas mettre des commentaires pourquoi
+Toi: Que des commentaires gentils
+Elle: Promis?
+Toi: Promis
+Elle: Ok envoie tes remarques
+Toi: Ton html est propre
+Toi: Mais tu as 4 fichiers css
+Elle: Seulement 4?
+Toi: C'est beaucoup pour une page
+Elle: J'en avais 6 avant genre
+Toi: Tu progresses
+Elle: Je progresse en nombre de fichiers 💔
+
+Elle: J'ai fusionné mes fichiers css
+Toi: Combien maintenant
+Elle: Un seul
+Toi: Bravo
+Elle: Il fait 800 lignes 🥀
+Toi: C'est long
+Elle: C'est un roman de css
+Toi: Tu peux enlever ce qui sert plus
+Elle: Comment je sais ce qui sert plus
+Toi: Tu commentes une règle et tu regardes si ça change
+Elle: C'est une méthode de détective
+Elle: J'aime bien jsuis douée pour ça
+
+Elle: J'ai enlevé 300 lignes
+Toi: 300?
+Elle: 300 lignes qui servaient à rien
+Elle: Des restes des anciennes versions
+Toi: Des fantômes de css
+Elle: Des fantômes de css oui mdr
+Elle: Comme les médicaments fantômes de ton stage
+Toi: Les fantômes sont partout dans le code
+Elle: Le code est une maison hantée 🔥
+
+Toi: Tu as mis la page secrète?
+Elle: La page secrète reste
+Elle: On clique 5 fois sur Pixel maintenant
+Toi: Plus sur le logo?
+Elle: Pixel c'est mieux
+Elle: Il cligne des yeux quand on clique
+Toi: Et après 5 fois?
+Elle: Il fait un clin d'œil et la page s'ouvre
+Toi: C'est génial
+Elle: C'est mon meilleur easter egg genre 🔥
+
+Elle: Ma mère a trouvé la page secrète
+Toi: Comment
+Elle: Elle a cliqué sur Pixel par hasard
+Elle: Elle croyait que c'était un bouton pour fermer
+Toi: Et elle a vu les peluches?
+Elle: Elle a vu toutes les peluches
+Elle: Avec leur nom
+Toi: Et elle a dit quoi
+Elle: Elle a dit "tu as vraiment 31 peluches?" 💔
+Toi: Ptdr
+Elle: Elle découvre le nombre exact grâce à mon site mdr
+
+Toi: Ton site marche sur téléphone?
+Elle: Je teste
+Elle: Ça marche
+Elle: Sauf Pixel
+Toi: Il fait quoi
+Elle: Il est énorme
+Elle: Il prend la moitié de l'écran 🥀
+Toi: Il faut réduire sa taille sur petit écran
+Elle: Une media query pour Pixel
+Toi: Une media query pour Pixel
+Elle: Mon chat a sa propre media query genre
+Toi: Il est important
+Elle: C'est le chat le plus important du web
+
+Elle: Le site est en ligne
+Toi: La nouvelle version?
+Elle: La version 6
+Toi: Elle est belle
+Elle: Merci
+Elle: Avec la phrase des divs
+Elle: Et Pixel qui cligne
+Toi: Et la page secrète
+Elle: Et la page secrète avec 31 peluches 🔥
+Toi: Tu as fini pour de vrai?
+Elle: Pour de vrai
+Elle: Jusqu'à la version 7 mdr
+
+Toi: Ton site a combien de visites
+Elle: 47 cette semaine
+Toi: C'est bien
+Elle: Dont 20 de ma mère
+Toi: Elle regarde souvent
+Elle: Elle clique sur Pixel tous les jours
+Elle: Elle dit qu'il lui fait un clin d'œil 💔
+Toi: C'est mignon
+Elle: C'est très mignon
+Elle: Ma mère est la plus grande fan de mon chat genre
+
+Elle: Tu devrais faire un site perso aussi
+Toi: Moi?
+Elle: Pour ton BTS
+Elle: Pour montrer tes projets
+Toi: Je sais pas faire du beau front
+Elle: Je t'aide
+Toi: Tu vas mettre du rose
+Elle: Je vais mettre du noir
+Elle: Un noir élégant
+Toi: Le noir élégant existe?
+Elle: Je viens de l'inventer pour toi 🔥
+Toi: Ok on fait ça ce week-end
+Elle: C'est validé

@@ -1,0 +1,140 @@
+Elle: Ton stage ça avance?
+Toi: Ça avance
+Toi: Je travaille sur la recherche de produits
+Elle: Le logiciel de la pharmacie?
+Toi: Oui
+Toi: Ils mettent 30 secondes à trouver un médicament
+Elle: 30 secondes c'est long?
+Toi: Pour une pharmacie c'est très long
+Elle: Les clients attendent genre
+Toi: Et la pharmacienne s'énerve contre l'écran
+Elle: Comme moi contre le css mdr
+
+Toi: J'ai trouvé pourquoi c'est lent
+Elle: Pourquoi
+Toi: Il y a pas d'index sur la table
+Elle: Nan mais attends
+Elle: Le sommaire du livre
+Toi: Le sommaire du livre
+Elle: Comme tu m'avais expliqué
+Toi: Sans index la base lit toute la table
+Elle: Elle lit tous les médicaments un par un 🥀
+Toi: 40 000 médicaments
+Elle: La pauvre base de données
+
+Elle: Et tu as ajouté l'index?
+Toi: Mon tuteur a dit oui
+Toi: J'ai ajouté l'index
+Elle: Et alors
+Toi: La recherche prend une demi-seconde
+Elle: Une demi-seconde 🔥
+Toi: Au lieu de 30
+Elle: Tu as rendu la pharmacie 60 fois plus rapide
+Toi: Pour la recherche
+Elle: Tu es un héros pharmaceutique mdr
+
+Toi: La pharmacienne m'a remercié
+Elle: Elle a dit quoi
+Toi: Elle a dit que c'était un miracle
+Elle: Comme ma mère avec ma chambre
+Toi: Ptdr
+Elle: Les miracles sont partout cette année genre
+Toi: Ce sont juste des index
+Elle: Pour elle c'est un miracle
+Elle: Et pour moi aussi 🔥
+
+Elle: Tu fais quoi d'autre au stage
+Toi: Des petites corrections
+Toi: Des boutons mal placés
+Toi: Des textes avec des fautes
+Elle: Des fautes?
+Toi: Le bouton de validation disait "valliderr"
+Elle: Ptdr
+Elle: Avec deux r?
+Toi: Et deux l
+Elle: Depuis combien de temps
+Toi: Depuis 3 ans d'après mon tuteur
+Elle: Personne l'a corrigé pendant 3 ans
+
+Toi: Mon tuteur m'a confié un vrai projet
+Elle: Un vrai?
+Toi: Un petit module pour les commandes
+Elle: Tu es content?
+Toi: Très content
+Toi: Un peu stressé aussi
+Elle: C'est normal
+Elle: Tu vas gérer genre
+Toi: Tu crois?
+Elle: Tu as rendu la pharmacie 60 fois plus rapide
+Elle: Tu peux faire un module 🔥
+
+Elle: Le module avance?
+Toi: J'ai fait le schéma
+Elle: Avec des tables?
+Toi: Commande, produit et fournisseur
+Elle: Et la jointure
+Toi: Et les jointures
+Elle: Je comprends ton schéma
+Elle: Nan mais attends je comprends un vrai schéma professionnel
+Toi: Tu as fait la base des peluches
+Elle: Les peluches m'ont préparée au monde professionnel mdr
+
+Toi: J'ai un bug dans le module
+Elle: Raconte
+Toi: Les commandes s'enregistrent deux fois
+Elle: Deux fois?
+Toi: Quand on clique sur le bouton
+Elle: Tu as cliqué deux fois?
+Toi: Non une seule
+Elle: Le bouton est peut-être relié deux fois
+Toi: Attends je regarde
+Toi: C'est ça
+Elle: Jsuis douée 🔥
+Toi: L'événement était ajouté deux fois
+Elle: Mon double clic de l'année dernière m'a appris ça
+
+Elle: Tu as encore combien de semaines
+Toi: 3 semaines
+Elle: Et après?
+Toi: Je rentre en cours
+Toi: Et je présente mon stage à l'oral
+Elle: Un autre oral
+Toi: Un autre oral
+Elle: Je ferai le jury
+Toi: Encore?
+Elle: Je suis la jury officielle de tous tes oraux mdr
+
+Toi: Mon tuteur m'a donné un conseil
+Elle: Lequel
+Toi: Toujours tester avec des vraies données
+Elle: Pas des fausses?
+Toi: Les fausses données cachent les bugs
+Elle: C'est logique
+Elle: Avec des peluches inventées je verrais pas les bugs genre
+Toi: Avec 31 vraies peluches tu les vois
+Elle: Avec 31 vraies peluches je vois tout 🔥
+
+Elle: Tu aimes ton stage?
+Toi: J'aime bien
+Toi: J'ai l'impression d'être utile
+Elle: Tu es utile
+Elle: Tu as sauvé la pharmacie des 30 secondes
+Toi: Et du bouton "valliderr"
+Elle: Et du bouton "valliderr"
+Toi: Ce sont des petites choses
+Elle: Les petites choses c'est ce qui compte
+Elle: C'est ta propre méthode genre
+
+Toi: Le module est fini
+Elle: Déjà?
+Toi: Mon tuteur l'a testé
+Elle: Et?
+Toi: Il marche
+Toi: Ils vont l'utiliser la semaine prochaine
+Elle: Nan mais attends ton code va être utilisé pour de vrai 🔥
+Toi: Pour de vrai
+Elle: Par des vraies pharmaciennes
+Toi: Avec des vraies commandes
+Elle: Jsuis fière de toi
+Toi: Merci
+Elle: Tu mérites un chocolat chaud et une nouille géante mdr

@@ -1,0 +1,128 @@
+Toi: Tu as pensé au mode sombre pour ton site?
+Elle: Le mode sombre?
+Toi: Pour les gens qui préfèrent les fonds foncés
+Elle: Comme toi
+Toi: Comme moi
+Elle: Un mode noir élégant pour mon site rose
+Toi: Ce serait bien
+Elle: Ça va être un défi genre 🔥
+Toi: Pourquoi
+Elle: Le rose sur du noir c'est bizarre
+
+Elle: Comment on fait
+Toi: Avec des variables css
+Elle: Des variables en css?
+Toi: Tu définis tes couleurs une fois
+Toi: Et tu les changes selon le mode
+Elle: Nan mais attends le css a des variables
+Toi: Depuis longtemps
+Elle: J'écrivais mon rose 50 fois à la main 💔
+Toi: Ptdr
+Elle: Le même code couleur 50 fois mdr
+
+Elle: J'ai fait les variables
+Toi: Combien
+Elle: 6 variables
+Toi: Pour tes 6 roses?
+Elle: Pour mes 6 roses évidemment 🔥
+Toi: Et le fond?
+Elle: Une variable fond et une variable texte
+Toi: Donc 8
+Elle: 8 variables
+Toi: Et maintenant le mode sombre change juste les variables
+Elle: C'est trop malin
+
+Toi: Ça marche?
+Elle: Ça marche
+Elle: Mais le rose est trop vif sur le noir 🥀
+Toi: Il faut adapter
+Elle: Adapter?
+Toi: Des roses plus doux pour le mode sombre
+Elle: Des roses de nuit
+Toi: Des roses de nuit
+Elle: C'est poétique mdr
+
+Elle: J'ai inventé le rose de nuit
+Toi: C'est quoi
+Elle: Un rose un peu gris
+Elle: Comme un rose fatigué
+Toi: Un rose qui va dormir
+Elle: Un rose qui va dormir genre 🔥
+Toi: Ça rend bien?
+Elle: Ça rend trop bien
+Elle: J'ai 7 roses maintenant
+
+Toi: Comment on choisit le mode
+Elle: Avec un bouton?
+Toi: Ou automatique selon le système
+Elle: Le système sait si je veux du noir?
+Toi: Si tu l'as réglé dans ton ordi
+Elle: Nan mais attends mon ordi sait mes préférences
+Toi: Une media query les détecte
+Elle: Le css lit dans mes pensées 💔
+
+Elle: J'ai fait les deux
+Toi: Automatique et bouton?
+Elle: Automatique au début
+Elle: Et un bouton pour changer
+Toi: C'est la meilleure solution
+Elle: Le bouton c'est une lune et un soleil 🔥
+Toi: Évidemment
+Elle: Avec un chat qui dort sur la lune genre
+Toi: Et sur le soleil?
+Elle: Un chat qui prend le soleil mdr
+
+Toi: Il faut mémoriser le choix
+Elle: Pour quand on revient?
+Toi: Sinon ça revient au mode par défaut
+Elle: Le localStorage
+Toi: Tu te souviens
+Elle: La boîte de rangement de Sarah 🔥
+Toi: Exactement
+Elle: Le localStorage range mon choix de lune
+Toi: Tu progresses vite
+Elle: Je réutilise mes vieux trucs mdr
+
+Elle: Pixel en mode sombre
+Toi: Quoi
+Elle: Il est invisible 💔
+Toi: Ptdr
+Elle: Il est noir sur noir
+Toi: Ton chat est noir?
+Elle: Pixel est noir avec des yeux verts
+Toi: Il faut lui donner un contour
+Elle: Un contour rose de nuit
+Toi: Ça marche?
+Elle: Pixel brille dans le noir maintenant genre 🔥
+
+Toi: Le site est beau en sombre?
+Elle: Il est trop beau
+Elle: Je crois que je préfère le mode sombre
+Toi: Nan
+Elle: Ne dis rien
+Toi: Tu deviens team noir
+Elle: Je suis team rose de nuit
+Elle: C'est différent genre
+Toi: Le rose de nuit c'est presque du noir
+Elle: C'est un rose qui a rencontré ton noir 🔥
+
+Elle: Ma mère a vu le mode sombre
+Toi: Elle a aimé?
+Elle: Elle a dit "c'est cassé, il fait tout noir"
+Toi: Ptdr
+Elle: Je lui ai montré le bouton
+Toi: Et?
+Elle: Elle clique sur le soleil tous les matins maintenant
+Toi: Elle est team soleil
+Elle: Ma mère est team soleil et team sticker mdr
+
+Toi: Tu sais quoi
+Elle: Quoi
+Toi: On a mélangé nos styles
+Elle: Mon rose et ton noir
+Toi: Ton site a du noir maintenant
+Elle: Et ton site a un easter egg de peluches
+Toi: On s'influence
+Elle: On s'influence depuis le début 🔥
+Toi: Le rose de nuit
+Elle: Le rose de nuit c'est notre couleur commune mdr

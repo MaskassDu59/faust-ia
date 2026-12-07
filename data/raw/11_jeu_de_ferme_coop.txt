@@ -246,17 +246,6 @@ Elle: C'est le contraire de la fac
 Toi: C'est pour ça que tu y joues pendant les partiels
 Elle: C'est ma thérapie verte
 
-Toi: On se fait une session ce week-end?
-Elle: Oui
-Elle: J'ai un objectif
-Toi: Lequel
-Elle: Trouver un diamant dans la mine
-Toi: Ça fait des semaines que tu le cherches
-Elle: Ce week-end c'est le bon
-Elle: Je le sens
-Toi: Tu dis ça tous les week-ends
-Elle: Et un jour j'aurai raison
-
 Elle: J'AI TROUVÉ UN DIAMANT
 Toi: Sérieux?
 Elle: Oui
@@ -277,3 +266,14 @@ Elle: C'est un peu notre café du soir
 Toi: Ouais
 Elle: Avec des vaches
 Toi: Avec des vaches oui
+
+Toi: On se fait une session ce week-end?
+Elle: Oui
+Elle: J'ai un objectif
+Toi: Lequel
+Elle: Trouver un diamant dans la mine
+Toi: Ça fait des semaines que tu le cherches
+Elle: Ce week-end c'est le bon
+Elle: Je le sens
+Toi: Tu dis ça tous les week-ends
+Elle: Et un jour j'aurai raison

@@ -141,7 +141,7 @@ Elle: Donc si je mets le mot de passe dans mon code et que je pousse
 Toi: Tout le monde peut le voir
 Elle: J'ai fait ça
 Toi: Quand?
-Elle: L'année dernière
+Elle: Au lycée
 Elle: Pour le projet de groupe
 Toi: Il faut changer le mot de passe
 Elle: La base existe plus

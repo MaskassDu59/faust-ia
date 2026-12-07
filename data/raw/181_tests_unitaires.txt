@@ -1,0 +1,135 @@
+Elle: C'est quoi les tests unitaires
+Toi: Des petits programmes qui vérifient ton code
+Elle: Le code vérifie le code?
+Toi: Oui
+Elle: C'est un peu bizarre genre
+Toi: Tu écris une fonction
+Toi: Et un test qui vérifie qu'elle donne le bon résultat
+Elle: Comme une interro pour ma fonction
+Toi: Exactement
+Elle: Mes fonctions passent des examens mdr
+
+Elle: Le prof veut des tests pour notre projet
+Toi: En js?
+Elle: En js
+Toi: Tu as une fonction pour la moyenne des notes?
+Elle: Celle qui donnait 47
+Toi: Celle-là
+Toi: Tu fais un test qui vérifie que 4 et 7 donnent 5,5
+Elle: Et si ça donne 47?
+Toi: Le test échoue
+Elle: Le test aurait attrapé mon bug 🔥
+
+Toi: Tu vois l'intérêt
+Elle: Je vois
+Elle: Si j'avais eu un test je l'aurais vu tout de suite
+Toi: Avant que ton anime ait 47
+Elle: Avant le scandale du 47
+Toi: Les tests protègent contre les erreurs bêtes
+Elle: J'ai beaucoup d'erreurs bêtes genre
+Toi: Donc tu as besoin de beaucoup de tests
+Elle: J'ai besoin d'une armée de tests 💔
+
+Elle: J'ai écrit mon premier test
+Toi: Il passe?
+Elle: Il est vert 🔥
+Toi: Bravo
+Elle: C'est trop satisfaisant
+Elle: Un petit point vert
+Toi: Comme le répéteur
+Elle: Comme le perroquet qui passe au vert genre
+Toi: Le vert c'est la couleur du succès
+Elle: Après le rose
+
+Toi: Teste aussi les cas bizarres
+Elle: Les cas bizarres?
+Toi: Une liste vide
+Toi: Une note négative
+Elle: Qui met une note négative à un anime
+Toi: Noah peut-être
+Elle: Ptdr
+Elle: C'est vrai il en est capable genre
+Toi: Donc tu testes le cas Noah
+Elle: Le test anti-Noah 🔥
+
+Elle: Le test de la liste vide échoue
+Toi: Qu'est-ce qu'il donne
+Elle: NaN
+Toi: Division par zéro
+Elle: Pk
+Toi: Tu divises par le nombre de notes
+Toi: Et il y a zéro note
+Elle: Nan mais attends je divise par rien
+Toi: Ça donne NaN
+Elle: Not a Number
+Elle: Mon code dit "c'est pas un nombre" en anglais mdr
+
+Toi: Il faut gérer le cas
+Elle: Je fais comment
+Toi: Si la liste est vide tu renvoies zéro
+Elle: Ou un message?
+Toi: Ou un message
+Elle: "Pas encore de note"
+Toi: C'est bien
+Elle: Avec Pixel qui attend 🔥
+Toi: Pixel est partout
+Elle: Pixel est le gardien de tous mes cas bizarres
+
+Elle: J'ai 12 tests
+Toi: 12?
+Elle: Tous verts
+Toi: Bravo
+Elle: Il y a le test anti-Noah
+Elle: Le test de la liste vide
+Elle: Et le test du 47
+Toi: Le test du 47?
+Elle: Pour vérifier que le scandale revient jamais mdr
+Toi: C'est un test historique
+Elle: C'est un test de mémoire 🔥
+
+Toi: Tu sais qu'on peut écrire les tests avant le code
+Elle: Avant?
+Toi: Ça s'appelle le TDD
+Elle: Le quoi
+Toi: Tu écris d'abord ce que la fonction doit faire
+Toi: Et après tu codes jusqu'à ce que le test passe
+Elle: C'est comme faire le plan avant le rapport
+Toi: Un peu
+Elle: C'est la méthode de Sarah appliquée au code genre
+Toi: Sarah ferait du TDD
+Elle: Sarah fait du TDD dans sa vie entière
+
+Elle: J'ai essayé le TDD
+Toi: Et?
+Elle: C'est bizarre
+Elle: J'ai écrit un test qui échoue exprès
+Toi: C'est normal au début
+Elle: J'ai jamais voulu qu'un truc échoue 💔
+Toi: Après tu codes
+Elle: Et après il passe au vert
+Elle: Et c'est encore plus satisfaisant genre 🔥
+Toi: Du rouge au vert
+Elle: Comme un feu qui passe au vert mdr
+
+Toi: Ton prof a vu tes tests?
+Elle: Il a vu
+Toi: Et?
+Elle: Il a aimé le nom des tests
+Toi: Quels noms
+Elle: "test du scandale du 47"
+Elle: "test anti Noah"
+Toi: Ptdr
+Elle: Il a dit que c'était peu professionnel mais très clair
+Toi: C'est un compliment
+Elle: C'est un compliment avec un avertissement mdr
+
+Elle: Tu fais des tests au stage?
+Toi: Un peu
+Toi: Mon tuteur en veut pour les fonctions importantes
+Elle: Comme le calcul des commandes
+Toi: Comme les commandes
+Elle: Un bug dans les commandes c'est grave
+Toi: Ça peut commander 100 boîtes au lieu de 10
+Elle: Une pharmacie remplie de boîtes 💔
+Toi: Les tests évitent ça
+Elle: Les tests sauvent les pharmacies genre 🔥

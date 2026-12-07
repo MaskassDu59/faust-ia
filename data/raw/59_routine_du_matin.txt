@@ -43,20 +43,6 @@ Elle: Mais je le pratique tous les jours
 Toi: Tu es une athlète du bus
 Elle: Une athlète de haut niveau 🔥
 
-Elle: Le chauffeur sympa est revenu
-Toi: Celui qui connaît ton prénom?
-Elle: Celui-là oui
-Elle: Il était en vacances
-Elle: Il m'a dit "bonjour Faustine, alors cette L2?"
-Toi: Il sait que tu es en L2?
-Elle: Je lui ai raconté
-Elle: Il y a des embouteillages, on a le temps de parler
-Toi: Tu connais sa vie aussi?
-Elle: Il a deux filles et un jardin avec des tomates
-Toi: Comme la collègue de ta mère
-Elle: Je collectionne les vies des gens
-Elle: Après les peluches c'est ma deuxième collection
-
 Toi: Tu te maquilles le matin?
 Elle: Le matin je me maquille pas
 Elle: Je me brosse les dents, je m'habille et je cours
@@ -72,26 +58,12 @@ Toi: Et ton sac?
 Elle: Sur une épaule
 Elle: Je suis une pieuvre du matin
 
-Elle: Tu bois quoi le matin?
-Toi: Le matin je bois un café
-Elle: Un café?
-Toi: Un café oui
-Toi: Depuis l'alternance
-Elle: Tu es passé du côté obscur
-Toi: J'ai besoin de me réveiller
-Elle: Le chocolat chaud réveille aussi
-Toi: Le chocolat chaud endort
-Elle: Il réconforte
-Elle: C'est mieux que réveiller
-Toi: Au travail il faut être réveillé
-Elle: Au travail il faut être réconforté aussi
-
 Toi: Ton réveil a sonné combien de fois ce matin?
 Elle: Mon réveil a sonné 3 fois
 Toi: Seulement 3?
 Elle: J'ai réduit à 3 réveils
 Toi: Depuis quand?
-Elle: Depuis le stage
+Elle: Depuis le médecin
 Elle: Je me lève plus facilement maintenant
 Toi: C'est l'âge
 Elle: C'est le sommeil
@@ -140,21 +112,6 @@ Elle: Les cours à 10h, le soleil à 7h
 Toi: Et la nuit à 23h
 Elle: Et la nuit à 23h
 Elle: Le monde serait parfait
-
-Toi: Tu as bien dormi?
-Elle: J'ai bien dormi oui
-Elle: J'ai rêvé de Biscotte
-Toi: Le chien de ton stage?
-Elle: Biscotte oui
-Elle: Il me manque
-Toi: Tu peux aller le voir
-Elle: Je peux aller le voir?
-Toi: Marc a dit que la porte était ouverte
-Elle: Il parlait du stage
-Toi: La porte du stage c'est aussi la porte de Biscotte
-Elle: C'est logique
-Elle: Je vais passer leur dire bonjour un vendredi
-Elle: Le jour de la pizza
 
 Elle: Tu sais ce que j'aime le matin?
 Toi: Rien?

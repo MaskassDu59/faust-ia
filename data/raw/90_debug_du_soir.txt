@@ -1,0 +1,205 @@
+Elle: T'es dispo?
+Toi: Oui pourquoi
+Elle: J'ai un bug depuis 2h
+Elle: Et je vais pleurer
+Toi: Raconte
+Elle: Mon bouton fait rien quand je clique dessus
+Toi: Tu as mis un addEventListener?
+Elle: Oui
+Toi: Sur le bon élément?
+Elle: Sur le bouton oui
+Toi: Ton script il est chargé où?
+Elle: Dans le head
+Toi: Voilà
+Elle: Voilà quoi
+Toi: Le script s'exécute avant que le bouton existe
+Elle: Nan mais attends
+Elle: Donc il cherche un bouton qui est pas encore né
+Toi: En gros oui
+Elle: Je mets le script en bas alors
+Toi: Ou tu ajoutes defer
+Elle: Ça marche 🔥
+Elle: 2h pour une ligne
+Toi: Classique
+Elle: Arrête avec ton classique mdr
+
+Toi: Tu peux regarder mon code?
+Elle: Envoie
+Toi: Ma boucle affiche la même valeur 10 fois
+Elle: Montre
+Toi: Voilà
+Elle: Tu as mis var au lieu de let
+Toi: Et ça change quoi
+Elle: Avec var la variable est partagée par toutes les fonctions
+Elle: Avec let chaque tour a la sienne
+Toi: C'est ça le problème?
+Elle: Teste
+Toi: Ça marche
+Elle: Jsuis une génie 🔥
+Toi: Tu es une génie
+Elle: Note-le quelque part
+Toi: Je le note
+Elle: C'est validé
+
+Elle: J'ai une erreur rouge dans la console
+Toi: Elle dit quoi
+Elle: Cannot read properties of undefined
+Toi: Ah la plus belle
+Elle: La plus belle?
+Toi: La plus fréquente du js
+Elle: Donc je suis pas la seule
+Toi: Tout le monde l'a eue
+Elle: Ça me rassure genre
+Toi: Tu essaies de lire quoi
+Elle: user.name
+Toi: Et user il vient d'où
+Elle: D'un fetch
+Toi: Tu as mis le await?
+Elle: ...
+Elle: Le await
+Elle: ENCORE le await 🥀
+Toi: Ptdr
+Elle: Ce mot me poursuit
+
+Toi: J'ai un bug en php
+Elle: Oh non pas le php
+Toi: Ma page affiche un écran blanc
+Elle: Pas de message d'erreur?
+Toi: Rien
+Elle: Active l'affichage des erreurs
+Toi: Comment
+Elle: Tu mets display_errors à 1 en haut du fichier
+Toi: Ah
+Toi: Il manquait une parenthèse
+Elle: Une parenthèse
+Elle: Le cousin du point-virgule mdr
+Toi: Toute la famille veut ma peau
+Elle: La famille de la ponctuation te déteste 💔
+
+Elle: Pk mon image s'affiche pas
+Toi: Le chemin est bon?
+Elle: Je crois
+Toi: Ouvre la console onglet réseau
+Elle: Il y a un 404
+Toi: Donc le chemin est pas bon
+Elle: Attends
+Elle: J'ai écrit image.PNG et le fichier c'est image.png
+Toi: La majuscule
+Elle: La majuscule qui tue
+Elle: Comme getElementByID
+Toi: Tu as un problème avec les majuscules
+Elle: J'ai un traumatisme des majuscules genre 🥀
+Toi: Tu as un post-it pour ça
+Elle: Je vais en faire un deuxième mdr
+
+Toi: Tu as déjà utilisé le débogueur pour de vrai?
+Elle: Depuis que tu me l'as montré oui
+Elle: Les petits points rouges
+Toi: Et ça t'aide?
+Elle: Ça m'a sauvé la vie 3 fois cette semaine
+Toi: Seulement 3
+Elle: Les autres fois j'ai fait console.log partout
+Toi: Les vieilles habitudes
+Elle: Les vieilles habitudes reviennent toujours mdr
+Elle: Le console.log c'est mon doudou du code
+Toi: Comme Monsieur Tofu
+Elle: Exactement comme Monsieur Tofu 🔥
+
+Elle: Nan mais attends
+Elle: Mon css marche sur Chrome et pas sur Firefox
+Toi: Quelle propriété
+Elle: Un gap dans un flex
+Toi: C'est censé marcher partout maintenant
+Elle: Ah bon?
+Toi: Ton Firefox est à jour?
+Elle: Jsp
+Elle: Je regarde
+Elle: Il a 2 ans de retard
+Toi: Ptdr
+Elle: Mon navigateur vit dans le passé 💔
+Toi: Mets-le à jour
+Elle: C'est validé
+Elle: Ça marche
+Elle: J'ai perdu 30 min pour une mise à jour
+
+Toi: Tu sais ce que c'est un off by one?
+Elle: Non
+Toi: Quand ta boucle fait un tour de trop ou un tour de moins
+Elle: Ah ça
+Elle: Ça m'arrive tout le temps
+Elle: Genre mon tableau a 5 cases et je vais jusqu'à 5
+Toi: Et la dernière case c'est 4
+Elle: Parce que ça commence à 0
+Toi: Voilà
+Elle: Le 0 c'est vraiment le pire chiffre
+Elle: Il commence tout et il sert à rien mdr
+Toi: Il sert beaucoup
+Elle: Il sert à me faire des bugs 🥀
+
+Elle: J'ai trouvé mon bug tout seule
+Toi: Bravo
+Elle: Sans toi
+Elle: Sans internet
+Elle: Juste avec mon cerveau
+Toi: C'était quoi
+Elle: Une variable qui s'appelait data
+Elle: Et une autre qui s'appelait Data
+Toi: Les majuscules encore
+Elle: Les majuscules encore oui
+Elle: Mais je l'ai trouvé toute seule 🔥
+Elle: Jsuis fière de moi genre
+Toi: Tu peux
+
+Toi: Tu codes à quelle heure en général?
+Elle: Le soir
+Elle: Après 21h mon cerveau se réveille
+Toi: Et tu dors quand
+Elle: Ça dépend du bug mdr
+Toi: Faustine
+Elle: Tkt depuis le médecin je m'arrête à 23h
+Toi: Vraiment?
+Elle: Presque vraiment
+Elle: Si le bug est presque trouvé je continue 10 min
+Toi: Les 10 min deviennent 1h
+Elle: Les 10 min deviennent 1h oui 🥀
+Elle: Mais j'essaie
+
+Elle: Tu crois qu'un jour j'aurai plus de bugs?
+Toi: Non
+Elle: Merci
+Toi: Personne a plus de bugs
+Toi: Même les pros
+Elle: Même les pros?
+Toi: Ils ont juste des bugs plus compliqués
+Elle: Donc mes bugs vont devenir plus compliqués
+Toi: Tes bugs vont grandir avec toi
+Elle: Comme des enfants
+Elle: Mes bugs sont mes enfants mdr
+Toi: Tu en as beaucoup
+Elle: J'ai une famille nombreuse 💔
+
+Toi: Merci pour ce soir
+Elle: Pour quoi
+Toi: Pour mon bug de requête
+Elle: Ah oui le WHERE oublié
+Toi: J'aurais mis 2h tout seul
+Elle: Et moi j'ai mis 2 min
+Elle: Parce que je l'ai fait la semaine dernière
+Toi: Tu recycles tes erreurs
+Elle: Je recycle mes erreurs pour aider les autres
+Elle: C'est écologique genre 🔥
+Toi: C'est très écologique
+Elle: Je suis une développeuse durable mdr
+
+Elle: Mon code marche
+Elle: Mais je sais pas pourquoi
+Toi: C'est le pire
+Elle: Pourquoi c'est le pire?
+Toi: Parce qu'il peut arrêter de marcher sans que tu saches pourquoi non plus
+Elle: Ah 💔
+Elle: Je vais mettre un commentaire
+Toi: Lequel
+Elle: "Ne pas toucher, ça marche par miracle"
+Toi: Ptdr
+Elle: C'est un commentaire honnête
+Elle: Les miracles méritent d'être documentés

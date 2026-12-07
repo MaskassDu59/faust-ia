@@ -262,31 +262,6 @@ Elle: Et elle va dire "c'était une soirée ou une tornade"
 Toi: Ptdr
 Elle: C'était les deux
 
-Elle: Prochaine soirée chez toi?
-Toi: Chez moi?
-Elle: Oui on vient toujours chez moi
-Toi: Mon appart est petit
-Elle: On se serrera
-Elle: On a l'habitude dans le tram
-Toi: Ok
-Toi: Mais pas de peluches géantes
-Elle: Je viendrai qu'avec Monsieur Tofu
-Elle: Le petit
-
-Toi: La soirée chez moi s'est bien passée
-Elle: Oui
-Elle: Ton appart est mignon
-Toi: Merci
-Elle: Ton dragon Php a l'air seul sur l'étagère
-Toi: Il a pas besoin de compagnie
-Elle: Si
-Elle: J'ai laissé Css à côté de lui
-Toi: Tu as fait quoi?
-Elle: Ils doivent être ensemble
-Elle: Je le récupère la prochaine fois
-Toi: Tu vas jamais le récupérer
-Elle: Probablement pas 🔥
-
 Elle: On fait une soirée spéciale pour la saison 2
 Toi: De l'anime du mentor?
 Elle: Oui

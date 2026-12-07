@@ -1,0 +1,203 @@
+Elle: Le css a encore gagné 🥀
+Toi: Qu'est-ce qui se passe
+Elle: Mon footer flotte au milieu de la page
+Toi: Au milieu?
+Elle: Genre il a décidé de vivre sa vie
+Toi: Ta page a pas assez de contenu
+Elle: Et alors?
+Toi: Le footer remonte quand la page est courte
+Elle: Nan mais attends c'est pour ça
+Toi: Mets un min-height sur le contenu
+Elle: Ou je mets plus de contenu
+Toi: Tu vas mettre quoi
+Elle: Des photos de Monsieur Tofu mdr
+Toi: C'est une solution
+Elle: C'est la solution la plus Faustine genre 🔥
+
+Toi: Tu as réglé ton footer?
+Elle: J'ai mis le min-height
+Elle: Il est en bas maintenant
+Toi: Bravo
+Elle: Mais j'ai quand même ajouté une photo de Monsieur Tofu
+Toi: Évidemment
+Elle: Pour le contenu
+Elle: C'est du contenu de qualité mdr
+Toi: C'est du contenu très mou
+Elle: Le contenu mou c'est le meilleur contenu 🔥
+
+Elle: Pk mes deux divs sont pas côte à côte
+Toi: Ils ont un display block?
+Elle: Jsp c'est des divs normaux
+Toi: Les divs sont en block par défaut
+Elle: Donc ils prennent toute la ligne
+Toi: Voilà
+Elle: Comme Noah sur le canapé 🥀
+Toi: Ptdr
+Elle: Il prend toute la place genre
+Toi: Mets un flex sur le parent
+Elle: Ça marche
+Elle: Mes divs sont amis maintenant
+Elle: Ils partagent le canapé
+
+Toi: C'est quoi ta couleur de fond cette fois
+Elle: Un rose très pâle
+Toi: Encore du rose
+Elle: Un rose différent
+Toi: Il ressemble à quoi
+Elle: Il ressemble à une guimauve
+Toi: Une guimauve
+Elle: Le rose guimauve 🔥
+Elle: C'est ma nouvelle couleur préférée
+Toi: Combien de roses tu as maintenant
+Elle: Rose clair, rose moyen, rose foncé, rose guimauve
+Toi: Ta palette grandit
+Elle: Ma palette c'est une famille nombreuse mdr
+
+Elle: Nan mais attends
+Elle: Il y a une propriété qui s'appelle aspect-ratio
+Toi: Oui
+Elle: Tu le savais?
+Toi: Je l'ai vue une fois
+Elle: Elle garde les proportions d'un élément
+Elle: Genre ma vidéo reste en 16 sur 9 tout le temps
+Toi: C'est pratique
+Elle: C'est révolutionnaire genre
+Elle: Avant je faisais des calculs de padding bizarres 💔
+Toi: Le padding de 56%
+Elle: Tu connais le padding de 56%?
+Toi: Tout le monde a souffert avec
+Elle: On est une génération de survivants mdr
+
+Toi: Mon formulaire est moche
+Elle: Montre
+Toi: Voilà
+Elle: Oh non
+Elle: Les champs sont tous collés
+Toi: Je sais
+Elle: Et les labels sont à côté au lieu d'au-dessus
+Elle: Et le bouton est gris
+Toi: Gris c'est sobre
+Elle: Gris c'est triste 🥀
+Elle: Donne-moi 10 minutes
+Toi: Tu vas le refaire?
+Elle: Je vais le sauver genre
+Toi: Merci
+Elle: Tu me dois des chips mdr
+
+Elle: Voilà ton formulaire
+Toi: Il est beaucoup mieux
+Elle: J'ai mis de l'espace entre les champs
+Elle: Les labels au-dessus
+Elle: Et un bouton bleu
+Toi: Pas rose?
+Elle: Ton projet c'est un garage
+Elle: Un garage rose ça fait bizarre genre
+Toi: C'est gentil de respecter mon thème
+Elle: Je suis une designer qui respecte ses clients 🔥
+Toi: Combien je te dois
+Elle: Un paquet de chips nature mdr
+
+Toi: Tu as entendu parler du css en cascade?
+Elle: Le css est en cascade
+Elle: C'est son nom
+Toi: Je veux dire les règles qui s'écrasent les unes les autres
+Elle: Ah ça
+Elle: C'est ma vie quotidienne 💔
+Elle: J'écris une règle et une autre l'écrase
+Toi: Il faut regarder la spécificité
+Elle: La quoi
+Toi: Plus le sélecteur est précis, plus il gagne
+Elle: Donc un id gagne contre une classe
+Toi: Voilà
+Elle: C'est la loi du plus précis genre
+Elle: Comme dans la vraie vie mdr
+
+Elle: Mon menu burger marche pas sur téléphone
+Toi: Il fait quoi
+Elle: Il s'ouvre mais il se ferme plus
+Toi: Comme ton ancien menu
+Elle: Comme mon ancien menu oui 🥀
+Elle: Je suis maudite des menus
+Toi: Tu as mis un toggle sur la classe?
+Elle: J'ai mis un add
+Toi: Voilà
+Elle: Voilà quoi
+Toi: Add ajoute toujours
+Toi: Toggle ajoute ou enlève
+Elle: Nan mais attends
+Elle: Un seul mot
+Elle: Encore un seul mot mdr
+Toi: Comme le await
+Elle: Tous mes bugs sont des mots tout seuls genre
+
+Toi: Ça avance ton site perso?
+Elle: Ça avance doucement
+Elle: J'ai refait la page d'accueil
+Toi: Encore?
+Elle: Pas encore, une fois
+Toi: Combien de versions
+Elle: Jsp je compte plus
+Toi: 4?
+Elle: 5 mdr
+Toi: Elle ressemble à quoi la 5
+Elle: Elle ressemble à la 3 en mieux
+Toi: Donc tu es revenue à la 3
+Elle: Je suis revenue à la 3 avec de l'expérience 🔥
+
+Elle: Tu sais ce que je déteste
+Toi: Le css
+Elle: Non j'aime le css
+Toi: Depuis quand
+Elle: Depuis toujours
+Elle: Je le déteste juste 3 fois par jour mdr
+Toi: C'est une relation compliquée
+Elle: C'est une relation passionnée genre 🔥
+Toi: Et ce que tu détestes c'est quoi
+Elle: Les marges qui fusionnent
+Elle: Elles me trahissent à chaque fois 💔
+
+Toi: Tu as un conseil css pour moi?
+Elle: Un seul?
+Toi: Le plus important
+Elle: Mets une bordure rouge sur tout quand tu comprends pas
+Toi: Le outline rouge
+Elle: Le outline rouge c'est la vérité
+Elle: Il montre où sont vraiment les éléments
+Toi: Et après?
+Elle: Après tu pleures un peu
+Elle: Et tu corriges mdr
+Toi: Les deux étapes
+Elle: Les deux étapes du css genre 🔥
+Elle: Voir la vérité et pleurer
+
+Elle: J'ai fait une animation de chat
+Toi: Un chat qui fait quoi
+Elle: Il cligne des yeux toutes les 5 secondes
+Toi: En css?
+Elle: En css pur 🔥
+Elle: Avec un keyframes
+Toi: Montre
+Elle: Voilà
+Toi: Il est trop mignon
+Elle: Il s'appelle Pixel
+Toi: Pixel le chat
+Elle: Pixel le chat qui cligne mdr
+Elle: Il va habiter sur ma page d'accueil
+Toi: À côté de Monsieur Tofu
+Elle: À côté de la photo de Monsieur Tofu oui genre
+
+Toi: Tu as fini pour ce soir?
+Elle: J'ai fini oui
+Elle: Mon footer est en bas
+Elle: Mes divs sont côte à côte
+Elle: Et Pixel cligne des yeux
+Toi: C'est une bonne soirée
+Elle: C'est une soirée de victoires css 🔥
+Toi: Combien de victoires
+Elle: 3
+Toi: Et combien de défaites
+Elle: On parle pas des défaites mdr
+Toi: Combien
+Elle: 7 💔
+Toi: Le ratio est pas mal
+Elle: Pour le css c'est un excellent ratio genre

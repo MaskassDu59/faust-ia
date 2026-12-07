@@ -1,0 +1,186 @@
+Elle: Tu as eu quoi comme cours aujourd'hui?
+Toi: Aujourd'hui j'ai eu cybersécurité et développement
+Elle: Cybersécurité?
+Toi: On a appris à faire des mots de passe solides
+Elle: Genre pas monsieurtofu123
+Toi: Genre pas monsieurtofu123 oui
+Elle: Ptdr comment tu sais
+Toi: Je te connais
+Elle: J'ai jamais utilisé ça
+Toi: Faustine
+Elle: Une fois
+Elle: Pour un site de recettes 🥀
+Toi: Change-le
+Elle: C'est validé, je le change ce soir
+
+Toi: On a un nouveau projet en dev
+Elle: Raconte
+Toi: Une appli de gestion pour un garage
+Elle: Un garage?
+Toi: Avec les voitures, les réparations, les factures
+Elle: C'est très concret
+Toi: Le BTS c'est concret
+Elle: Je sais je sais
+Elle: Nous on fait des arbres binaires
+Toi: Tu peux pas réparer une voiture avec un arbre binaire
+Elle: Tu peux ranger les voitures par ordre alphabétique mdr
+Toi: C'est pas pareil
+Elle: C'est presque pareil genre
+
+Elle: Ton prof de dev il est comment?
+Toi: Il est exigeant
+Toi: Mais il explique bien
+Elle: Comme ma prof de web
+Toi: Il nous fait commenter tout le code
+Elle: Tout?
+Toi: Chaque fonction
+Elle: Même les fonctions qui font une ligne?
+Toi: Même celles-là
+Elle: Jsuis morte
+Elle: Donc tu écris "cette fonction additionne deux nombres" au-dessus de a + b
+Toi: Exactement
+Elle: C'est de la poésie administrative 🔥
+
+Toi: On a eu un contrôle de maths
+Elle: En BTS vous avez des maths?
+Toi: Un peu
+Toi: Des probabilités et de la logique
+Elle: Comme nous
+Elle: On est des frères et sœurs de souffrance
+Toi: Ça s'est bien passé pour moi
+Elle: Combien?
+Toi: Je sais pas encore
+Elle: Tu me diras
+Elle: Si t'as plus que moi en logique je te parle plus mdr
+Toi: Tu as eu combien
+Elle: 12
+Toi: Ok je cache ma note si c'est plus
+Elle: Ptdr t'es gentil
+
+Toi: J'ai eu 14 en maths
+Elle: 14?
+Elle: Plus que moi 💔
+Toi: Tu avais dit que tu me parlerais plus
+Elle: Je te parle quand même
+Elle: Mais avec rancune genre
+Toi: Tu veux que je t'explique la logique?
+Elle: Tu peux?
+Toi: Les tables de vérité c'est facile
+Elle: Facile pour toi
+Toi: Je t'explique ce soir
+Elle: C'est validé
+Elle: Mais si je comprends pas je te fais payer en chips
+
+Elle: C'est quoi un CCF déjà?
+Toi: Une épreuve notée pendant l'année
+Toi: Qui compte pour le diplôme
+Elle: Donc c'est un partiel déguisé
+Toi: C'est un partiel avec un nom plus compliqué
+Elle: Tu en as un quand?
+Toi: Dans 2 semaines
+Elle: Sur quoi
+Toi: Sur le projet du garage
+Elle: Tu vas présenter les voitures?
+Toi: Je vais présenter la base de données des voitures
+Elle: Avec des jointures
+Toi: Avec plein de jointures
+Elle: Tu vas briller 🔥
+
+Toi: J'ai un oral en anglais demain
+Elle: Sur quoi
+Toi: Présenter un projet informatique en anglais
+Elle: Tu présentes le garage?
+Toi: Je présente le garage
+Elle: Tu sais dire garage en anglais?
+Toi: Garage
+Elle: Ah c'est pareil
+Elle: Tu as de la chance genre
+Toi: Et réparation c'est repair
+Elle: Et facture?
+Toi: Invoice
+Elle: Nan mais attends tu sais des mots compliqués
+Toi: J'ai révisé
+Elle: Jsuis impressionnée mdr
+
+Elle: Alors ton oral d'anglais?
+Toi: Ça s'est bien passé
+Toi: J'ai bégayé une fois
+Elle: Une seule fois?
+Toi: Au début
+Elle: Et après?
+Toi: Après ça allait
+Elle: Tu as fait l'effet dramatique?
+Toi: Ptdr non
+Elle: Dommage
+Elle: Un bégaiement dramatique c'est très stylé
+Toi: La prof a dit que c'était bien
+Elle: C'est validé 🔥
+
+Toi: On a eu un cours sur les réseaux
+Elle: Encore les masques?
+Toi: Non le wifi
+Elle: Le wifi?
+Toi: Comment ça marche les ondes
+Elle: Ça marche avec de la magie
+Toi: Ça marche avec des ondes radio
+Elle: Donc de la magie
+Toi: De la physique
+Elle: La physique c'est de la magie avec des formules mdr
+Toi: C'est pas faux
+Elle: Je suis une scientifique genre
+
+Elle: Ton maître de stage il est sympa?
+Toi: Il est très sympa
+Toi: Il m'a montré comment ils font leurs sauvegardes
+Elle: Passionnant 🥀
+Toi: C'est important les sauvegardes
+Elle: Je sais je sais
+Elle: Moi mes sauvegardes c'est envoyer mon code à moi-même par mail
+Toi: Faustine
+Elle: Ptdr
+Elle: J'utilise git maintenant tkt
+Toi: Depuis quand
+Elle: Depuis que tu m'as fait peur avec le force push
+
+Toi: Les autres de ma classe parlent de toi
+Elle: QUOI
+Elle: Pk
+Toi: Je leur ai montré ton site
+Elle: Mon site perso?
+Toi: Le bouton du thème
+Elle: Et ils ont dit quoi
+Toi: Ils ont dit que c'était propre
+Elle: Nan mais attends
+Elle: Des BTS ont dit que mon code était propre
+Toi: Ton front
+Elle: Mon front c'est mon code
+Elle: Jsuis émue genre 🔥
+
+Elle: Tu préfères quoi dans le BTS
+Toi: Les projets
+Toi: Faire des vrais trucs qui marchent
+Elle: Et le moins?
+Toi: La culture générale
+Elle: Le cours où le prof vous demande ce que vous ressentez
+Toi: Celui-là
+Elle: Tu ressens quoi en ce moment
+Toi: L'envie que ce cours s'arrête
+Elle: Ptdr
+Elle: Dis-le en anglais il comprendra pas
+Toi: Tu avais dit ça la dernière fois aussi
+Elle: Et c'était un bon conseil mdr
+
+Toi: Tu sais ce que j'aime bien dans nos études
+Elle: Quoi
+Toi: On apprend des trucs différents
+Toi: Mais on peut toujours s'aider
+Elle: Toi le back et les réseaux
+Elle: Moi le front et les maths un peu
+Toi: Et les arbres binaires
+Elle: Et les arbres binaires 🔥
+Toi: On fait une bonne équipe
+Elle: On fait une équipe fac BTS
+Elle: La meilleure combinaison genre
+Toi: Tu disais que la fac c'était mieux
+Elle: La fac c'est mieux
+Elle: Mais avec toi c'est encore mieux mdr

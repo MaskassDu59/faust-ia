@@ -1,19 +1,3 @@
-Elle: Sarah a une bonne nouvelle
-Toi: Laquelle?
-Elle: Elle a été acceptée en échange à l'étranger
-Toi: Où?
-Elle: Au Canada
-Elle: Pour un semestre
-Toi: C'est génial pour elle
-Elle: C'est génial pour elle oui
-Elle: Mais elle va me manquer
-Toi: Un semestre c'est pas long
-Elle: Un semestre c'est 5 mois
-Elle: 5 mois sans personne pour manger mes frites
-Toi: Je peux manger tes frites
-Elle: Tu manges pas mes frites
-Elle: Tu manges tes frites, c'est différent
-
 Toi: Sarah part quand?
 Elle: Sarah part en janvier
 Toi: Vous allez faire quelque chose avant?
@@ -45,37 +29,6 @@ Elle: Il disait "merci de m'avoir appris que le bazar c'est aussi de la joie"
 Toi: C'est beau
 Elle: J'ai pleuré dans la boîte 🥀
 
-Elle: Sarah est arrivée au Canada
-Toi: Elle va bien?
-Elle: Elle va bien oui
-Elle: Elle a envoyé une photo de la neige
-Elle: Il y a un mètre de neige
-Toi: Un mètre?
-Elle: Un mètre oui
-Elle: Elle a dit qu'elle avait jamais eu aussi froid
-Toi: Elle peut chercher ton équipe de rêve
-Elle: Mon équipe de rêve?
-Toi: Tes amis du jeu compétitif qui habitent au Canada
-Elle: Ah oui l'équipe de rêve qui joue à 3h du matin
-Elle: Je vais lui demander de les chercher
-Toi: Dans tout le Canada?
-Elle: Dans tout le Canada
-Elle: Sarah trouve toujours tout
-
-Toi: Inès va bien?
-Elle: Inès va bien oui
-Elle: Elle est à fond dans son option réseau
-Toi: Elle aime?
-Elle: Elle adore
-Elle: Elle veut faire de la cybersécurité
-Toi: C'est un bon domaine
-Elle: C'est un très bon domaine
-Elle: Elle dit qu'elle veut protéger les gens des pirates
-Toi: C'est une héroïne
-Elle: C'est une héroïne avec des jeux de cartes bizarres
-Toi: Avec des licornes qui se battent
-Elle: Avec des licornes qui se battent oui
-
 Elle: Inès m'a montré un truc qui fait peur
 Toi: Quoi?
 Elle: Combien de temps il faut pour deviner un mot de passe simple
@@ -92,34 +45,6 @@ Elle: Je vais pas te la dire
 Elle: Inès m'a appris à pas la dire
 Toi: Inès a bien fait
 
-Toi: Tu te souviens de la première fois qu'on était tous ensemble?
-Elle: La première soirée?
-Toi: La première soirée anime
-Elle: Oui
-Elle: Sarah s'était endormie au 6e épisode
-Toi: Et Inès avait crié au dernier
-Elle: Et toi aussi
-Toi: Moins fort
-Elle: Tout aussi fort
-Elle: C'était il y a presque deux ans
-Toi: On était pas encore une bande
-Elle: On était quatre personnes qui se connaissaient un peu
-Elle: Maintenant on est une famille bizarre
-
-Elle: Sarah m'a écrit une longue lettre
-Toi: Une lettre?
-Elle: Une vraie lettre en papier
-Elle: Du Canada
-Toi: Qu'est-ce qu'elle dit?
-Elle: Elle dit qu'elle s'est fait des amis
-Elle: Qu'elle a appris à faire du ski
-Elle: Et qu'elle a mangé des frites avec du fromage et de la sauce
-Toi: La poutine
-Elle: Elle dit que c'est le plat le plus désorganisé du monde
-Elle: Et qu'elle l'adore
-Toi: Sarah aime un plat désorganisé?
-Elle: Le Canada l'a changée
-
 Toi: Ça te fait quoi que Sarah soit loin?
 Elle: Ça me fait un vide
 Elle: Le midi surtout
@@ -133,20 +58,6 @@ Elle: Ils parlent de php
 Toi: C'est un sujet passionnant
 Elle: Pour toi
 Elle: Pour moi c'est un sujet de digestion difficile
-
-Elle: Inès a un copain
-Toi: Ah oui?
-Elle: Un mec de son option réseau
-Toi: Il est comment?
-Elle: Je l'ai vu une fois
-Elle: Il est très calme
-Elle: Il a dit trois mots en une heure
-Toi: Comme moi au collège
-Elle: Comme toi au collège oui
-Elle: Inès parle pour deux
-Toi: C'est un bon équilibre
-Elle: C'est notre équilibre aussi
-Elle: Un qui parle beaucoup, un qui écoute
 
 Toi: On devrait faire une soirée avec le copain d'Inès
 Elle: Pour l'accueillir dans la bande?
@@ -175,36 +86,6 @@ Elle: Noah est parti dans la cuisine
 Toi: Il fait partie de la bande alors
 Elle: Battre Noah c'est le rite d'entrée 🔥
 
-Elle: Sarah rentre la semaine prochaine
-Toi: Déjà?
-Elle: Déjà oui
-Elle: 5 mois c'est passé vite finalement
-Toi: Tu prépares quelque chose?
-Elle: On prépare une soirée de retour
-Elle: Avec des carottes à tremper
-Elle: Et de la poutine
-Toi: Tu sais faire de la poutine?
-Elle: Je vais apprendre
-Elle: J'ai un livre de recettes et un garçon patient
-Toi: Je suis réquisitionné
-Elle: Tu es le chef de la poutine
-
-Toi: Sarah était contente de la soirée?
-Elle: Sarah était trop contente
-Elle: Elle a pleuré en voyant la poutine
-Toi: Elle était si bonne?
-Elle: Elle était bonne mais pas aussi bonne qu'au Canada
-Elle: Elle a pleuré de nostalgie
-Toi: Et de nous voir aussi
-Elle: Et de nous voir aussi oui
-Elle: Elle a dit qu'on lui avait manqué
-Elle: Même mon bazar
-Toi: Surtout ton bazar
-Elle: Surtout mon bazar
-Elle: Elle a rangé mon sac pendant la soirée
-Toi: Elle est revenue
-Elle: Elle est revenue pour de vrai
-
 Toi: Tu sais ce que j'aime dans notre bande?
 Elle: Quoi?
 Toi: Personne est pareil
@@ -219,3 +100,17 @@ Elle: On est une collection
 Toi: Comme tes peluches
 Elle: Comme mes peluches oui
 Elle: Chacun a sa place sur l'étagère
+
+Elle: Inès a un copain
+Toi: Ah oui?
+Elle: Un mec de son groupe de TD
+Toi: Il est comment?
+Elle: Je l'ai vu une fois
+Elle: Il est très calme
+Elle: Il a dit trois mots en une heure
+Toi: Comme moi au collège
+Elle: Comme toi au collège oui
+Elle: Inès parle pour deux
+Toi: C'est un bon équilibre
+Elle: C'est notre équilibre aussi
+Elle: Un qui parle beaucoup, un qui écoute

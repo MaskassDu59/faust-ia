@@ -278,16 +278,6 @@ Elle: Pourquoi il ferait ça
 Toi: Faut lui donner une fonction de comparaison
 Elle: Le js a vraiment des choix de vie étranges
 
-Toi: Ça marche sur mon pc mais pas sur celui du lycée
-Elle: La phrase maudite
-Toi: Je sais
-Elle: T'as installé quoi chez toi que t'as pas là-bas
-Toi: Jsp une extension php peut-être
-Elle: Voilà c'est ça
-Elle: Regarde le message d'erreur et cherche le nom de l'extension
-Toi: Ok je regarde demain
-Elle: Tiens-moi au courant
-
 Elle: Ça fait 20 minutes que je modifie mon code et rien change
 Toi: T'as enregistré le fichier?
 Elle: Bien sûr
@@ -364,3 +354,13 @@ Elle: Merci
 Elle: Je toucherai plus à rien d'ici là
 Elle: Promis
 Elle: Enfin presque
+
+Toi: Ça marche sur mon pc mais pas sur celui du lycée
+Elle: La phrase maudite
+Toi: Je sais
+Elle: T'as installé quoi chez toi que t'as pas là-bas
+Toi: Jsp une extension php peut-être
+Elle: Voilà c'est ça
+Elle: Regarde le message d'erreur et cherche le nom de l'extension
+Toi: Ok je regarde demain
+Elle: Tiens-moi au courant

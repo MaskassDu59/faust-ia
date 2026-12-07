@@ -215,21 +215,6 @@ Toi: C'est vrai
 Elle: Je vais optimiser mes images
 Elle: C'est ma petite contribution
 
-Toi: Il fait quel temps chez ta grand-mère?
-Elle: Chez ma grand-mère il fait toujours plus froid
-Elle: C'est à la campagne
-Toi: Il y a de la neige là-bas?
-Elle: Il y a de la neige oui
-Elle: Elle m'a envoyé une photo de son jardin
-Elle: Tout blanc
-Elle: Avec son chat qui marche dedans
-Toi: Elle a un chat?
-Elle: Elle a un chat oui
-Elle: Il s'appelle Moustache
-Toi: Tu m'en avais jamais parlé
-Elle: Moustache est très discret
-Elle: Comme ma grand-mère
-
 Elle: J'aime bien quand il fait gris
 Toi: Toi?
 Elle: Pas tout le temps

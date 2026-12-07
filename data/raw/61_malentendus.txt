@@ -65,22 +65,6 @@ Elle: Pourquoi tu m'as pas envoyé de photo?
 Toi: J'ai appelé à la place
 Elle: La prochaine fois envoie la photo 💔
 
-Elle: Je crois que j'ai vexé Inès
-Toi: Comment?
-Elle: Je lui ai dit que son option réseau était ennuyeuse
-Toi: Ah
-Elle: C'était une blague
-Elle: Mais elle a pas ri
-Toi: Tu lui as dit que c'était une blague?
-Elle: Non
-Toi: Il faut lui dire
-Elle: Tu crois?
-Toi: Elle sait peut-être pas que tu plaisantais
-Elle: Je vais lui écrire
-Elle: Avec beaucoup d'étiquettes
-Toi: "Blague (je trouve ton option cool en vrai)"
-Elle: Voilà exactement
-
 Elle: J'ai écrit à Inès
 Toi: Et?
 Elle: Elle a dit qu'elle était pas vexée
@@ -181,7 +165,7 @@ Elle: Tu m'as dit que tu passerais à 18h
 Toi: Je suis en retard
 Elle: Il est 19h
 Toi: Je sais
-Toi: J'ai eu un souci au travail
+Toi: J'ai eu un souci au stage
 Elle: Tu aurais pu prévenir
 Toi: J'avais plus de batterie
 Elle: Toi?
@@ -221,3 +205,19 @@ Toi: Pour les choses importantes
 Elle: Pour les choses importantes
 Elle: Pour les chats dans les boîtes aux lettres il faut une photo
 Toi: Noté
+
+Elle: Je crois que j'ai vexé Inès
+Toi: Comment?
+Elle: Je lui ai dit que son projet de réseau était ennuyeux
+Toi: Ah
+Elle: C'était une blague
+Elle: Mais elle a pas ri
+Toi: Tu lui as dit que c'était une blague?
+Elle: Non
+Toi: Il faut lui dire
+Elle: Tu crois?
+Toi: Elle sait peut-être pas que tu plaisantais
+Elle: Je vais lui écrire
+Elle: Avec beaucoup d'étiquettes
+Toi: "Blague (je trouve ton projet cool en vrai)"
+Elle: Voilà exactement

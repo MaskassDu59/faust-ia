@@ -1,0 +1,135 @@
+Elle: C'est quoi les regex
+Toi: Les expressions régulières
+Elle: Ça a l'air méchant
+Toi: Un peu
+Elle: Le prof en a écrit une au tableau
+Elle: On aurait dit un chat qui a marché sur un clavier 🥀
+Toi: Ptdr
+Elle: Des barres, des crochets, des étoiles
+Toi: Ça sert à chercher des motifs dans du texte
+Elle: Des motifs comme des chats?
+Toi: Des motifs comme des numéros de téléphone mdr
+
+Toi: Par exemple
+Toi: Trouver tous les mots qui commencent par une majuscule
+Elle: Ça se fait en une ligne?
+Toi: En une petite ligne
+Elle: Nan mais attends c'est puissant
+Toi: Très puissant
+Elle: Et très illisible genre
+Toi: Très illisible
+Elle: Le pouvoir a un prix 💔
+
+Elle: Je dois vérifier un code postal
+Toi: Avec une regex?
+Elle: Le prof veut une regex
+Toi: Un code postal c'est 5 chiffres
+Elle: Donc je cherche 5 chiffres
+Toi: Exactement 5
+Elle: Comment on dit exactement 5
+Toi: Avec des accolades et le chiffre 5
+Elle: Les accolades ont un sens
+Elle: Je pensais qu'elles étaient décoratives mdr
+
+Toi: Ça marche ta regex?
+Elle: Elle accepte 123456
+Toi: C'est 6 chiffres
+Elle: Je sais 🥀
+Toi: Tu as mis le début et la fin?
+Elle: Le début et la fin?
+Toi: Un chapeau au début et un dollar à la fin
+Elle: Un chapeau et un dollar
+Elle: La regex s'habille genre
+Toi: Comme ça elle vérifie tout le texte
+Elle: Avec le chapeau elle accepte plus 6 chiffres 🔥
+
+Elle: J'ai trouvé un site pour tester les regex
+Toi: Il colore les résultats?
+Elle: Il colore tout
+Elle: Je vois ce que ma regex attrape
+Toi: C'est très utile
+Elle: C'est comme un filet de pêche
+Elle: Je vois les poissons qu'elle attrape mdr
+Toi: Et ceux qui passent à travers
+Elle: Et les poissons qui s'échappent genre
+
+Toi: Tu as fait l'email?
+Elle: L'email avec une regex?
+Toi: C'est l'exercice classique
+Elle: J'ai essayé
+Elle: Ma regex fait 3 lignes 💔
+Toi: C'est trop
+Elle: Elle accepte tout
+Elle: Même "chat arobase chat" sans point
+Toi: C'est pas un email valide
+Elle: C'est un email de chat mdr
+
+Toi: Pour l'email garde simple
+Elle: Simple comment
+Toi: Du texte, une arobase, du texte, un point, du texte
+Elle: C'est tout?
+Toi: Pour un formulaire c'est suffisant
+Elle: Et le reste?
+Toi: Le reste c'est le serveur qui vérifie en envoyant un mail
+Elle: Nan mais attends la regex fait pas tout
+Toi: Personne fait une regex parfaite pour les emails
+Elle: Même les pros?
+Toi: Même les pros abandonnent
+Elle: Ça me rassure 🔥
+
+Elle: J'ai compris un truc
+Toi: Quoi
+Elle: Les regex c'est du dessin
+Toi: Du dessin?
+Elle: On dessine la forme du texte qu'on cherche
+Toi: C'est une jolie façon de voir
+Elle: Le code postal c'est un rectangle de 5 chiffres
+Elle: L'email c'est un truc avec un rond au milieu genre
+Toi: L'arobase
+Elle: L'arobase est le nombril de l'email mdr
+
+Toi: Tu as eu un exercice difficile?
+Elle: Trouver les dates dans un texte
+Toi: Jour, mois, année
+Elle: Avec des barres entre
+Toi: Et tu as réussi?
+Elle: J'ai réussi
+Elle: Mais elle accepte le 45 du mois 🥀
+Toi: Le 45?
+Elle: Le 45 juin genre
+Toi: Les regex vérifient pas le calendrier
+Elle: Les regex savent pas que juin a 30 jours mdr
+
+Elle: J'ai utilisé une regex pour de vrai
+Toi: Pour quoi
+Elle: Pour renommer mes fichiers de dessins
+Toi: Tu en avais combien
+Elle: 200
+Elle: Avec des noms comme "dessin final vraiment final 2"
+Toi: Ptdr
+Elle: Maintenant ils s'appellent tous "dessin" et une date 🔥
+Toi: C'est propre
+Elle: C'est propre comme Sarah genre
+
+Toi: Tu aimes les regex finalement?
+Elle: J'aime bien
+Elle: Mais elles me font encore un peu peur
+Toi: C'est sain
+Elle: C'est comme un chat sauvage
+Toi: Comment
+Elle: Il est beau, il est utile pour les souris
+Elle: Mais il peut te griffer à tout moment mdr
+Toi: C'est la meilleure description des regex
+Elle: Je devrais écrire un livre sur les regex félines 🔥
+
+Toi: Tu sais ce que disent les développeurs
+Elle: Quoi
+Toi: Tu as un problème
+Toi: Tu utilises une regex
+Toi: Maintenant tu as deux problèmes
+Elle: Ptdr
+Elle: C'est trop vrai
+Elle: Mon code postal avait un problème
+Elle: Et ma regex en avait un deuxième genre
+Toi: Le chapeau et le dollar
+Elle: Le chapeau et le dollar m'ont sauvée 🔥

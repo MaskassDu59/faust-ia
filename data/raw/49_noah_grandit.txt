@@ -47,23 +47,6 @@ Toi: Un peu
 Elle: C'est un génie insupportable
 Elle: Mais c'est mon génie insupportable
 
-Elle: Noah a eu son brevet blanc
-Toi: Ça s'est passé comment?
-Elle: Ça s'est super bien passé
-Elle: 16 de moyenne
-Toi: 16?
-Elle: 16 oui
-Elle: Plus que moi à son âge
-Toi: Tu avais combien?
-Elle: J'avais 12
-Elle: J'étais trop occupée à dessiner des mangas dans mes cahiers
-Toi: Et lui il joue aux jeux vidéo
-Elle: Et lui il joue aux jeux vidéo et il a 16
-Elle: La vie est injuste
-Toi: Tu es fière quand même
-Elle: Je suis fière oui
-Elle: Mais je le dirai pas
-
 Toi: Tu lui as dit que tu étais fière?
 Elle: À Noah?
 Toi: Oui
@@ -183,20 +166,6 @@ Elle: Je fonce comme une folle seulement à la fin maintenant
 Toi: C'est un progrès
 Elle: C'est un progrès stratégique 🔥
 
-Toi: Noah va au lycée l'année prochaine?
-Elle: Noah va au lycée l'année prochaine oui
-Elle: Il veut faire la spécialité informatique
-Toi: Comme nous
-Elle: Comme nous oui
-Elle: Il sera le troisième informaticien de la bande
-Toi: Il va nous dépasser
-Elle: Il va nous dépasser c'est sûr
-Elle: Dans 5 ans il sera notre chef
-Toi: Et il nous fera des revues de code
-Elle: Avec des commentaires "pourquoi"
-Toi: Ça va être terrible
-Elle: Ça va être notre punition
-
 Elle: Noah a lu un de mes mangas
 Toi: Lequel?
 Elle: Le manga des chasseurs
@@ -240,16 +209,3 @@ Elle: Et deux hamacs
 Elle: Parce que mon hamac je le partage pas
 Toi: Même avec Noah?
 Elle: Surtout pas avec Noah
-
-Toi: Ça fait quoi d'avoir un petit frère?
-Elle: Ça fait que t'as quelqu'un qui t'énerve tout le temps
-Elle: Mais que tu défendrais contre le monde entier
-Toi: C'est beau
-Elle: Et toi ça fait quoi d'avoir un grand frère?
-Toi: Ça fait que t'as quelqu'un qui te pousse dans les flaques
-Toi: Mais qui te prête son ordi
-Elle: En secret
-Toi: En secret oui
-Elle: On a des frères compliqués
-Toi: On a des frères normaux je crois
-Elle: Les frères normaux sont compliqués

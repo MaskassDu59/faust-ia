@@ -1,0 +1,157 @@
+Elle: On commence les matrices
+Toi: Ça va?
+Elle: Pour l'instant oui
+Elle: C'est des tableaux de nombres
+Toi: Comme en informatique
+Elle: Comme en informatique oui
+Elle: Je me sens chez moi 🔥
+Toi: Attends les multiplications
+Elle: Pk tu dis ça
+Toi: Tu verras
+Elle: Tu me fais peur
+
+Elle: Les multiplications de matrices
+Toi: Je t'avais prévenue
+Elle: Il faut faire ligne fois colonne 🥀
+Elle: Et additionner mdr
+Elle: Et recommencer pour chaque case
+Toi: C'est long
+Elle: C'est horriblement long
+Elle: Pour une matrice 3 par 3 il faut 27 multiplications
+Toi: Tu as compté?
+Elle: J'ai compté en pleurant
+
+Toi: Tu sais à quoi servent les matrices?
+Elle: À me torturer
+Toi: Aussi aux jeux vidéo
+Elle: Aux jeux vidéo?
+Toi: Pour tourner les objets en 3D
+Elle: Nan mais attends
+Elle: Donc quand mon perso tourne dans un jeu c'est une matrice?
+Toi: C'est une matrice
+Elle: Ok je respecte les matrices maintenant 🔥
+Elle: Un peu
+
+Elle: Tu peux m'aider sur un exercice?
+Toi: Envoie
+Elle: Il faut trouver l'inverse d'une matrice
+Toi: Tu as calculé le déterminant?
+Elle: Le quoi
+Toi: Le déterminant
+Toi: Si il vaut zéro il y a pas d'inverse
+Elle: Il vaut zéro
+Toi: Alors il y a pas d'inverse
+Elle: Donc la réponse c'est "il y en a pas"?
+Toi: C'est la réponse
+Elle: J'ai cherché pendant 1h une réponse qui existe pas 💔
+
+Toi: Tu as un contrôle quand?
+Elle: Jeudi
+Elle: Sur les matrices et les systèmes
+Toi: Tu veux qu'on révise mercredi?
+Elle: Mercredi après-midi oui
+Elle: Au café?
+Toi: Au café
+Elle: Tu me poses des questions
+Elle: Et je te paie en chocolat chaud
+Toi: C'est un bon contrat
+Elle: C'est notre contrat habituel 🔥
+
+Elle: Merci pour les révisions
+Toi: De rien
+Elle: Tu expliques mieux que mon prof
+Toi: Je dis la même chose que lui
+Elle: Mais avec des exemples
+Elle: Le prof dit "soit A une matrice"
+Elle: Toi tu dis "imagine un tableau de scores de jeux"
+Toi: C'est pareil
+Elle: Pour mon cerveau c'est pas pareil du tout
+Elle: Mon cerveau comprend les scores de jeux
+
+Toi: Alors le contrôle?
+Elle: Je crois que ça s'est bien passé
+Elle: J'ai fait toutes les multiplications
+Toi: Les 27?
+Elle: Les 27 et même plus
+Elle: J'ai mal au poignet 🥀
+Toi: Et le déterminant?
+Elle: J'ai vérifié s'il était nul avant de chercher l'inverse mdr
+Toi: Tu as appris
+Elle: J'ai appris de mon heure perdue
+
+Elle: J'ai eu 13
+Toi: En maths?
+Elle: En maths 🔥
+Toi: C'est ta meilleure note en maths
+Elle: C'est ma meilleure note en maths de toute ma vie mdr
+Toi: Bravo
+Elle: Merci
+Elle: Je l'ai envoyée à ma mère
+Toi: Et elle a dit quoi
+Elle: Un sticker de moi bébé avec une couronne
+Toi: Une couronne
+Elle: C'est le sticker des grandes occasions
+
+Toi: Le prof de maths a dit quelque chose?
+Elle: Il a dit "en progrès mademoiselle" mdr
+Toi: Il connaît ton prénom maintenant?
+Elle: Non il m'appelle toujours mademoiselle
+Elle: Comme tout le monde
+Toi: C'est neutre
+Elle: C'est neutre et un peu froid
+Elle: Mais "en progrès" c'est chaleureux 🔥
+
+Elle: On commence les probabilités conditionnelles
+Toi: C'est quoi
+Elle: La probabilité qu'un truc arrive sachant qu'un autre truc est arrivé
+Toi: Genre?
+Elle: Genre la probabilité que je sois en retard sachant qu'il pleut
+Toi: C'est 100%
+Elle: C'est 100% oui mdr
+Elle: Jsuis un exemple parfait de probabilité conditionnelle 💔
+
+Toi: Tu as compris les probabilités conditionnelles?
+Elle: Avec un arbre
+Toi: Un arbre?
+Elle: On dessine un arbre avec des branches
+Elle: Chaque branche c'est une possibilité
+Toi: Comme un arbre binaire
+Elle: Comme un arbre binaire avec des pourcentages
+Elle: Les arbres sont partout dans ma vie
+Toi: Les arbres de la ferme aussi
+Elle: Les arbres de la ferme sont les seuls que j'aime vraiment 🔥
+
+Elle: Le prof a fait un exercice avec des chats
+Toi: Avec des chats?
+Elle: La probabilité qu'un chat soit noir sachant qu'il est dans un refuge
+Toi: Il l'a fait pour toi
+Elle: Il me connaît pas
+Elle: Mais c'est un signe
+Toi: Et tu as trouvé?
+Elle: J'ai trouvé du premier coup 🔥
+Elle: Les chats me rendent intelligente
+
+Toi: Tu aimes un peu les maths maintenant?
+Elle: Un peu
+Elle: Quand ça sert à quelque chose
+Toi: Les matrices pour les jeux
+Elle: Les matrices pour les jeux
+Elle: Et les probabilités pour mes retards
+Toi: Ça sert beaucoup
+Elle: Ça sert à me prouver que je suis toujours en retard 🥀
+Toi: C'est une utilisation scientifique
+Elle: C'est de la science appliquée à ma vie
+
+Elle: Le partiel de maths c'est dans un mois
+Toi: Tu stresses?
+Elle: Moins que la dernière fois
+Toi: Pourquoi
+Elle: Parce que j'ai eu 13
+Elle: Et que je comprends à peu près
+Toi: À peu près c'est déjà beaucoup
+Elle: À peu près c'est mon niveau maximum en maths
+Toi: Et tu vas réviser comment
+Elle: Avec toi au café
+Elle: Et des chocolats chauds 🔥
+Toi: Le contrat habituel
+Elle: Le contrat le plus efficace du monde

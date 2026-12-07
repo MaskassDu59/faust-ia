@@ -1,0 +1,179 @@
+Elle: Les partiels commencent lundi
+Elle: Jsuis pas prête 🥀
+Toi: Tu as révisé?
+Elle: J'ai révisé un peu
+Toi: Un peu combien
+Elle: Un peu genre j'ai ouvert mes cours
+Toi: Et tu les as lus?
+Elle: J'en ai lu la moitié
+Toi: Il te reste 4 jours
+Elle: 4 jours c'est beaucoup
+Toi: C'est pas beaucoup
+Elle: C'est beaucoup pour quelqu'un d'optimiste mdr
+
+Toi: Tu révises quoi aujourd'hui
+Elle: Aujourd'hui les maths
+Elle: Les suites et les limites
+Toi: Ça va?
+Elle: Les suites ça va
+Elle: Les limites c'est flou 💔
+Toi: Les limites c'est quand ça s'approche d'une valeur sans l'atteindre
+Elle: Comme moi et la motivation
+Toi: Ptdr
+Elle: Je m'approche sans jamais l'atteindre genre
+Toi: C'est une bonne image
+Elle: C'est une image mathématique et triste mdr
+
+Elle: Tu peux me faire réviser l'algo?
+Toi: Vas-y
+Elle: Pose-moi une question
+Toi: C'est quoi la complexité d'une recherche dans une liste triée
+Elle: Logarithmique
+Toi: Bravo
+Elle: Parce qu'on coupe en deux à chaque fois
+Toi: Parfait
+Elle: Comme quand je cherche mes mangas sur l'étagère 🔥
+Toi: Une autre
+Toi: C'est quoi une pile
+Elle: Une structure où le dernier arrivé est le premier sorti
+Toi: Comme quoi?
+Elle: Comme les assiettes dans l'évier mdr
+Toi: C'est très visuel
+Elle: J'ai beaucoup d'assiettes dans mon évier genre
+
+Toi: Tu dors combien en ce moment?
+Elle: 6h 🥀
+Toi: C'est pas assez
+Elle: Je sais
+Elle: Mais j'ai pas le temps
+Toi: Tu révises mieux quand tu dors
+Elle: Tu dis comme le médecin
+Toi: Le médecin a raison
+Elle: Ok ce soir je dors à 23h
+Toi: Promis?
+Elle: Promis
+Elle: Envoie-moi le réveil à l'envers tkt
+Toi: À 23h pile
+Elle: C'est validé mdr
+
+Elle: Premier partiel terminé
+Toi: C'était quoi?
+Elle: Le web 🔥
+Toi: Ça s'est bien passé
+Elle: Trop bien
+Elle: Il y avait une question sur flexbox
+Elle: J'ai écrit une page entière
+Toi: Une page sur flexbox
+Elle: Une page avec des dessins d'étagères mdr
+Toi: Tes peluches sur l'étagère
+Elle: J'ai mis les peluches dans un partiel genre
+Toi: Le prof va rire
+Elle: J'espère qu'il va rire ET me mettre des points
+
+Toi: Demain c'est quoi
+Elle: Demain c'est les maths 💔
+Toi: Tu es prête?
+Elle: Je suis prête à souffrir
+Toi: C'est un bon début
+Elle: Si j'ai un trou je passe et je reviens
+Toi: Exactement
+Elle: C'est ta phrase magique
+Toi: Elle marche toujours
+Elle: Elle a intérêt à marcher demain mdr
+
+Elle: Partiel de maths fini
+Toi: Alors?
+Elle: Jsp
+Elle: J'ai écrit des choses
+Toi: Des bonnes choses?
+Elle: Des choses
+Elle: Il y avait une démonstration par récurrence
+Toi: Et tu as écrit quoi
+Elle: J'ai fait l'initialisation et l'hérédité
+Toi: C'est bien ça
+Elle: Nan mais attends c'est vrai?
+Toi: C'est exactement comme ça qu'on fait
+Elle: Donc j'ai réussi un truc 🔥
+Elle: Jsuis choquée
+
+Toi: Il t'en reste combien
+Elle: Il m'en reste 2
+Elle: Algo et bases de données
+Toi: Les bases de données je peux t'aider
+Elle: Les jointures
+Toi: Les jointures
+Elle: Pose-moi une question
+Toi: Je veux les étudiants qui ont aucune note
+Elle: Un LEFT JOIN
+Elle: Et je garde ceux où la note est NULL
+Toi: Bravo
+Elle: Ouiii 🔥
+Elle: Les jointures c'est mon nouveau sport genre
+
+Elle: J'ai craqué
+Toi: Craqué comment?
+Elle: J'ai regardé 3 épisodes au lieu de réviser 🥀
+Toi: C'est pas grave
+Elle: Si c'est grave
+Elle: J'ai l'algo demain
+Toi: Tu as révisé l'algo toute la semaine
+Elle: C'est vrai
+Toi: Tu avais besoin d'une pause
+Elle: Tu crois?
+Toi: Ton cerveau avait besoin de respirer
+Elle: Mon cerveau a respiré 3 épisodes mdr
+Toi: Maintenant dodo
+Elle: C'est validé
+
+Toi: Alors l'algo?
+Elle: Ça s'est super bien passé 🔥
+Elle: Il y avait un exercice sur les piles
+Toi: Les assiettes
+Elle: J'ai pensé aux assiettes
+Elle: Et j'ai tout compris
+Toi: Tu vois
+Elle: Mon évier m'a sauvée genre
+Toi: Ton évier sale
+Elle: Mon évier sale a des vertus pédagogiques mdr
+
+Elle: DERNIER PARTIEL FINI
+Toi: Bravo
+Elle: Jsuis libre
+Elle: Libre libre libre 🔥
+Toi: Tu fais quoi
+Elle: Je rentre, je dors 12h
+Elle: Et demain je fais rien
+Toi: Rien du tout?
+Elle: Rien du tout
+Elle: Sauf manger des nouilles avec toi
+Toi: Ah ça c'est prévu?
+Elle: C'est prévu dans ma tête depuis lundi mdr
+
+Toi: Tu as eu tes résultats?
+Elle: Pas encore
+Elle: Ils arrivent dans 3 semaines
+Toi: 3 semaines?
+Elle: La fac aime le suspense 💔
+Toi: Tu stresses?
+Elle: Un peu pour les maths
+Elle: Pas pour le web
+Toi: Le web tu as eu une page de flexbox
+Elle: Avec des peluches
+Elle: Je pense que ça vaut un 15 genre 🔥
+Toi: Ou un 0 pour hors sujet
+Elle: Ne dis pas ça mdr
+
+Elle: Résultats
+Toi: Alors?
+Elle: J'ai validé tout 🔥
+Elle: 14 en web, 11 en maths, 13 en algo, 15 en bases de données
+Toi: 15 en bases de données
+Elle: Grâce aux jointures
+Elle: Et grâce à toi
+Toi: C'est toi qui as fait le partiel
+Elle: Mais c'est toi qui m'as posé les questions
+Toi: On partage alors
+Elle: On partage le 15 genre
+Elle: Moitié moitié
+Toi: Ça fait 7,5 chacun
+Elle: Avec des demi-points mdr

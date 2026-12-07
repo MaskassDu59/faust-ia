@@ -1,0 +1,124 @@
+Toi: Tu mets des commentaires dans ton code?
+Elle: Oui
+Toi: Montre
+Elle: Voilà
+Toi: "Ici ça marche, je sais pas pourquoi"
+Elle: C'est un commentaire honnête 🔥
+Toi: Ptdr
+Toi: Il aide pas beaucoup
+Elle: Il prévient le lecteur genre
+Toi: Il prévient du danger
+Elle: C'est un panneau attention mdr
+
+Toi: Il y en a d'autres?
+Elle: "Ne pas toucher"
+Toi: Pourquoi
+Elle: Si je touche ça casse
+Toi: Et tu sais pourquoi?
+Elle: Non 💔
+Toi: Il faut comprendre avant de commenter
+Elle: Je commente ma peur
+Toi: C'est pas le but
+Elle: Mes commentaires sont des émotions
+
+Toi: Un bon commentaire explique pourquoi
+Elle: Pas comment?
+Toi: Le comment on le voit dans le code
+Toi: Le pourquoi on le voit pas
+Elle: Nan mais attends c'est logique
+Elle: Le code dit ce qu'il fait
+Elle: Le commentaire dit pourquoi il le fait
+Toi: Voilà
+Elle: C'est une belle règle 🔥
+
+Elle: Tu commentes comment toi
+Toi: Peu
+Elle: Peu?
+Toi: J'essaie d'écrire du code clair
+Toi: Avec des bons noms
+Elle: Comme vitesse_chat au lieu de truc1
+Toi: Comme ça
+Elle: Le code de Noah a progressé grâce à moi mdr
+Toi: Et le tien?
+Elle: Le mien a encore un bidule caché quelque part genre
+
+Elle: J'ai trouvé un vieux commentaire
+Toi: Lequel
+Elle: "TODO réparer ça avant lundi"
+Toi: Quel lundi
+Elle: Je sais pas
+Elle: Il date de 3 mois 🥀
+Toi: Ptdr
+Elle: Le lundi est passé 12 fois
+Toi: Et c'est réparé?
+Elle: Non
+
+Toi: Les TODO c'est dangereux
+Elle: Pourquoi
+Toi: On les oublie
+Elle: Je les mets dans ma todo list maintenant
+Toi: Avec Pixel?
+Elle: Avec Pixel qui saute quand je répare un TODO 🔥
+Toi: C'est une bonne idée
+Elle: Mon code et ma todo list se parlent genre
+
+Elle: Le prof a lu mes commentaires
+Toi: Lesquels
+Elle: Ceux du projet de groupe
+Toi: Et?
+Elle: Il a souligné "ici c'est magique"
+Toi: Ptdr
+Elle: Il a écrit "la magie n'existe pas en informatique" 💔
+Toi: Il a raison
+Elle: Il a raison mais c'était magique quand même genre
+
+Toi: Tu as corrigé?
+Elle: J'ai cherché pourquoi c'était magique
+Toi: Et?
+Elle: C'était une variable globale
+Toi: Ah
+Elle: Elle changeait en secret ailleurs
+Toi: C'est pas de la magie
+Elle: C'est de la sorcellerie de variable
+Toi: C'est pour ça qu'on évite les globales
+Elle: Les globales sont des sorcières 🔥
+
+Elle: J'ai réécrit les commentaires
+Toi: Montre
+Elle: "On vérifie la note avant de l'afficher pour éviter le scandale du 47"
+Toi: C'est un pourquoi
+Elle: C'est un pourquoi historique genre
+Toi: Le scandale du 47 est dans ton code
+Elle: Il est dans mes tests et mes commentaires
+Elle: Il me suivra toute ma vie mdr
+
+Toi: Tu sais ce que dit mon tuteur
+Elle: Quoi
+Toi: Écris le code pour la personne qui le lira après toi
+Elle: Et c'est qui
+Toi: Souvent toi dans 6 mois
+Elle: Nan mais attends c'est vrai
+Elle: Je comprends jamais mon code de 6 mois avant 💔
+Toi: Tout le monde pareil
+Elle: Les commentaires sont des lettres à mon futur moi
+
+Toi: Comme ta lettre du lycée
+Elle: La lettre au futur moi
+Toi: Dans un fichier sur ton bureau
+Elle: Les commentaires c'est pareil
+Elle: Mais pour mon futur moi développeuse
+Toi: Qui sera contente de comprendre
+Elle: Qui sera reconnaissante 🔥
+Toi: Écris-lui gentiment
+Elle: Je vais écrire "bon courage" au début de chaque fichier mdr
+
+Toi: Ptdr
+Toi: C'est pas un vrai commentaire
+Elle: C'est un commentaire de soutien
+Toi: Ça existe?
+Elle: Ça existe dans mon code
+Elle: "Bon courage, tu vas y arriver"
+Toi: C'est mignon
+Elle: Mon code encourage les gens genre
+Toi: Le code le plus gentil du monde
+Elle: Le code bienveillant, comme mes erreurs roses 🔥

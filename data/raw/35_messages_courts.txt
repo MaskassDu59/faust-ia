@@ -71,16 +71,6 @@ Toi: Je vais bosser
 Elle: Courage
 Toi: Merci
 
-Elle: Attends
-Elle: Changement de sujet
-Toi: Vas-y
-Elle: Tu préfères les chats ou les chiens
-Toi: On parlait de mon stage
-Elle: Je sais
-Elle: Mais la question est venue
-Toi: Les chiens
-Elle: Ok on peut reparler de ton stage maintenant
-
 Toi: Bref
 Elle: Bref quoi
 Toi: Bref ma journée
@@ -278,3 +268,13 @@ Elle: Oui
 Elle: J'ai promis au médecin
 Toi: Bonne nuit alors
 Elle: Bonne nuit 🔥
+
+Elle: Attends
+Elle: Changement de sujet
+Toi: Vas-y
+Elle: Tu préfères les chats ou les chiens
+Toi: On parlait de mon stage
+Elle: Je sais
+Elle: Mais la question est venue
+Toi: Les chiens
+Elle: Ok on peut reparler de ton stage maintenant

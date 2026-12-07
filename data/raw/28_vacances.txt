@@ -1,11 +1,3 @@
-Elle: Plus que 5 jours avant les vacances
-Toi: Plus que 3 pour moi
-Elle: Pourquoi t'as moins
-Toi: Le BTS finit plus tôt
-Elle: Je déteste le BTS
-Toi: Tu disais que c'était le lycée
-Elle: Le lycée avec des vacances qui commencent plus tôt c'est le paradis 💔
-
 Toi: Tu fais quoi pendant les vacances
 Elle: Noël chez ma grand-mère
 Elle: Et après je dors
@@ -267,3 +259,11 @@ Elle: Tu avais dit
 Elle: Moi j'ai rien promis
 Toi: Faustine
 Elle: C'était les meilleures vacances depuis longtemps 🔥
+
+Elle: Plus que 5 jours avant les vacances
+Toi: Plus que 3 pour moi
+Elle: Pourquoi t'as moins
+Toi: Le BTS finit plus tôt
+Elle: Je déteste le BTS
+Toi: Tu disais que c'était le lycée
+Elle: Le lycée avec des vacances qui commencent plus tôt c'est le paradis 💔
